@@ -20,11 +20,11 @@ class Recovery(unittest.TestCase):
         stack.enter_context(patch.object(r,'download',lambda a,q:self.payload[q['name']]))
         stack.enter_context(patch.object(r,'placeholders',lambda tag:self.known))
         stack.enter_context(patch.object(r,'log',lambda *values:None))
-    def case(self,name,contents,packing=False,mode=0o644):
+    def case(self,name,contents,packing=False,mode=0o644,chunk=7):
         path='film/delivery/04_远跃与太空/'+name
         parts=[]
-        for n in range(0,len(contents),7):
-            part=contents[n:n+7]
+        for n in range(0,len(contents),chunk):
+            part=contents[n:n+chunk]
             buf=zlib.compress(part,3)if packing else part
             key='asset'+str(len(self.files))
             q=dict(name=key,offset=n,raw=len(part),size=len(buf),sha256=r.dig(buf))
@@ -74,6 +74,41 @@ class Recovery(unittest.TestCase):
         self.payload[e['parts'][0]['name']]=b'changed'
         with self.assertRaises(ValueError):r.restore(self.tag,[e],self.dest)
         self.assertEqual(p.read_bytes(),b'archive')
+    def stream(self, result):
+        # Real pipes, a small test threshold and no connection to GitHub.
+        run=r.sp.Popen
+        responses=iter(result)
+        def child(command,**options):
+            self.assertEqual(command[:2],['gh','api'])
+            data=next(responses)
+            return run([sys.executable,'-c','import sys;sys.stdout.buffer.write('+repr(data)+')'],**options)
+        self.enterContextCompat(patch.object(r,'M',1))
+        self.enterContextCompat(patch.object(r.sp,'Popen',child))
+        self.enterContextCompat(patch.object(r.time,'sleep',lambda _:None))
+    def enterContextCompat(self,ctx):
+        ctx.__enter__()
+        self.addCleanup(ctx.__exit__,None,None,None)
+    def test_stream_retries_without_appending_partial_data(self):
+        data=bytes(range(96))
+        p,e=self.case('whole.mp4',data,chunk=96)
+        self.stream([data[:3],data+b'tail',b'_'*96,data])
+        r.restore(self.tag,[e],self.dest)
+        self.assertEqual(p.read_bytes(),data)
+        self.assertFalse(p.with_suffix('.mp4.recovering').exists())
+    def test_corrupt_stream_leaves_a_retryable_target(self):
+        data=bytes(range(96))
+        p,e=self.case('whole.mp4',data,chunk=96)
+        self.stream([data[::-1]]*4)
+        with self.assertRaises(RuntimeError):r.restore(self.tag,[e],self.dest)
+        self.assertFalse(p.exists())
+        self.assertEqual(p.with_suffix('.mp4.recovering').stat().st_size,0)
+    def test_anonymous_asset_host_and_filename(self):
+        _,e=self.case('whole.mp4',b'x')
+        q=e['parts'][0]
+        url='https://github.com/'+r.repo+'/releases/download/flight-04/'+q['name']
+        self.assertEqual(r.asset_url(dict(browser_download_url=url),q),url)
+        for bad in [url+'x',url.replace('github.com','example.com'),url.replace('https:', 'http:')]:
+            with self.assertRaises(ValueError):r.asset_url(dict(browser_download_url=bad),q)
     def test_no_aliases_or_traversal(self):
         p,e=self.case('1.mp4',b'first')
         outside=self.dest/'existing.html'

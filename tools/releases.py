@@ -5,7 +5,7 @@ Use python3 tools/releases.py list TAG to list files, or
 The release index stores the original paths. The downloader validates each part
 and the assembled file before making it visible. Never replace an unrelated file.
 """
-import hashlib,sys,os,re,json,time,tempfile,subprocess as sp,shutil,threading,concurrent.futures as cf,zlib,struct
+import hashlib,sys,os,re,json,time,tempfile,subprocess as sp,shutil,threading,concurrent.futures as cf,zlib,struct,select
 from pathlib import Path as P
 ROOT=P(__file__).resolve().parents[1]
 os.chdir(ROOT)
@@ -87,6 +87,15 @@ def invent(tag,files,block,allow_single=False):
         basekey=f.name if re.fullmatch(r'[0-9a-zA-Z_][0-9a-zA-Z_.-]*',f.name)else 'item-'+dig(str(f).encode())[:12]+f.suffix
         if any(n==basekey or n.startswith(basekey+'.')for n in names):
             basekey=dig(str(f).encode())[:12]+'-'+basekey
+        if span==size and not ispress and size>=64*M:
+            require(size<2**31 and basekey not in names and len(basekey)<200,basekey)
+            digest=sha(f)
+            parts=[dict(name=basekey,offset=0,raw=size,size=size,sha256=digest)]
+            names.add(basekey)
+            entry=dict(path=str(f),bytes=size,mode=f.stat().st_mode&0o777,sha256=digest,encoding='raw',parts=parts)
+            require(sha(f)==digest,str(f)+' changed during inventory')
+            items.append(entry);known[str(f)]=entry
+            continue
         with f.open('rb')as src:
             while src.tell()<size:
                 at=src.tell()
@@ -123,15 +132,60 @@ def remotes(tag):
         i+=1
 def check(q,a):
     require(a and a['state']=='uploaded' and a['name']==q['name'] and a['size']==q['size'] and a.get('digest')=='sha256:'+q['sha256'],'Remote record mismatch '+q['name'])
+def asset_url(a,q):
+    url=a['browser_download_url']
+    require(re.fullmatch('https://github[.]com/'+re.escape(repo)+'/releases/download/[A-Za-z0-9_.-]+/'+re.escape(q['name']),url),'Unexpected asset host or filename')
+    return url
+def large_raw(e,q):
+    return (e['encoding']=='raw' and q['offset']==0 and e['bytes']==q['raw']==q['size']
+            and q['size']>=64*M and e['sha256']==q['sha256'])
+def stream_asset(e,q,a,output=None):
+    """Read a single large movie in bounded memory. Reject truncated or altered content."""
+    check(q,a)
+    require(large_raw(e,q),'Streaming applies to whole, uncompressed assets')
+    if output is not None:require(output.tell()==0,'Nonempty stream destination')
+    if public_read:
+        command=['curl','-q','-fLsS','--proto','=https','--proto-redir','=https','--connect-timeout','18',
+                 '--max-filesize',str(q['size']),asset_url(a,q)]
+    else:
+        command=['gh','api','repos/'+repo+'/releases/assets/'+str(a['id']),'-H','Accept: application/octet-stream']
+    for attempt in range(4):
+        digest=hashlib.sha256();completed=0;good=False;progress=64*M
+        child=sp.Popen(command,stdout=sp.PIPE,stderr=sp.DEVNULL)
+        try:
+            while True:
+                if not select.select([child.stdout],[],[],150)[0]:break
+                buf=os.read(child.stdout.fileno(),M)
+                if not buf:
+                    good=(child.wait(timeout=30)==0 and completed==q['size'] and digest.hexdigest()==q['sha256'])
+                    break
+                if completed+len(buf)>q['size']:break
+                if output is not None:output.write(buf)
+                completed+=len(buf);digest.update(buf)
+                if completed>=progress:
+                    log('已读取',q['name'],completed//M,'/',q['size']//M,'MiB')
+                    progress+=64*M
+        except sp.TimeoutExpired:
+            pass
+        finally:
+            child.stdout.close()
+            if child.poll() is None:child.kill()
+            child.wait()
+            if output is not None and not good:
+                output.seek(0);output.truncate()
+        if good:return
+        if attempt<3:
+            log('读取中断，重新核对整个文件',q['name'],completed)
+            time.sleep(3+attempt*7)
+    raise RuntimeError('Readback failed '+q['name'])
 def download(a,q):
+    seconds=max(180,q['size']//(160*1024))
     for n in range(5):
         try:
             if public_read:
-                url=a['browser_download_url']
-                require(re.fullmatch('https://github[.]com/'+re.escape(repo)+'/releases/download/[A-Za-z0-9_.-]+/'+re.escape(q['name']),url),'Unexpected asset host or filename')
-                x=fetch(url,q['size'],900)
+                x=fetch(asset_url(a,q),q['size'],seconds)
             else:
-                x=sp.run(['gh','api','repos/'+repo+'/releases/assets/'+str(a['id']),'-H','Accept: application/octet-stream'],stdout=sp.PIPE,stderr=sp.PIPE,timeout=900)
+                x=sp.run(['gh','api','repos/'+repo+'/releases/assets/'+str(a['id']),'-H','Accept: application/octet-stream'],stdout=sp.PIPE,stderr=sp.PIPE,timeout=seconds)
         except sp.TimeoutExpired:continue
         if x.returncode==0 and len(x.stdout)==q['size'] and dig(x.stdout)==q['sha256']:return x.stdout
         if n<4:time.sleep(3+7*n)
@@ -156,13 +210,15 @@ def localpart(e,q):
     return raw
 def transmit(tag,e,q):
     name=q['name'];p=checkpath(e['path'])
-    raw=localpart(e,q)
     with tempfile.TemporaryDirectory(dir=base)as d:
-        if name==p.name and e['bytes']==q['size'] and e['encoding']=='raw':target=p
+        if name==p.name and e['bytes']==q['size'] and e['encoding']=='raw':
+            require(p.stat().st_size==e['bytes'] and sha(p)==q['sha256']==e['sha256'],p)
+            target=p
         else:
+            raw=localpart(e,q)
             require(shutil.disk_usage(base).free>1650*M+len(raw),'Preserve workspace')
             target=P(d)/name;target.write_bytes(raw)
-        del raw
+            del raw
         log('upload',name,round(q['size']/M,2),'MiB')
         attempt=sp.run(['gh','release','upload',tag,str(target),'--repo',repo],stdout=sp.PIPE,stderr=sp.PIPE)
         if attempt.returncode:
@@ -192,6 +248,12 @@ def mirror(tag,items,op,jobs):
         check(q,a)
         if op=='status':return
         if signed(tag,q,a) and op!='reread':return
+        if large_raw(e,q):
+            stream_asset(e,q,a)
+            path=checkpath(e['path'])
+            if path.is_file():require(sha(path)==q['sha256'],'Bytes differ '+nm)
+            remember(tag,q,a);log('readback OK',nm,round(q['size']/M,2),'MiB')
+            return
         raw=decoded(e,q,a)
         path=checkpath(e['path'])
         if path.is_file() and not placeholder(path):
@@ -262,6 +324,7 @@ def restore(tag,entries,target=ROOT):
         temp=p.with_suffix(p.suffix+'.recovering')
         require(not temp.is_symlink(),temp)
         if temp.exists():
+            require(temp.is_file() and temp.stat().st_nlink==1,temp)
             size=temp.stat().st_size
             if size not in [q['offset']for q in e['parts']]+[e['bytes']]:
                 require(False,'Incomplete recovery file '+str(temp)+'. Preserve or move it, then retry.')
@@ -271,8 +334,11 @@ def restore(tag,entries,target=ROOT):
                 require(w.tell()==q['offset'],q['name'])
                 require(shutil.disk_usage(p.parent).free>q['raw']+256*M,'Local disk low')
                 a=assets[q['name']]
-                b=decoded(e,q,a)
-                w.write(b);w.flush();os.fsync(w.fileno())
+                if large_raw(e,q):
+                    stream_asset(e,q,a,w)
+                else:
+                    w.write(decoded(e,q,a))
+                w.flush();os.fsync(w.fileno())
                 log('restored part',q['name'])
         require(sha(temp)==e['sha256'] and temp.stat().st_size==e['bytes'],temp)
         temp.chmod(e['mode']&0o755)
