@@ -68,10 +68,23 @@ python3 tools/scene06.py frame --frame 3026 --width 3840
 
 帧号从 0 到 4880.5，单位是原片的一帧，支持半帧。改为 1582 可以检查第一次穿云，3026 对应右拳触雪。宽度 7680 输出 8K 等距柱状图。可用 `--rebuild` 强制重建地形。重复渲染时光线与三角形边界的交点可能出现少量像素差异。下载原始交付件时仍要求逐字节一致。
 
+## 重渲染任意一段 360° 视频
+
+[分段渲染工具](../tools/clip06.py)按原片帧号取景。需要与单帧渲染相同的环境、视频硬件编码，以及项目的英语音轨。在项目根目录执行下方命令，可以重新计算右拳触雪前后的 96 帧。使用 `--smooth` 后多算半帧位置，共输出 192 帧。去掉该参数可以输出原帧率版本。声音仍取同一段采样，时长保持 4.004 秒。
+
+```sh
+python3 tools/releases.py restore render-06
+python3 tools/releases.py restore production-06 sound_master.wav
+python3 tools/clip06.py --start 2982 --frames 96 --smooth --width 3840
+```
+
+输出保存在 `.recovery`。用 `--start 0 --frames 4881 --width 7680` 可重绘完整 8K 画面。先加上 `--plan` 可只查看分段。第 2982–3541 帧采用触雪时的受力姿态，前后采用常规动作。工具按帧切换两套动作，用同一个编码器连续写入。这个工具方便改完模型后重看一段，硬件重新压制的字节可能不同。取回原文件请使用恢复命令。
+
 ## 实际核验
 
 - [第 3026 帧全景参考](qa/isolated-3026.png) · [独立重建记录](qa/isolated-3026.json)。以 1536 × 768、每像素两次采样渲染。用 GitHub 读回的摘要核实 34 项本地输入后，将它们复制到独立工作区。重新生成地形、编译并渲染，这次生成的 PNG 与对照文件哈希相同。
 - [早期试片恢复记录](qa/restore-study.json)。清理本地文件后，重新从 GitHub 恢复过一条三跳试片。
+- [两处动作切换的片段实测](qa/clip06.json)。重新生成第 2978–2989 帧的高帧率全景和第 3539–3545 帧的原帧率全景，逐帧解码并与相应的英语音频采样对齐检查。
 - [手部拓扑](../film/work/hand06/stage/work/hand/close/qa.json) · [触雪姿态](../film/work/hand06/pivot/work/qa/contact_blend.json) · [侧面机位](../film/work/hand06/stage/work/qa/sidecamera.json) · [GLB 验证](../film/work/hand06/stage/work/qa/portable.json)。手部是依据电影画面拟合的模型，未使用演员扫描数据。
 
 ## 工程位置

@@ -1,0 +1,54 @@
+[
+  {
+    "width": 1536,
+    "height": 768,
+    "frames": 24,
+    "duration": 0.5005,
+    "sha256": "09fc520bac8e4d55519337514e1ed1e5ab748f8d78f3bd591547d93c5aef4e10",
+    "passes": [
+      [
+        2978,
+        4,
+        false
+      ],
+      [
+        2982,
+        8,
+        true
+      ]
+    ],
+    "correlation": [
+      0.999304274410018,
+      0.9994909114272077
+    ],
+    "decoded": 24,
+    "minimum_luma_std": 50.16174238085599,
+    "samples_per_channel": 24024
+  },
+  {
+    "width": 1536,
+    "height": 768,
+    "frames": 7,
+    "duration": 0.2919583333333333,
+    "sha256": "108f068c76d272648dd163cdd109268a6d43727314a0bac397743ced78a8cd4e",
+    "passes": [
+      [
+        3539,
+        3,
+        true
+      ],
+      [
+        3542,
+        4,
+        false
+      ]
+    ],
+    "correlation": [
+      0.99882808766847,
+      0.9990252749580087
+    ],
+    "decoded": 7,
+    "minimum_luma_std": 44.80284505140848,
+    "samples_per_channel": 14014
+  }
+]
