@@ -38,6 +38,8 @@ python3 tools/releases.py restore hands-06 Contact.blend SideCamera.blend
 
 需要支持 Metal 光线追踪的 Mac、Xcode 命令行工具、FFmpeg 和 Python。验证环境使用 NumPy 2.0.2、SciPy 1.13.1、OpenCV 4.10 和 Pillow 11。首次运行时会在临时工作区重建冰原地形并比对四个几何文件的哈希，建议预留至少 2 GiB。渲染结果保存在项目的 `.recovery` 目录，同名文件会得到保护。
 
+环境版本分开记录在[全景渲染依赖](../tools/env/render06-macos.txt)和[手模制作依赖](../tools/env/hand06-macos.txt)里。全景验证使用 Python 3.9，手模脚本使用 Python 3.13 和 bpy 5.2.6。两套环境的 NumPy 版本不同，请分别安装。只看影片或用 Blender 打开现成的工程，无须配置 Python 渲染环境。
+
 ```sh
 python3 tools/releases.py restore render-06
 python3 tools/scene06.py check

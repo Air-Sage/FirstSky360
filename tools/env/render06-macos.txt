@@ -1,0 +1,5 @@
+# Apple Silicon, CPython 3.9.6, panoramic frame renderer
+numpy==2.0.2
+opencv-python==4.10.0.84
+pillow==11.0.0
+scipy==1.13.1
