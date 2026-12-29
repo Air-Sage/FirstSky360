@@ -34,6 +34,24 @@ python3 tools/releases.py restore hands-06 Contact.blend SideCamera.blend
 
 工具按清单从 GitHub 下载，校验每一段，必要时解压并拼接，最后核对完整文件的 SHA-256。若本地文件已被修改，恢复程序会保留本地内容并停止。仓库中的分段文件请通过工具恢复。文件名完整的单个 MP4、GLB 和 Blender 文件也可以从 Releases 直接下载。
 
+## 从手部网格重新制作 Blender 与 GLB
+
+仓库内含一份 [CC0 手部网格](../film/work/hand06/stage/work/model/hand1.npz)和[护腕几何](../film/work/hand06/stage/work/studio/sleeve.bin)。原始网格取自 [Blender Studio 的 Human Base Meshes](https://www.blender.org/download/demo-files/) 中 Dan Ulrich 制作的 Hand - Realistic。保留了[素材包说明](../film/work/hand06/stage/work/model/Bundle.txt)。[提取脚本](../film/work/hand06/stage/src/hand06/cc0.py)记录了原始面组和 UV 的来源。
+
+在支持 Metal 的 Mac 上安装 Xcode 命令行工具与 FFmpeg。用 [Python 3.13 手模环境](../tools/env/hand06-macos.txt)运行下方脚本。它从空目录求解手势、生成 4K 材质、封装 Blender 和 GLB，并重新打开 Blender 核对 66 个控制器姿态。全程离线，不读取本地影片。输出目录须为新目录。省略 `--out` 可只做检查。
+
+```sh
+python3 tools/remake_hand.py --out Hand06
+```
+
+复核制作时使用的字节级校验值，需要另外指定 [Python 3.9 几何计算环境](../tools/env/render06-macos.txt)。例如在已经激活 Python 3.13 手模环境、且 Python 3.9 已安装对应依赖时，可运行下方命令。
+
+```sh
+python3 tools/remake_hand.py --geometry-python python3.9 --strict
+```
+
+不同数值库版本会引起浮点末位变化。严格模式逐字节对比三份形变数据与 GLB，Blender 工程则逐项检查嵌入贴图、网格、驱动器与动画形变。[重建实测记录](qa/rebuild-hand-06.json)
+
 ## 用归档资产重建一帧 360° 全景
 
 需要支持 Metal 光线追踪的 Mac、Xcode 命令行工具、FFmpeg 和 Python。验证环境使用 NumPy 2.0.2、SciPy 1.13.1、OpenCV 4.10 和 Pillow 11。首次运行时会在临时工作区重建冰原地形并比对四个几何文件的哈希，建议预留至少 2 GiB。渲染结果保存在项目的 `.recovery` 目录，同名文件会得到保护。

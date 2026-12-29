@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "work/model/hand1.npz": "f868decf6971c54cf1ee70076f9dc7134cf9b1d9aa4f96488d6cddfa476e9a7b",
+    "work/studio/sleeve.bin": "b813ab3a8fcdf61f75c1f6e658ec2a8fc75c9c43e60fc91e5681f4454d88be13"
+  },
+  "vertices": 13194,
+  "quads": 13192,
+  "tests": 726,
+  "self_intersections": [],
+  "blender": "5.2.6 LTS",
+  "maps": [
+    "06   Flexion",
+    "06   Pigment",
+    "06   Surface"
+  ],
+  "reloaded_poses": 66,
+  "max_error_mm": 7.293112097631364e-05,
+  "cache_sha256": {
+    "hands.bin": "786c4086e50bd53977f4cebc3df17328c61b8aa64d864ce2236b3aa645844edd",
+    "opposition.bin": "9c17b0f638f533ccde504cd00b285cca983571a62730c84f8e2aaf4e16507469",
+    "skin.bin": "eb6aac3f276a29785050ad8ad983a165e8a1b04131d20e19798c14e0ac25234f"
+  },
+  "film_cache_identical": {
+    "hands.bin": true,
+    "opposition.bin": true,
+    "skin.bin": true
+  },
+  "glb_sha256": "9bb71fe67dedf1c74bc3d5204f41d88670e75d9e668ed55503dab3c37fcf8100",
+  "glb_identical": true
+}
