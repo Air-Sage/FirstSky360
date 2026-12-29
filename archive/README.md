@@ -83,6 +83,7 @@ python3 tools/clip06.py --start 2982 --frames 96 --smooth --width 3840
 ## 实际核验
 
 - [第 3026 帧全景参考](qa/isolated-3026.png) · [独立重建记录](qa/isolated-3026.json)。以 1536 × 768、每像素两次采样渲染。用 GitHub 读回的摘要核实 34 项本地输入后，将它们复制到独立工作区。重新生成地形、编译并渲染，这次生成的 PNG 与对照文件哈希相同。
+- [从 GitHub 下载后重建的记录](qa/restore-public-3026.json)。在独立目录恢复 34 项场景输入，逐个核对原文件的 SHA-256，重新编译并生成第 3026 帧。新渲染的 1,179,648 个像素中有 4 个与参考帧不同。每通道的平均绝对偏差约为 0.00001 个 8 位色阶。
 - [早期试片恢复记录](qa/restore-study.json)。清理本地文件后，重新从 GitHub 恢复过一条三跳试片。
 - [两处动作切换的片段实测](qa/clip06.json)。重新生成第 2978–2989 帧的高帧率全景和第 3539–3545 帧的原帧率全景，逐帧解码并与相应的英语音频采样对齐检查。
 - [手部拓扑](../film/work/hand06/stage/work/hand/close/qa.json) · [触雪姿态](../film/work/hand06/pivot/work/qa/contact_blend.json) · [侧面机位](../film/work/hand06/stage/work/qa/sidecamera.json) · [GLB 验证](../film/work/hand06/stage/work/qa/portable.json)。手部是依据电影画面拟合的模型，未使用演员扫描数据。

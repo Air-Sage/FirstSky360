@@ -36,8 +36,9 @@ def sample(path,start,smooth=False,flat=False):
     cmd=['ffmpeg','-nostdin','-v','error','-xerror','-threads','3','-hwaccel','videotoolbox','-ss','%.10f'%stamp,'-i',str(path),'-frames:v','1','-map','0:v','-an','-filter_threads','3','-vf','format=gray','-f','rawvideo','pipe:1']
     res=sp.check_output(cmd)
     return np.frombuffer(res,'u1').reshape((1080,1920)if flat else(3840,7680))
-def test(style):
-    path=folder/{'standard':'FirstFlight_05_8K_360.mp4','smooth':'FirstFlight_05_8K_48fps_360.mp4','flat':'FirstFlight_05_PICO_Preview_1080p.mp4','flat48':'FirstFlight_05_PICO_Preview_48fps_1080p.mp4'}[style] if style!='old' else folder.parent/'FirstFlight_8K_360.mp4'
+def test(style, path=None):
+    if path is None:
+        path=folder/{'standard':'FirstFlight_05_8K_360.mp4','smooth':'FirstFlight_05_8K_48fps_360.mp4','flat':'FirstFlight_05_PICO_Preview_1080p.mp4','flat48':'FirstFlight_05_PICO_Preview_48fps_1080p.mp4'}[style] if style!='old' else folder.parent/'FirstFlight_8K_360.mp4'
     flat=style.startswith('flat')
     twice=style in ('smooth','flat48')
     gaze=head if not twice else np.loadtxt('work/mirror48/head.tsv')[:,1:]*np.pi/180
@@ -76,4 +77,5 @@ def test(style):
     (P('work/v05')/('captions_'+style+'.json')).write_text(json.dumps(o,ensure_ascii=False,indent=2))
     print(style,len(checks),'cues',o['total_frames'],'frames',o['worst_contrast'],'contrast, margin',o['minimum_demo_margin'],'px',flush=True)
     assert o['worst_contrast']>(53 if flat else 85)
-for style in sys.argv[1:]:test(style)
+if __name__=='__main__':
+    for style in sys.argv[1:]:test(style)

@@ -1,0 +1,17 @@
+{
+  "revision": "017ea5bdc027a3b4ae32710750a703c453031028",
+  "tag": "render-06",
+  "verified_sources": 34,
+  "shape": [
+    768,
+    1536,
+    3
+  ],
+  "frame": 3026,
+  "native_sha256": "ecf50562c6dfed3f855b1ee8e8887bc90f08f19144e21e998e3e2a43c3dce4f6",
+  "fresh_sha256": "a45e08e16b2ab2215e0b6063172bf64a5476c40325f4914926e1cb6158feea34",
+  "pixels": 1179648,
+  "changed_pixels": 4,
+  "max_channel_error": 12,
+  "mean_channel_error": 9.607385706018519e-06
+}
