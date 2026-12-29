@@ -1,0 +1,1627 @@
+{
+  "version": 1,
+  "repository": "Air-Sage/FirstSky360",
+  "release": "flight-05-original",
+  "files": [
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_Review.html",
+      "bytes": 677160166,
+      "mode": 420,
+      "sha256": "18a43c8b5786ac8e6ee5a5525ce06ac4e59180fb7ee28fcaa04895a2e10668d0",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Review.html.part000.zlib",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 19272478,
+          "sha256": "fa432e8c87ee8b91a3e520858cbe5c9b916e62630a323e836639721f87b948e6"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part001.zlib",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 19476157,
+          "sha256": "56fd8430f24d104c10a63f577a98dfff8c5a2e9144bfd803011cf3d38dee8496"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part002.zlib",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 19476133,
+          "sha256": "54c98c61f0a5b760c752881e75cb9a37be7d89b55edc2eeb86ce52ab60d5a4f6"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part003.zlib",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 19475991,
+          "sha256": "e597de3a92e932f828caace6a13f10955d29885e317722086e3964dfe63e5384"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part004.zlib",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 19476250,
+          "sha256": "4269a77753184361bbc6258de00fb21aebc42f7379557f185a63583aa38c31b7"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part005.zlib",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 19476166,
+          "sha256": "97ab2f0b44c26f1d210b99c6f60da1556eccb6d50ac9b510badb4f306413ca21"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part006.zlib",
+          "offset": 150994944,
+          "raw": 25165824,
+          "size": 19476286,
+          "sha256": "28bb83f204f7498d71b84b8bd27051897dc821e4d7a6d5e25a7ea8814987dbc9"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part007.zlib",
+          "offset": 176160768,
+          "raw": 25165824,
+          "size": 19476203,
+          "sha256": "538d0ae7c70bbc73f06acde9db71ebb0337445e2294bc035b3bfdc8865e80ba5"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part008.zlib",
+          "offset": 201326592,
+          "raw": 25165824,
+          "size": 19475815,
+          "sha256": "edaef6ea00ff67460c37f2b7bd61c433daf35ea3166d987db422492f505aa572"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part009.zlib",
+          "offset": 226492416,
+          "raw": 25165824,
+          "size": 19476188,
+          "sha256": "9ae7689a55fe8bbb1851e8767b857613cd50020b4e9dbf9e85d7b710aacce168"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part010.zlib",
+          "offset": 251658240,
+          "raw": 25165824,
+          "size": 19476327,
+          "sha256": "a118a86671a80e6c6a39c60fe0ae9b5acef4ce3be50f460f8402795457235f06"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part011.zlib",
+          "offset": 276824064,
+          "raw": 25165824,
+          "size": 19476335,
+          "sha256": "8648ede6cd3a5bea4d7b494282ade40c9cf19bd601e31b0c318d414b04875b1a"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part012.zlib",
+          "offset": 301989888,
+          "raw": 25165824,
+          "size": 19475786,
+          "sha256": "f63feb559e4cfb56f0a095a885535cdeb6d9ff51d61d681b7a29afe200e72ad3"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part013.zlib",
+          "offset": 327155712,
+          "raw": 25165824,
+          "size": 19476419,
+          "sha256": "eb37c031af75828ef64ff85089e3dbacdd29196aa240444f0fb2794024657592"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part014.zlib",
+          "offset": 352321536,
+          "raw": 25165824,
+          "size": 19476206,
+          "sha256": "b1ebd3c374246ae10fdaec2bdf634d9fa2b8fd2e812610e1d1ca34f2b6351f7a"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part015.zlib",
+          "offset": 377487360,
+          "raw": 25165824,
+          "size": 19476223,
+          "sha256": "b3c130cb91e53b99dd8cbc45de42ae56f420a6ec88e67780709c347dc72393fc"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part016.zlib",
+          "offset": 402653184,
+          "raw": 25165824,
+          "size": 19476127,
+          "sha256": "de5075b1911f70a89e7bf08fcc8ee4fbe56336524e2bbb2f4deb91e0174291d6"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part017.zlib",
+          "offset": 427819008,
+          "raw": 25165824,
+          "size": 19476379,
+          "sha256": "da1033e63d16330b7f52f3e684bdc39de2b23c4cf7f679af680bdd8d79c64123"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part018.zlib",
+          "offset": 452984832,
+          "raw": 25165824,
+          "size": 19476106,
+          "sha256": "284fde996b2725421111847914e3c3623d8f2daf290db82cb55c5f7e568edfb9"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part019.zlib",
+          "offset": 478150656,
+          "raw": 25165824,
+          "size": 19476219,
+          "sha256": "919461d7d44d6100240973cc1f4f222dc99109a1a7e80423b3342d39c080872b"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part020.zlib",
+          "offset": 503316480,
+          "raw": 25165824,
+          "size": 19440542,
+          "sha256": "5522f12fc42f31021c856f40f6d03a54ace30fc22bf47fe356e2312c51e8c992"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part021.zlib",
+          "offset": 528482304,
+          "raw": 25165824,
+          "size": 13516806,
+          "sha256": "3eaa6b0f974460c88900faa572f920ac31514fa0ff091151fff229007ecfefc1"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part022.zlib",
+          "offset": 553648128,
+          "raw": 25165824,
+          "size": 14355621,
+          "sha256": "bda9f0af48421aba18a341999c49a7dd69cdccc7e33bc670899312a6aefedbc7"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part023.zlib",
+          "offset": 578813952,
+          "raw": 25165824,
+          "size": 16081327,
+          "sha256": "33f13e2b0b6545b7776860ac4bb34e10e48c31f82b3824371027c5e0b1c47342"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part024.zlib",
+          "offset": 603979776,
+          "raw": 25165824,
+          "size": 16368157,
+          "sha256": "e6abf4ab2bb8ed6cde229b6adb7721a57d13525111e42955ef28ac9ae29264f1"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part025.zlib",
+          "offset": 629145600,
+          "raw": 25165824,
+          "size": 19475235,
+          "sha256": "e389df4df089a85a45d5ae454509c5116173a542c00975f308b957a52560e256"
+        },
+        {
+          "name": "FirstFlight_05_Review.html.part026.zlib",
+          "offset": 654311424,
+          "raw": 22848742,
+          "size": 17682428,
+          "sha256": "b428117d2652d849bb7bb4d92cffc227972fa32e4dd8cf2a888d65a3bf0925c7"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_Quad_4K.mp4",
+      "bytes": 399473119,
+      "mode": 420,
+      "sha256": "f4867b7f5c4b4385e59a71c79b4e3bfdf8f428c634a274c27d4764184e262867",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c7c1ddc249c2772424e157de1e9ef926c9ba0286a7eda6f797bebacc7ee9a172"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "b860e4f79d5492866169147854461a9846f4e5f6041cfdebd49820af1faecae7"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4bfc0bd1559512c1502c20f4dc6ebeebc5646a0b9b26e9ab4cde4ffb2bfe9bc8"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "d819cd18c2a4369f8f2b17b347c2cfece12331dabdf2fd8e968f29859f437a9b"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "2b9d8213f014a5917335081761acec7d28530452b55ae80aabe8e723e1de6657"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "d25b57fc8d83210ed122de182be4688fafafe04ec26f0c7dbc3e74bc6c2d2927"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part006",
+          "offset": 150994944,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "d7603f935292f55dca80fead4b09245b6bd6bc6ab2893a89d4183f52bb11d136"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part007",
+          "offset": 176160768,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "b17d7719b540efb35f70cba4567391d9f03076d80e04a2e8b9eeb1b185947656"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part008",
+          "offset": 201326592,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "0b88810ef71622d35bc9b2b9cd89aad49633f06b12767e583c81cc49372baf30"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part009",
+          "offset": 226492416,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "04844f1d0610555a5ff22413dfab0ba16fe0be2f65be8361deded5149d2ebb63"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part010",
+          "offset": 251658240,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "b12427f6caa65c2e649ffa2d697d97349152e7cf74f5c97e155b913420a783ee"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part011",
+          "offset": 276824064,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "fc61b7f1c86530de168e283f6cee2abc1254f78c1e03779ea17aebdf4e221270"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part012",
+          "offset": 301989888,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "f5f0eee94f6daa1ed40878b224b6ba46fcaf124e1085e7af69f71d74c7e225f6"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part013",
+          "offset": 327155712,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "aca52c74ec1c4a5ecd0ea983eb44d6863119c67bb1d9b83c28370201af077f84"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part014",
+          "offset": 352321536,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "380949a05b6dc06bbbaaad420ae0fc2aa952284c138974de4f8790edba8aac14"
+        },
+        {
+          "name": "FirstFlight_05_Quad_4K.mp4.part015",
+          "offset": 377487360,
+          "raw": 21985759,
+          "size": 21985759,
+          "sha256": "57cc5596db9efed0f158a38fd51d91b9235eef2bb74c0556ff483fb88ccc6381"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_PICO_Preview_48fps_1080p.mp4",
+      "bytes": 307589072,
+      "mode": 420,
+      "sha256": "9e04243c151577ae7a72d948128cdbe75d1a79b7e5bcbc1382aebaa4d68f5566",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c516c7713d0e4930d23bf2d0890dc3cc05d1314dfc7c6f339abf29eb99e03282"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "0b398c19623228336f8a62062e0f9034bbaf7337184f7b7628f85d9db0378f2a"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "1b9300835fefbfe9d77a1be855c3fda25c1c8b5db98481b0443efac8f9b15537"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "490d386890540cb18d834c5a9cf31167e8d8b19f144df68ff7e15b53896816a8"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "10177fda78b787762f34f02047c08ce6bd8e4d387b5291e808d2295dc5b94a32"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "3ba227bba628cd407a9c5b7e302e453e3831c2f0a27a287cbbdbd4c8fd2df2cb"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part006",
+          "offset": 150994944,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "e3314771837587ec4e3b7918ce80b47631afcef24c51633588ddd0ed2abe52ed"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part007",
+          "offset": 176160768,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "80b8934d0deb2faa9cf51264169c8b47b23d75157ee81a023f622977299c256c"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part008",
+          "offset": 201326592,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "25f6db0157836bb0446d9c86cb9fa4870f997736ebe2bdfb6363d4fd443dd68e"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part009",
+          "offset": 226492416,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "38bf8f837bb83c6cfe4935ca94b76edb237413c479c3dd9aeb0bed8ab0754d38"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part010",
+          "offset": 251658240,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "83eaa12204b65a194d395ffde62aba7c6dbe4632f8694e4bbb4724041998416a"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part011",
+          "offset": 276824064,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "359aa0626370e3ca0541f4e7983907e21abc4f0630239cca7e62d804837d094e"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_48fps_1080p.mp4.part012",
+          "offset": 301989888,
+          "raw": 5599184,
+          "size": 5599184,
+          "sha256": "a49ee8473284608ecc91dab95f82615a9c044285da022e88ca482043e50a7abc"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_PICO_Preview_1080p.mp4",
+      "bytes": 260616726,
+      "mode": 420,
+      "sha256": "1605f87e7d90ae88fb33cd1c17e8b130c53150ab3ed04fcea05b3de2555bdc77",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "ccd794b2278f16c2c334eca5cde5fca638f1a44fe2126a80ae7380c845be6c48"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "17619a0064dacd1a5f94e3426b35849e28177709f0cee490834270daf175f59f"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "81f720ab44b6de529911777d26a56e740467a95498762a38ca2efe55bb27981e"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "250f5e43cd94185b9fb3d072add6feab4e26dfab765039912a2ec493d8abf066"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "d8dbae41abd8cc92e99f7c702fb04c597d9e6f5a44193d00c6936986478f7b61"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "0ea17429c4ce2ae69fe85bae5a2c9a51c180a8b4ffd0f98359e995f3b16753d7"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part006",
+          "offset": 150994944,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "04699d4f30e17b2200087afcf785de661e01cf4c1ec7f32a199b675862f6a836"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part007",
+          "offset": 176160768,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "7df9f969d5036b1966c00e32325d31338a03871a8868e46d06c26a8a73b5418d"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part008",
+          "offset": 201326592,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "5bdcbbfce2487e13e62885b7e192f163bfb44baa7a8174866c7939f60bb74bb1"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part009",
+          "offset": 226492416,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "734f695cb20975efc0ce0a74ec978b1431bf72c024c3d6ef03d0a3ca0bd39cce"
+        },
+        {
+          "name": "FirstFlight_05_PICO_Preview_1080p.mp4.part010",
+          "offset": 251658240,
+          "raw": 8958486,
+          "size": 8958486,
+          "sha256": "52f07d5edc11310be55608b096d9038dd10ea3c9be5bf2acacacbe34236fb8bd"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/39秒动作试看/FirstFlight_05_Highlights_8K_48fps_360.mp4",
+      "bytes": 158732005,
+      "mode": 420,
+      "sha256": "bd235dd10067bdc8fccfc05462f7726e3060b90d72e7ffd9b1c14b07ebc05701",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "495a95da0abb08d29a188e8ba3fd3b509b700617300d6861dfd86cf9ee0610fb"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "fe59f09113d6bb2e469ec0199f286363e84737b8195a1c46d88c7bcd70d2e40c"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "6c6f0c23f292a9d3527eb6e6050e77f2ddc982258196957d58fb9ae4fb20756d"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "8b0f8308a4bf57196b35b4e5bf46e98d19aff50c7c2597e361dedf3873850c59"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "ba892941c2072e1fc2e16b46623505125e1f63df0b25d131b37dc1dcb0f1c6f0"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "37a9abf93746fc2ee45941b234069195fad1bb9bd975974d4f03f27cd624edbc"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_8K_48fps_360.mp4.part006",
+          "offset": 150994944,
+          "raw": 7737061,
+          "size": 7737061,
+          "sha256": "23e6cddee95ccbe5760fc461fdeee311ad6d768cfa74334596dc04e09a9af724"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/39秒动作试看/FirstFlight_05_Highlights_48fps_1080p.mp4",
+      "bytes": 65408136,
+      "mode": 420,
+      "sha256": "83bb7263bb872d91ecfb0da935b89913987b0cfc38071c81bef3fc1080c24d91",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Highlights_48fps_1080p.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "47eb703ec368ab405fbc764f45c646b87b9c6849f61d4ff02f1cd4ec0f24f108"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_48fps_1080p.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4b417e98c53e0993829e0fce83eb69fdbb84892e3f656cf2e3d5698a2aff7d98"
+        },
+        {
+          "name": "FirstFlight_05_Highlights_48fps_1080p.mp4.part002",
+          "offset": 50331648,
+          "raw": 15076488,
+          "size": 15076488,
+          "sha256": "73b8abaa23e189165a4d3067f8903bf59837038407ff204a0053ec03e66e42ec"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_Roll_12s_8K_48fps_360.mp4",
+      "bytes": 47119385,
+      "mode": 420,
+      "sha256": "67f9fda49e5b08ee9e1580af763dc04c369954e2cd8b29e7a9dec2845d161ce8",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Roll_12s_8K_48fps_360.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "831aef3d7128d070ea771265350631ce68b5c81f812a804c161d1db8ecc96585"
+        },
+        {
+          "name": "FirstFlight_05_Roll_12s_8K_48fps_360.mp4.part001",
+          "offset": 25165824,
+          "raw": 21953561,
+          "size": 21953561,
+          "sha256": "420d6e404148115475258235514ac0c2b1019ef9bb0caf073ff4bc37bcfe194a"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_04_vs_05_Roll.mp4",
+      "bytes": 26232895,
+      "mode": 420,
+      "sha256": "7e87b98240c2a24ba0c3a6584b23b61287be3a98d1c33b311f89a9b0638e4e2e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_04_vs_05_Roll.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4fa063fca1ac51a4481e294b7f1189c5e34fc800e4e6a823e0c7604d3b6cfb18"
+        },
+        {
+          "name": "FirstFlight_04_vs_05_Roll.mp4.part001",
+          "offset": 25165824,
+          "raw": 1067071,
+          "size": 1067071,
+          "sha256": "4e730d5d07fed28116f9fb9d4a18e1099f7ca86d302b39f9f726a5afd3cc0a04"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_Roll_12s_1080p.mp4",
+      "bytes": 19917886,
+      "mode": 420,
+      "sha256": "db9af8cf9467f12923747012cee0bd59c7feae5f166376a9a7f2bc1781e09d3b",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Roll_12s_1080p.mp4",
+          "offset": 0,
+          "raw": 19917886,
+          "size": 19917886,
+          "sha256": "db9af8cf9467f12923747012cee0bd59c7feae5f166376a9a7f2bc1781e09d3b"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_Trajectory.html",
+      "bytes": 126522019,
+      "mode": 420,
+      "sha256": "8f36ec65839bc3365bf6401599cdfe064de57b71bb89750be744acd133d39c17",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Trajectory.html.part000.zlib",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 12195836,
+          "sha256": "ea02cd8e5b8786c564ef055ccb8c0adf4b42d25b0550736e9fd720de28be9a28"
+        },
+        {
+          "name": "FirstFlight_05_Trajectory.html.part001.zlib",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 17361837,
+          "sha256": "cdc539af11e1cc50a8aaa22139992f3aed74bca3d2e49bafa10fa1307386f180"
+        },
+        {
+          "name": "FirstFlight_05_Trajectory.html.part002.zlib",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 17510918,
+          "sha256": "77112c1a70b54059ac9c13f71a7b2c1fab74fdd8b04c990adaddc698658ed60d"
+        },
+        {
+          "name": "FirstFlight_05_Trajectory.html.part003.zlib",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 19465868,
+          "sha256": "e624614307b390160715c48ea6f4eca627bc44e889ac20cb0f724e5313ce54ed"
+        },
+        {
+          "name": "FirstFlight_05_Trajectory.html.part004.zlib",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 19342837,
+          "sha256": "0f0ec2de7c9c762b277f3f7f18f15c7a22b715e38ffe72c487b6bb6233e818f7"
+        },
+        {
+          "name": "FirstFlight_05_Trajectory.html.part005.zlib",
+          "offset": 125829120,
+          "raw": 692899,
+          "size": 223434,
+          "sha256": "37c6593e61210f2c80f8c3fa3afe3ae8e329358ce3256f14c4bb926e05a59513"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/05_云层修复对照.html",
+      "bytes": 19095623,
+      "mode": 420,
+      "sha256": "036aba5c466e7850339f32b91d1033147164c8c6a560c5712d2e022740b03dc1",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-0838e3036646.html",
+          "offset": 0,
+          "raw": 19095623,
+          "size": 19095623,
+          "sha256": "036aba5c466e7850339f32b91d1033147164c8c6a560c5712d2e022740b03dc1"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_Frames.csv",
+      "bytes": 1186409,
+      "mode": 420,
+      "sha256": "ecc25602f63a237f17988a9ab84ef962811808dc9e8014d78f914a0c51050e25",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_Frames.csv",
+          "offset": 0,
+          "raw": 1186409,
+          "size": 1186409,
+          "sha256": "ecc25602f63a237f17988a9ab84ef962811808dc9e8014d78f914a0c51050e25"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/六向环顾.jpg",
+      "bytes": 424580,
+      "mode": 420,
+      "sha256": "ec75f127703ed155a116b0f1cdb4f701d3e33ec45344dad2ba598e53ba420ad9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-77be9eaa9eb8.jpg",
+          "offset": 0,
+          "raw": 424580,
+          "size": 424580,
+          "sha256": "ec75f127703ed155a116b0f1cdb4f701d3e33ec45344dad2ba598e53ba420ad9"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/00_初次飞行_05.html",
+      "bytes": 312443,
+      "mode": 420,
+      "sha256": "45f78b7d712fd9fb70ee82e31156adf90a4f7481ce97a5237bf1d8617df8c1a5",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-6cb0afea3b57.html",
+          "offset": 0,
+          "raw": 312443,
+          "size": 312443,
+          "sha256": "45f78b7d712fd9fb70ee82e31156adf90a4f7481ce97a5237bf1d8617df8c1a5"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/原片白模与第一视角.jpg",
+      "bytes": 294266,
+      "mode": 420,
+      "sha256": "cae3d59b0b8427f0845238bce3ec647249546f84fbfe32f405595708ea0ea3e1",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-b9b27c0bfb32.jpg",
+          "offset": 0,
+          "raw": 294266,
+          "size": 294266,
+          "sha256": "cae3d59b0b8427f0845238bce3ec647249546f84fbfe32f405595708ea0ea3e1"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/峡谷.jpg",
+      "bytes": 229326,
+      "mode": 420,
+      "sha256": "7132725cfb05b9e47480776dbdc5fe86d0dff40d15448be7aeb7bce0a1a4be36",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-b0c9709b14dd.jpg",
+          "offset": 0,
+          "raw": 229326,
+          "size": 229326,
+          "sha256": "7132725cfb05b9e47480776dbdc5fe86d0dff40d15448be7aeb7bce0a1a4be36"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/三跳同帧.jpg",
+      "bytes": 209379,
+      "mode": 420,
+      "sha256": "b38f74c9a1b95db6b33c6c1c49492a0f316395b8f2cd5256cc4dd386053a27ca",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-05b78dc7d375.jpg",
+          "offset": 0,
+          "raw": 209379,
+          "size": 209379,
+          "sha256": "b38f74c9a1b95db6b33c6c1c49492a0f316395b8f2cd5256cc4dd386053a27ca"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/贴水.jpg",
+      "bytes": 197714,
+      "mode": 420,
+      "sha256": "d8c52a7133c3fe8217e661cf699dffaf077a304fb60c78d367965744997a47b2",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-e304941d5091.jpg",
+          "offset": 0,
+          "raw": 197714,
+          "size": 197714,
+          "sha256": "d8c52a7133c3fe8217e661cf699dffaf077a304fb60c78d367965744997a47b2"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/动作试看.jpg",
+      "bytes": 189821,
+      "mode": 420,
+      "sha256": "707c4dbb4a2eb45bc8df40656b51f1df94090750b599619a475c0302d3c336c0",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-5d7d57c7606e.jpg",
+          "offset": 0,
+          "raw": 189821,
+          "size": 189821,
+          "sha256": "707c4dbb4a2eb45bc8df40656b51f1df94090750b599619a475c0302d3c336c0"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/蓄力与起飞.jpg",
+      "bytes": 185023,
+      "mode": 420,
+      "sha256": "f745ffe84e36d64cdd274749847369982f980e043fd2291bd9eff22443584134",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-c851464bca43.jpg",
+          "offset": 0,
+          "raw": 185023,
+          "size": 185023,
+          "sha256": "f745ffe84e36d64cdd274749847369982f980e043fd2291bd9eff22443584134"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/穿云.jpg",
+      "bytes": 182638,
+      "mode": 420,
+      "sha256": "82585cd672203f0a5fcec9d260ae21b81c401a7d6e6a2dc9b6cf846b8b86c6b5",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-06fc67997be7.jpg",
+          "offset": 0,
+          "raw": 182638,
+          "size": 182638,
+          "sha256": "82585cd672203f0a5fcec9d260ae21b81c401a7d6e6a2dc9b6cf846b8b86c6b5"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/三跳测量范围.jpg",
+      "bytes": 139053,
+      "mode": 420,
+      "sha256": "d74cb56a3965513aba82de36f92111b5e2d15576101ebc8209db8658486e0ad7",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-445802d159c9.jpg",
+          "offset": 0,
+          "raw": 139053,
+          "size": 139053,
+          "sha256": "d74cb56a3965513aba82de36f92111b5e2d15576101ebc8209db8658486e0ad7"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/四路同帧.jpg",
+      "bytes": 110753,
+      "mode": 420,
+      "sha256": "c16690180291d861c5712919807510418c6727739032e2a4d9e53475bc347455",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-bbd9ec176b27.jpg",
+          "offset": 0,
+          "raw": 110753,
+          "size": 110753,
+          "sha256": "c16690180291d861c5712919807510418c6727739032e2a4d9e53475bc347455"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/穿山与滑停.jpg",
+      "bytes": 104494,
+      "mode": 420,
+      "sha256": "b1b0dd0417cddd6b1948ef9e2286cca45ecf1049b0ad9c217844c98bc14dbe57",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-c505619abb9a.jpg",
+          "offset": 0,
+          "raw": 104494,
+          "size": 104494,
+          "sha256": "b1b0dd0417cddd6b1948ef9e2286cca45ecf1049b0ad9c217844c98bc14dbe57"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/末帧对照.jpg",
+      "bytes": 93629,
+      "mode": 420,
+      "sha256": "4f25e42a790870af7f951234c300e5e76f3330b909de045c263315e3054b1cff",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-31047dd027f2.jpg",
+          "offset": 0,
+          "raw": 93629,
+          "size": 93629,
+          "sha256": "4f25e42a790870af7f951234c300e5e76f3330b909de045c263315e3054b1cff"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/轨迹图/穿过凝结环.jpg",
+      "bytes": 86884,
+      "mode": 420,
+      "sha256": "a79b54c3be12a4e67d3358cb628f9ccbb3f00c33544f52a2da6f1bce230cb582",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-c166b4a591da.jpg",
+          "offset": 0,
+          "raw": 86884,
+          "size": 86884,
+          "sha256": "a79b54c3be12a4e67d3358cb628f9ccbb3f00c33544f52a2da6f1bce230cb582"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/05_全程轨迹复核.md",
+      "bytes": 7436,
+      "mode": 420,
+      "sha256": "589d37c89d41b716338a3ce2f7ff339f9e0ca44d08a39ea27a8acc41cb28684b",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-d076f8656512.md",
+          "offset": 0,
+          "raw": 7436,
+          "size": 7436,
+          "sha256": "589d37c89d41b716338a3ce2f7ff339f9e0ca44d08a39ea27a8acc41cb28684b"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/39秒动作试看/复制39秒高帧率试看到PICO.command",
+      "bytes": 487,
+      "mode": 493,
+      "sha256": "c8acf329eead514c754b27ca2e1a6190648cdc57ab91bd97da1dc71cc572ad5f",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-5ea3b8115ef7.command",
+          "offset": 0,
+          "raw": 487,
+          "size": 487,
+          "sha256": "c8acf329eead514c754b27ca2e1a6190648cdc57ab91bd97da1dc71cc572ad5f"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/复制12秒翻身试看到PICO.command",
+      "bytes": 484,
+      "mode": 493,
+      "sha256": "8a5095c4a419283c57d3041cbb78a29463fee8b5433a0eb3e028cdee0da30c3c",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-6b1aaae51b5f.command",
+          "offset": 0,
+          "raw": 484,
+          "size": 484,
+          "sha256": "8a5095c4a419283c57d3041cbb78a29463fee8b5433a0eb3e028cdee0da30c3c"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/复制05高帧率版到PICO.command",
+      "bytes": 473,
+      "mode": 493,
+      "sha256": "5a7b6bff882e859fd17790724e67c2c380095ac2c1b4267023757e60c8cb43e2",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-2ba238007c3f.command",
+          "offset": 0,
+          "raw": 473,
+          "size": 473,
+          "sha256": "5a7b6bff882e859fd17790724e67c2c380095ac2c1b4267023757e60c8cb43e2"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/复制05原帧率版到PICO.command",
+      "bytes": 465,
+      "mode": 493,
+      "sha256": "ec419c23c9c99f3aa93627a2a908eed4967bc31a6986ca72ab8220d79bb6961e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-1ffa3d751b24.command",
+          "offset": 0,
+          "raw": 465,
+          "size": 465,
+          "sha256": "ec419c23c9c99f3aa93627a2a908eed4967bc31a6986ca72ab8220d79bb6961e"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_8K_360.mp4",
+      "bytes": 1145579195,
+      "mode": 420,
+      "sha256": "b4f84f579fc9230ad379886aae6f0820622c12ed7eb7f6c6e96ba1b1e4fbd814",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "1d433b882beba286857c974a79985bd346076e274323eb5aa32f9d4d96fef79c"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "8056b3ea6b58a37aa270dad0b766fe57682f708422a3959c69441a64e3dfd9e5"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "a9474e1dd8053fe56c0d3352763a054eda42ba067a2b47f43dc4ac1b6c707e66"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "43846d32fd9be4cbaeb67be0ed3c87f4d453e507cdec412f2effb44814f870c0"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "856599fbd9fd3d85c26f3abacf2daec2756c70550467680463057ba4287b47b2"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "65056cd126d5472ed39c00dbbe1132f687c898ab506c565a9d0a4e07836d2e9b"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part006",
+          "offset": 150994944,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "5214985328546fc278490133fdab01e64de121e041b1ee9361588669e203e316"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part007",
+          "offset": 176160768,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "bdfaa249c7b78eae8f5f572cd4111c0e487bbf1be2883d25cab3e7ed4e6bdabd"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part008",
+          "offset": 201326592,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "36e0c51714fa048c8a600a6810fc8b6f8ea73696424aec57a5d38657d04f0c12"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part009",
+          "offset": 226492416,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "965c518b063f15986fa23017539a7cd968ad8e80477f52325eae70841f651d88"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part010",
+          "offset": 251658240,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "f5d32d61bebdbc5bb7a7b2251c75a847f37dec8519557a01683c45e7cba4db8c"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part011",
+          "offset": 276824064,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c01ee18478e761b6e69621d1ba69d70e84deeb52a11882d2c2ba1694afbc7ee5"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part012",
+          "offset": 301989888,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "cca21e38c84147e851fed1603aa59e1d2648aa2bd470c3551db6799931ca4833"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part013",
+          "offset": 327155712,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "1eeee41d3b7ceb38d6cb0cf89d16de2430dcd1741da8b75f42f518b55a79952b"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part014",
+          "offset": 352321536,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "6231699c9f88ef24a77611c230b95d5fe4b0071c67ddbd54bba3ede678a974ce"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part015",
+          "offset": 377487360,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "7637474ac8a6451c861a7599b698f6c6e9afa0632f5347d2ba450b0f8f073d87"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part016",
+          "offset": 402653184,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "7958bbe37527089e69c77210b9f3754f52c19cddf0ac3c85c37eadd9abfb34a6"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part017",
+          "offset": 427819008,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "007ea341e96c75d239e0d2f406156131803b1f50eabea4eef31a4f8374c69e65"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part018",
+          "offset": 452984832,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "a6a365d30ce41d8f45e9b7304d9dfb234a329eb64e7b27ffbfb2a40b260739cf"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part019",
+          "offset": 478150656,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "cf5d7699a94390f51800420f49a5ed36ad595ecca9643a825f5f3386d8880b21"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part020",
+          "offset": 503316480,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "d7ed01eaa99f425dd2ea70ddcbd8077cff5b385acd72585dbf466eb68e232544"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part021",
+          "offset": 528482304,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "9e3578cfb9da93e09ce2053b473cf11df63bfdb865fd559688b135af03bba68c"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part022",
+          "offset": 553648128,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "04eef0fba606f233508dcf8587316eb95179f9524ef2f8d1b23e9b9327163295"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part023",
+          "offset": 578813952,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "7490afbe18e2b4e10303097f73d109421ba923e3cb29058367b85d4a6aeec1e4"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part024",
+          "offset": 603979776,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "6ab46a84cd3cdb313cc260ffe586c4269768d9d70a12c90976134dffc63eab41"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part025",
+          "offset": 629145600,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "84e33b7b39f88639a8519a264872c02b766e0793be5e5a382c2727b65658ffa9"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part026",
+          "offset": 654311424,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c9a1f6388778ed91ff7ee0a028a39ba9701474d468769c715cf76f5193106edf"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part027",
+          "offset": 679477248,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4082f2b6b0344e0b8cdec274361ea6fc054f1109da7f280ace20b7e92c94bb3a"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part028",
+          "offset": 704643072,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "3e8a75c8b2baef73bda7ca1e2ec481a415d3181c5b5c86216ba0ea45f0f5d878"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part029",
+          "offset": 729808896,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "04cff582b4326db2eafca4ce35a64886c1e6ae91e21993e095d2ef52d4201b18"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part030",
+          "offset": 754974720,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "dd391f06e5348801f79192eff7077ba9c9536abb8e44ab8ff0a38d0bc5814cf2"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part031",
+          "offset": 780140544,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "97aa16a2b0e117e37dae14885342e8e97fe4688f21625d852ff1c9c1a9a38ebb"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part032",
+          "offset": 805306368,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "7389201802571a43d94af8ab02d443e159466cc523dfc7c911400547cac91eb3"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part033",
+          "offset": 830472192,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "a15964afdda53d5e7a46487fa58d81a5b45aa1bb3c616da84c10bbf6f112ce00"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part034",
+          "offset": 855638016,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4246bbb36f3acd0faf7674a7c5b6481f7d00fe0265e2b58c87888ea0cb556145"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part035",
+          "offset": 880803840,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "78d52f28d484bba78c31ac8531b0bfe988d1125001417ea91b14ad4c88530f58"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part036",
+          "offset": 905969664,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "700a1034de447b1ccb52ce59bbaf2e7a70ad5f99f1b1583a1623666b6e2e8c89"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part037",
+          "offset": 931135488,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "498dd4e5c389dbcb32912f9e072cac4a9cdd67d658ee37fcf0d210ad08a13143"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part038",
+          "offset": 956301312,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "b6f37a06a4fd7899e45f823781996113d41eec20bb98fd589c5d83c8825c4f05"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part039",
+          "offset": 981467136,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "eebbe7a6d8baf817958ae5c5d144a66215df841334c9894c7dfec02a1d908392"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part040",
+          "offset": 1006632960,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "289802f4f5698637251a8435192722e66eead77c27b7e5d1f0d6345e2731be94"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part041",
+          "offset": 1031798784,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "5ef4c5d119ab5cc0571422f63d04bc3c131606900eb76b5d72584be08a48e780"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part042",
+          "offset": 1056964608,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "f646bd3eb3664df77e5300b8185f31bc12f06c53dc2a2df0a7306386e82d37c4"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part043",
+          "offset": 1082130432,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "0a3fe17bb89215e1bc9c385bd8b14eede25151f730c3065bef9bce4b886c6b71"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part044",
+          "offset": 1107296256,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4a517188e158c76c747619f579b985c945a741622fd644cfacfdcaa583eef890"
+        },
+        {
+          "name": "FirstFlight_05_8K_360.mp4.part045",
+          "offset": 1132462080,
+          "raw": 13117115,
+          "size": 13117115,
+          "sha256": "b6b8073292d6136fdbeb824eb8c626f412c34ceab8d62765378691d108ff27af"
+        }
+      ]
+    },
+    {
+      "path": "film/work/05_云层修复前/FirstFlight_05_8K_48fps_360.mp4",
+      "bytes": 836585107,
+      "mode": 420,
+      "sha256": "ffdc0180b2923b53b0ba904c06fd9e3aaf32ed97b64ca091c410bcde2c630d52",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4e431cf22380889ffb4cfae8f14af868ceff4f338752588cd8591db002fd3083"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "852ee01d3a1563d04b298bbceb52140434a63bcd1cf19ed0c8650441ba3e1ac9"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "e333787863d0930f7055c12f507512b422d58f0a7c024edc2f2f4488785dcb75"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "cd65524aeafb88c4bd90d2927caa6fa4659fa7b5ba6196d68eb15c7ea890df52"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "61c85ab3a9f188650b7f039fa0d824f902effc8dc7a5a0a5066bb30534dec23e"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "e48fa12abc11420fc8589a56fce80aa25dc7e8c22c58742dcce5633f9fd87785"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part006",
+          "offset": 150994944,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "3ea6c50390e0dcd2eb6287c78f2ea8d2eb8486388b771bcfaf689bbfe8d3d07f"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part007",
+          "offset": 176160768,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "8b8d1130cc187cfa1de22a6fce03b04db057fe3b5aabef23edd51304f14fd5f8"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part008",
+          "offset": 201326592,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "9f57a9f8b1c878d8ab107999df85f6ce3a73bb9dd7c03cf21355e4563e0c3444"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part009",
+          "offset": 226492416,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "926a99783d829c700e348fb709fb4864ef8034a0a3eb1bba6f8d95ed027e2979"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part010",
+          "offset": 251658240,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "4de30d758883973a7c1ebf383c582883f6094d46b964c072e7808191adf9e322"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part011",
+          "offset": 276824064,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "6052292dc0d31a2dd05130d4be2bc79bd5c380853218918c230205df8056f0ec"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part012",
+          "offset": 301989888,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "693199455fabc74a14d779d2f92879fa9e5d842bdefeb5a0b2648fde309b82a8"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part013",
+          "offset": 327155712,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "03167265eb8426dce3ad12b9e2df7e96f9c12fa225b10f2c3c9aaac3d5c54463"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part014",
+          "offset": 352321536,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "1c92f556774ac0c6ae23ada927b704c32d9a2e6569aa077b48f5ccf6280e8c63"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part015",
+          "offset": 377487360,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "9011608f9d8fb5769f2d70d7a5d3de395896cb2c08988464f6958f123726d164"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part016",
+          "offset": 402653184,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "94018f9496796c396402123df22225893a1ac6b2c5ebf145ace13ddb528ee216"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part017",
+          "offset": 427819008,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "58c6dd16a52b9f96bb1d7ab32c819968a48e7563020289b5d43c2d5fe534b987"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part018",
+          "offset": 452984832,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c879960fae5d7c23f54fe625bf09556b868a10fe15b37ef0c1d6400c200cb6ad"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part019",
+          "offset": 478150656,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "ce1438817e603d80e580a8c7ff51e9d01a009ea06317bb169963e5642a9fdde6"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part020",
+          "offset": 503316480,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "bfe29c8e6ecd7b4e0c426d9728dfcb205e8e50a67ecb1f0b9312dfd9279ce0f2"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part021",
+          "offset": 528482304,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "66461c475e4dd1ba902d5703a79af70df83116ddc24a736b243ada1a1505a0fb"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part022",
+          "offset": 553648128,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "b3be9bccf67b0da926af2dab037b3383bc1ea7146281806fb676d3a62622f940"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part023",
+          "offset": 578813952,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "dc9929bcc0f110aaeb8ab63362167ca4c4d27027f4e5558265fd9358fe37ac3b"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part024",
+          "offset": 603979776,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c6779d0f45b227ca6f661951b7a909f7b4dd0abe355409f59d7647e80e63a5be"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part025",
+          "offset": 629145600,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "504976db171cc6d6f4dff07a893076940e493e5ee8abc4e426463df87afdb335"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part026",
+          "offset": 654311424,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "47b5847ac2960e5958104312d7d00160751c068f48a41f815481f3f00af22137"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part027",
+          "offset": 679477248,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "91949322393208aa6b30c29b6f4df6a934ddc1b1fd7b39a53fd69eda759280a4"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part028",
+          "offset": 704643072,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "00753c799447c300a54b58fd4122209d8a950719ef35b3454290e3eadb9af82b"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part029",
+          "offset": 729808896,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "06ddb0d2d63044123f5fb9b420bf7221c4be7bed20bbc8e8cb06c562dc31ebde"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part030",
+          "offset": 754974720,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "3ff5a01bafeb7f1760a5ab09e09dd3f61a54e9b1549eec392a373f4ad74931bb"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part031",
+          "offset": 780140544,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "f9a5f9444ee361a25b245a5e43e0a8b32afb23c4ccbc251b073b3ae7d635e634"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part032",
+          "offset": 805306368,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "26f0330fa177ba360f8f147ba8f647a1e490cd3093243f5cd2bfe9e19df4a215"
+        },
+        {
+          "name": "FirstFlight_05_8K_48fps_360.mp4.part033",
+          "offset": 830472192,
+          "raw": 6112915,
+          "size": 6112915,
+          "sha256": "c20efffe7c25804bebcff8b147b78732a78dc135d0b0bbc8a9271549ea62f5c2"
+        }
+      ]
+    }
+  ]
+}

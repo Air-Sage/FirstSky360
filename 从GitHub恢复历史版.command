@@ -3,7 +3,7 @@ set -eu
 cd -- "${0:A:h}"
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 if [[ "${1:-}" == --check ]]; then
-  for tag in flight-04 studies-01 hands-06 render-06 legacy-03 production-06; do
+  for tag in flight-04 studies-01 hands-06 render-06 legacy-03 production-06 flight-05 flight-05-original; do
     /usr/bin/python3 -B tools/releases.py list "$tag" > /dev/null
   done
   print -r -- "已核对本地版本清单。"
@@ -21,6 +21,8 @@ print -r -- "
     4   06 全景单帧渲染所需资产
     5   早期完整观影页、白模轨迹与校准片
     6   06 剪辑与配套素材，含白模和分镜参照
+    7   05 翻身掠地，云层已修复
+    8   05 云层修复前，恢复到独立目录
     0   退出
 "
 printf '%s' '选择要恢复的版本　'
@@ -32,6 +34,8 @@ case "$answer" in
   4) tag=render-06 ;;
   5) tag=legacy-03 ;;
   6) tag=production-06 ;;
+  7) tag=flight-05 ;;
+  8) tag=flight-05-original ;;
   *) exit 0 ;;
 esac
 print -r -- "已保存的文件会先核对 SHA-256。遇到本地修改会保留原文件并退出。"

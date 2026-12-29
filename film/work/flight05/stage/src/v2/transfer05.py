@@ -11,7 +11,9 @@ def checked(test=False,smooth=False,highlights=False):
     if sum((test,smooth,highlights))>1:raise ValueError('每次只能选择一部影片。')
     name='FirstFlight_05_Roll_12s_8K_48fps_360.mp4' if test else 'FirstFlight_05_8K_360.mp4'
     if smooth:name='FirstFlight_05_8K_48fps_360.mp4'
-    folder=film/'delivery'/'05_翻身掠地'
+    folder=film/'work'/'05_云层修复前'
+    archived=folder.is_dir()
+    if not archived:folder=film/'delivery'/'05_翻身掠地'
     item=folder/name; target=582 if test else (9762 if smooth else 4881)
     audit=stage/'work/v05'/('test-audit.json' if test else 'release-audit.json')
     if smooth:audit=stage/'work/v05/smooth-audit.json'
@@ -36,6 +38,7 @@ def checked(test=False,smooth=False,highlights=False):
     tag='05_初次飞行_翻身掠地_12秒试看_48fps_8K' if test else '05_初次飞行_翻身掠地_完整版_8K'
     if smooth:tag='05_初次飞行_翻身掠地_高帧率_48fps_8K'
     if highlights:tag='05_初次飞行_39秒动作试看_48fps_8K'
+    if archived:tag=tag.replace('05_初次飞行','05_云层修复前_初次飞行',1)
     return item,m['sha256'],m['size'],f"{DIR}/{tag}_{m['sha256'][:10]}_360.mp4"
 def main():
     if set(sys.argv[1:])-{'--check','--test','--smooth','--highlights'}:raise ValueError('支持 --test、--smooth、--highlights、--check。')

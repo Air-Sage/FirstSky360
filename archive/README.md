@@ -9,11 +9,15 @@
 | `hands-06` | 可编辑的手模、手部动作、对照与 8K 试看 |
 | `render-06` | 06 版全景单帧渲染需要的 34 项场景资产，不含声音 |
 | `production-06` | 分镜参考、英语音轨、白模、贴图、逐帧触雪形变和旧版路径数据 |
+| `flight-05` | 翻身掠地、云层修复对照、轨迹台、全景影片与配套预览 |
+| `flight-05-original` | 云层修复前的同机位影片和页面，恢复到 `film/work/05_云层修复前` |
 | `flight-04` | 远跃与太空版，含原帧率和高帧率两部影片及配套页面 |
 | `legacy-03` | 早期观影页、试飞节选、全景与穿山、人物跟拍、轨迹台和 PICO 校准片 |
 | `studies-01` | 早期三跳、穿山、二次起飞和翻身试片，白模中间文件 |
 
 影片节选用于个人学习和制作对照。原片与第三方素材的权利归各自的权利人所有。
+
+标记为 Pre-release 的版本正在上传或核验，可能尚未收齐清单中的文件。05 两版分别恢复到不同目录，完整恢复后可使用各自目录中的 PICO 复制脚本。历史版在头显上的文件名会注明「云层修复前」。
 
 ## 恢复文件
 
@@ -24,6 +28,8 @@ python3 tools/releases.py list hands-06
 python3 tools/releases.py plan flight-04
 python3 tools/releases.py restore hands-06
 python3 tools/releases.py restore production-06
+python3 tools/releases.py restore flight-05
+python3 tools/releases.py restore flight-05-original
 python3 tools/releases.py restore flight-04
 python3 tools/releases.py restore studies-01
 ```
@@ -32,6 +38,7 @@ python3 tools/releases.py restore studies-01
 
 ```sh
 python3 tools/releases.py restore hands-06 Contact.blend SideCamera.blend
+python3 tools/releases.py restore flight-04 FirstFlight_04_Trajectory.html FirstFlight_03_vs_04.mp4
 ```
 
 工具按清单从 GitHub 下载，校验每一段，必要时解压并拼接，最后核对完整文件的 SHA-256。若本地文件已被修改，恢复程序会保留本地内容并停止。仓库中的分段文件请通过工具恢复。文件名完整的单个 MP4、GLB 和 Blender 文件也可以从 Releases 直接下载。
@@ -81,6 +88,8 @@ python3 tools/clip06.py --start 2982 --frames 96 --smooth --width 3840
 输出保存在 `.recovery`。用 `--start 0 --frames 4881 --width 7680` 可重绘完整 8K 画面。先加上 `--plan` 可只查看分段。第 2982–3541 帧采用触雪时的受力姿态，前后采用常规动作。工具按帧切换两套动作，用同一个编码器连续写入。这个工具方便改完模型后重看一段，硬件重新压制的字节可能不同。取回原文件请使用恢复命令。
 
 ## 实际核验
+
+- [04 归档页恢复记录](qa/restore-04-pages.json)。从公开仓库恢复原观影页和轨迹复核说明，分别验证替换前后的文件摘要。
 
 - [第 3026 帧全景参考](qa/isolated-3026.png) · [独立重建记录](qa/isolated-3026.json)。以 1536 × 768、每像素两次采样渲染。用 GitHub 读回的摘要核实 34 项本地输入后，将它们复制到独立工作区。重新生成地形、编译并渲染，这次生成的 PNG 与对照文件哈希相同。
 - [从 GitHub 下载后重建的记录](qa/restore-public-3026.json)。在独立目录恢复 34 项场景输入，逐个核对原文件的 SHA-256，重新编译并生成第 3026 帧。新渲染的 1,179,648 个像素中有 4 个与参考帧不同。每通道的平均绝对偏差约为 0.00001 个 8 位色阶。

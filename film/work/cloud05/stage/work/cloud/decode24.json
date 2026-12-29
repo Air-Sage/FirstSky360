@@ -1,0 +1,322 @@
+{
+  "coverage": {
+    "changed": 3098,
+    "max_other_weight": 1.4904839190421626e-05
+  },
+  "measure": {
+    "sha": "9f36705efc3cef992502903b92e229a283dbfd2028b938d7d72d8fb41b172e0b",
+    "preview": "2b8a824fb529e550faed7d1ffacb90bcb0ebb51b5c60fc40c865ae32fb1d1598",
+    "focus": [
+      {
+        "frame": 1582.0,
+        "projection": "front",
+        "before": {
+          "mae": 3.168,
+          "p99": 12.0,
+          "band_rms": 2.21828
+        },
+        "after": {
+          "mae": 1.8644,
+          "p99": 5.0,
+          "band_rms": 0.47032
+        }
+      },
+      {
+        "frame": 1582.0,
+        "projection": "front",
+        "before": {
+          "mae": 2.7793,
+          "p99": 11.0,
+          "band_rms": 2.131
+        },
+        "after": {
+          "mae": 1.4241,
+          "p99": 4.0,
+          "band_rms": 0.49229
+        }
+      }
+    ],
+    "directions": [
+      {
+        "frame": 1590.0,
+        "projection": "front",
+        "before": {
+          "mae": 2.6076,
+          "p99": 11.0,
+          "band_rms": 1.41256
+        },
+        "after": {
+          "mae": 1.8985,
+          "p99": 6.0,
+          "band_rms": 0.57001
+        }
+      },
+      {
+        "frame": 1590.0,
+        "projection": "_back",
+        "before": {
+          "mae": 2.5947,
+          "p99": 15.0,
+          "band_rms": 1.43448
+        },
+        "after": {
+          "mae": 1.9165,
+          "p99": 8.0,
+          "band_rms": 0.6844
+        }
+      },
+      {
+        "frame": 1590.0,
+        "projection": "_down",
+        "before": {
+          "mae": 2.0433,
+          "p99": 9.0,
+          "band_rms": 0.66616
+        },
+        "after": {
+          "mae": 2.0252,
+          "p99": 8.0,
+          "band_rms": 0.56988
+        }
+      },
+      {
+        "frame": 1590.0,
+        "projection": "_side",
+        "before": {
+          "mae": 3.0235,
+          "p99": 15.0,
+          "band_rms": 1.71126
+        },
+        "after": {
+          "mae": 2.1551,
+          "p99": 10.0,
+          "band_rms": 0.70488
+        }
+      },
+      {
+        "frame": 1608.0,
+        "projection": "front",
+        "before": {
+          "mae": 2.8635,
+          "p99": 13.0,
+          "band_rms": 1.05203
+        },
+        "after": {
+          "mae": 1.9266,
+          "p99": 6.0,
+          "band_rms": 0.54792
+        }
+      },
+      {
+        "frame": 1608.0,
+        "projection": "_back",
+        "before": {
+          "mae": 2.9109,
+          "p99": 19.0,
+          "band_rms": 1.09927
+        },
+        "after": {
+          "mae": 1.7984,
+          "p99": 7.0,
+          "band_rms": 0.61073
+        }
+      },
+      {
+        "frame": 1608.0,
+        "projection": "_down",
+        "before": {
+          "mae": 2.1713,
+          "p99": 10.0,
+          "band_rms": 0.64815
+        },
+        "after": {
+          "mae": 1.9616,
+          "p99": 8.0,
+          "band_rms": 0.56332
+        }
+      },
+      {
+        "frame": 1608.0,
+        "projection": "_side",
+        "before": {
+          "mae": 3.7975,
+          "p99": 25.0,
+          "band_rms": 1.64033
+        },
+        "after": {
+          "mae": 2.0233,
+          "p99": 8.0,
+          "band_rms": 0.60941
+        }
+      },
+      {
+        "frame": 1723.0,
+        "projection": "front",
+        "before": {
+          "mae": 1.6157,
+          "p99": 6.0,
+          "band_rms": 0.53618
+        },
+        "after": {
+          "mae": 1.5594,
+          "p99": 5.0,
+          "band_rms": 0.47729
+        }
+      },
+      {
+        "frame": 1723.0,
+        "projection": "_back",
+        "before": {
+          "mae": 2.8155,
+          "p99": 14.0,
+          "band_rms": 1.78348
+        },
+        "after": {
+          "mae": 1.755,
+          "p99": 6.0,
+          "band_rms": 0.64253
+        }
+      },
+      {
+        "frame": 1723.0,
+        "projection": "_down",
+        "before": {
+          "mae": 2.5615,
+          "p99": 12.0,
+          "band_rms": 1.43019
+        },
+        "after": {
+          "mae": 1.8799,
+          "p99": 6.0,
+          "band_rms": 0.55944
+        }
+      },
+      {
+        "frame": 1723.0,
+        "projection": "_side",
+        "before": {
+          "mae": 2.4767,
+          "p99": 13.0,
+          "band_rms": 1.50293
+        },
+        "after": {
+          "mae": 1.8024,
+          "p99": 6.0,
+          "band_rms": 0.58948
+        }
+      },
+      {
+        "frame": 1823.0,
+        "projection": "front",
+        "before": {
+          "mae": 2.2866,
+          "p99": 9.0,
+          "band_rms": 0.94865
+        },
+        "after": {
+          "mae": 1.9185,
+          "p99": 6.0,
+          "band_rms": 0.62553
+        }
+      },
+      {
+        "frame": 1823.0,
+        "projection": "_back",
+        "before": {
+          "mae": 1.7713,
+          "p99": 8.0,
+          "band_rms": 0.68477
+        },
+        "after": {
+          "mae": 1.6479,
+          "p99": 6.0,
+          "band_rms": 0.57135
+        }
+      },
+      {
+        "frame": 1823.0,
+        "projection": "_down",
+        "before": {
+          "mae": 2.5095,
+          "p99": 9.0,
+          "band_rms": 1.16284
+        },
+        "after": {
+          "mae": 2.0432,
+          "p99": 6.0,
+          "band_rms": 0.66779
+        }
+      },
+      {
+        "frame": 1823.0,
+        "projection": "_side",
+        "before": {
+          "mae": 2.2781,
+          "p99": 9.0,
+          "band_rms": 0.93928
+        },
+        "after": {
+          "mae": 1.9246,
+          "p99": 6.0,
+          "band_rms": 0.61296
+        }
+      },
+      {
+        "frame": 3302.0,
+        "projection": "front",
+        "before": {
+          "mae": 3.0484,
+          "p99": 13.0,
+          "band_rms": 1.33475
+        },
+        "after": {
+          "mae": 1.8237,
+          "p99": 6.0,
+          "band_rms": 0.6314
+        }
+      },
+      {
+        "frame": 3302.0,
+        "projection": "_back",
+        "before": {
+          "mae": 2.2873,
+          "p99": 11.0,
+          "band_rms": 0.8699
+        },
+        "after": {
+          "mae": 2.214,
+          "p99": 11.0,
+          "band_rms": 0.85097
+        }
+      },
+      {
+        "frame": 3302.0,
+        "projection": "_down",
+        "before": {
+          "mae": 2.1096,
+          "p99": 9.0,
+          "band_rms": 0.75425
+        },
+        "after": {
+          "mae": 2.0001,
+          "p99": 9.0,
+          "band_rms": 0.69554
+        }
+      },
+      {
+        "frame": 3302.0,
+        "projection": "_side",
+        "before": {
+          "mae": 3.2543,
+          "p99": 16.0,
+          "band_rms": 1.22694
+        },
+        "after": {
+          "mae": 2.261,
+          "p99": 11.0,
+          "band_rms": 0.79381
+        }
+      }
+    ]
+  }
+}

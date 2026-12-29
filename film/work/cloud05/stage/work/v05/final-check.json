@@ -1,0 +1,485 @@
+{
+  "passed": true,
+  "checksums": {
+    "00_初次飞行_05.html": "6dc7fffe63335a5d24d77e5afaf1c93a5f720d14de2c43f615d5427c87da4c83",
+    "05_云层修复对照.html": "036aba5c466e7850339f32b91d1033147164c8c6a560c5712d2e022740b03dc1",
+    "05_全程轨迹复核.md": "3771b5015dac2b99e3272dfd4857fbd1601ef26d8fea88f49672288ec55ac7b3",
+    "39秒动作试看/FirstFlight_05_Highlights_48fps_1080p.mp4": "3dc755f4eb54dbedf86d4729c5ed643688a5f3ababa8fe439fa561fe5257d549",
+    "39秒动作试看/FirstFlight_05_Highlights_8K_48fps_360.mp4": "3102ecc034132d6b91372ea7e1359afb1a877e8570f5dbcb19673adefedf13fc",
+    "39秒动作试看/复制39秒高帧率试看到PICO.command": "422fe2a2414b3369ad533fd8dc81f10006e1396e86127eda5b4831e1a70068c4",
+    "FirstFlight_04_vs_05_Roll.mp4": "d9390bc68e212929f2de53a4428de5f4aca808fe0570e19afcf8dd2eb3c51ee3",
+    "FirstFlight_05_8K_360.mp4": "9f36705efc3cef992502903b92e229a283dbfd2028b938d7d72d8fb41b172e0b",
+    "FirstFlight_05_8K_48fps_360.mp4": "32e7ee4450198bcf6d0b2c61d0c3267463488cfd0c392f3121f58c6602657372",
+    "FirstFlight_05_Frames.csv": "ecc25602f63a237f17988a9ab84ef962811808dc9e8014d78f914a0c51050e25",
+    "FirstFlight_05_PICO_Preview_1080p.mp4": "2b8a824fb529e550faed7d1ffacb90bcb0ebb51b5c60fc40c865ae32fb1d1598",
+    "FirstFlight_05_PICO_Preview_48fps_1080p.mp4": "d7c3153cd8bc1eac09c6df8e9043dd22e1e8acddf60ec70daf28be800a9c0b2c",
+    "FirstFlight_05_Quad_4K.mp4": "14f495139aaa589e83d7565c16c794c827d93e7fb313882d123780723930f136",
+    "FirstFlight_05_Review.html": "2c8fd83568e713508df047e2f484cdad2e234bec664ba0b421f9c8aeb6f36827",
+    "FirstFlight_05_Roll_12s_1080p.mp4": "7566988fb0e12c3e6e9a9f7c6e3b7491a137350f0792f0c0ec926ba8d8f7c1eb",
+    "FirstFlight_05_Roll_12s_8K_48fps_360.mp4": "d63ce69a9a1bea065461cff644c8e5e37f98e88b22c24d0b33edb50cd5219552",
+    "FirstFlight_05_Trajectory.html": "8f36ec65839bc3365bf6401599cdfe064de57b71bb89750be744acd133d39c17",
+    "复制05原帧率版到PICO.command": "6a18e01434fce3e6b36e5712ab8665349def971d3741dbfdee670ba65f665aa5",
+    "复制05高帧率版到PICO.command": "cd81ff0400fbebc99bd1bece287340e853577ea46793ad21f9f49bed478f0bb9",
+    "复制12秒翻身试看到PICO.command": "337938637c4f3d11519c38f1d10d3596035a831693dcb642ea08e0f5e1b9fe1b",
+    "轨迹图/三跳同帧.jpg": "b38f74c9a1b95db6b33c6c1c49492a0f316395b8f2cd5256cc4dd386053a27ca",
+    "轨迹图/三跳测量范围.jpg": "d74cb56a3965513aba82de36f92111b5e2d15576101ebc8209db8658486e0ad7",
+    "轨迹图/六向环顾.jpg": "ab9b0f4abc213ea3ec301f88eca59bafe60f90d3b7830c2647f7125dcbb7e495",
+    "轨迹图/动作试看.jpg": "1f826db9f8a302efec44b4306a596edf57758d8ac501c460a176536ccefb079c",
+    "轨迹图/原片白模与第一视角.jpg": "cae3d59b0b8427f0845238bce3ec647249546f84fbfe32f405595708ea0ea3e1",
+    "轨迹图/四路同帧.jpg": "c16690180291d861c5712919807510418c6727739032e2a4d9e53475bc347455",
+    "轨迹图/峡谷.jpg": "4293fdef7b45d7a7119d6031cea731b1f3b3b27b6338d6f451e164566169aec4",
+    "轨迹图/末帧对照.jpg": "4f25e42a790870af7f951234c300e5e76f3330b909de045c263315e3054b1cff",
+    "轨迹图/穿云.jpg": "57f5728509794c277cc8660a0f92f9bd817a5b55c3c15e49052c2ef027e233b2",
+    "轨迹图/穿山与滑停.jpg": "f1f8fe685bb088cf6621288f6cbb72e82601f92f81bf687ea7189dd6ce4d8f48",
+    "轨迹图/穿过凝结环.jpg": "9089bfe8d283f630a25ccfa1e7c1b0983e69489804db66a8df9399687df0b768",
+    "轨迹图/蓄力与起飞.jpg": "177c0caad2f43b6372d20627d46dfec04cdbb60c59cb2c53727890ce6c8d0fd4",
+    "轨迹图/贴水.jpg": "d8c52a7133c3fe8217e661cf699dffaf077a304fb60c78d367965744997a47b2"
+  },
+  "videos": {
+    "FirstFlight_05_Highlights_48fps_1080p.mp4": {
+      "frames": 1856,
+      "fps": "48000/1001",
+      "native": 928,
+      "seconds": 38.705333333333336,
+      "audio": "13ac86c9940fbd91e0a8c9ab295295e009ccfe0a4767f05c41aec6a2106db858"
+    },
+    "FirstFlight_05_Highlights_8K_48fps_360.mp4": {
+      "frames": 1856,
+      "fps": "48000/1001",
+      "native": 928,
+      "seconds": 38.705333333333336,
+      "audio": "13ac86c9940fbd91e0a8c9ab295295e009ccfe0a4767f05c41aec6a2106db858"
+    },
+    "FirstFlight_04_vs_05_Roll.mp4": {
+      "frames": 582,
+      "fps": "48000/1001",
+      "native": 291,
+      "seconds": 12.137125,
+      "audio": "3232290faae3322ba886e0f4d39faa9d087d0835b429619d4dddafc989410b88"
+    },
+    "FirstFlight_05_8K_360.mp4": {
+      "frames": 4881,
+      "fps": "24000/1001",
+      "native": 4881,
+      "seconds": 203.578375,
+      "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+    },
+    "FirstFlight_05_8K_48fps_360.mp4": {
+      "frames": 9762,
+      "fps": "48000/1001",
+      "native": 4881,
+      "seconds": 203.578375,
+      "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+    },
+    "FirstFlight_05_PICO_Preview_1080p.mp4": {
+      "frames": 4881,
+      "fps": "24000/1001",
+      "native": 4881,
+      "seconds": 203.578375,
+      "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+    },
+    "FirstFlight_05_PICO_Preview_48fps_1080p.mp4": {
+      "frames": 9762,
+      "fps": "48000/1001",
+      "native": 4881,
+      "seconds": 203.578375,
+      "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+    },
+    "FirstFlight_05_Quad_4K.mp4": {
+      "frames": 4881,
+      "fps": "24000/1001",
+      "native": 4881,
+      "seconds": 203.578375,
+      "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+    },
+    "FirstFlight_05_Roll_12s_1080p.mp4": {
+      "frames": 582,
+      "fps": "48000/1001",
+      "native": 291,
+      "seconds": 12.137125,
+      "audio": "3232290faae3322ba886e0f4d39faa9d087d0835b429619d4dddafc989410b88"
+    },
+    "FirstFlight_05_Roll_12s_8K_48fps_360.mp4": {
+      "frames": 582,
+      "fps": "48000/1001",
+      "native": 291,
+      "seconds": 12.137125,
+      "audio": "3232290faae3322ba886e0f4d39faa9d087d0835b429619d4dddafc989410b88"
+    }
+  },
+  "flow": {
+    "arch": {
+      "starts": 45,
+      "matched": 8730,
+      "median_px_standard": 9.685,
+      "median_px_hfr": 4.781,
+      "ratio_median": 0.501,
+      "end_error_median_px": 0.158
+    },
+    "spray": {
+      "starts": 47,
+      "matched": 4516,
+      "median_px_standard": 3.071,
+      "median_px_hfr": 1.579,
+      "ratio_median": 0.505,
+      "end_error_median_px": 0.133
+    },
+    "long": {
+      "starts": 47,
+      "matched": 19277,
+      "median_px_standard": 5.824,
+      "median_px_hfr": 2.912,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.066
+    },
+    "bank": {
+      "starts": 47,
+      "matched": 17056,
+      "median_px_standard": 10.794,
+      "median_px_hfr": 5.388,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.041
+    },
+    "launch": {
+      "starts": 47,
+      "matched": 8255,
+      "median_px_standard": 4.485,
+      "median_px_hfr": 2.256,
+      "ratio_median": 0.501,
+      "end_error_median_px": 0.258
+    },
+    "walls": {
+      "starts": 47,
+      "matched": 6822,
+      "median_px_standard": 8.969,
+      "median_px_hfr": 4.478,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.19
+    },
+    "thrust": {
+      "starts": 47,
+      "matched": 18185,
+      "median_px_standard": 9.58,
+      "median_px_hfr": 4.795,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.066
+    },
+    "leap": {
+      "starts": 47,
+      "matched": 18088,
+      "median_px_standard": 5.786,
+      "median_px_hfr": 2.891,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.064
+    },
+    "orbit": {
+      "starts": 47,
+      "matched": 7915,
+      "median_px_standard": 4.868,
+      "median_px_hfr": 2.433,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.094
+    },
+    "fall": {
+      "starts": 46,
+      "matched": 10502,
+      "median_px_standard": 9.466,
+      "median_px_hfr": 4.727,
+      "ratio_median": 0.5,
+      "end_error_median_px": 0.127
+    },
+    "turn": {
+      "starts": 47,
+      "matched": 9715,
+      "median_px_standard": 12.277,
+      "median_px_hfr": 6.099,
+      "ratio_median": 0.501,
+      "end_error_median_px": 0.157
+    }
+  },
+  "pose": [
+    {
+      "frame": 4719,
+      "roll": 23,
+      "orbit": 23.197,
+      "globe": 23.197
+    },
+    {
+      "frame": 4789,
+      "roll": 90,
+      "orbit": 89.816,
+      "globe": 89.816
+    },
+    {
+      "frame": 4847,
+      "roll": 145,
+      "orbit": 145.014,
+      "globe": 145.014
+    },
+    {
+      "frame": 4880,
+      "roll": 180,
+      "orbit": 180,
+      "globe": 180
+    }
+  ],
+  "earth": [
+    4880.5,
+    180.00000500895632,
+    179.69047812429795,
+    -0.30952688465836786,
+    201.0,
+    20.03126543594962,
+    0.5,
+    105.5,
+    0.4999999891697807,
+    0.2798041843003344,
+    -0.8536068599808875
+  ],
+  "pair": {
+    "start": 0,
+    "samples": 4881,
+    "luma_matches": [
+      0.1818,
+      0.54,
+      1.3692,
+      1.7143,
+      3.2251
+    ],
+    "step_luma": [
+      0.0807,
+      3.1487,
+      10.9921,
+      15.4875,
+      55.7024
+    ],
+    "frame_delta": [
+      0.1581,
+      5.0307,
+      14.153,
+      18.7567,
+      55.6279
+    ],
+    "seam_ratio": [
+      0.458,
+      1.1048,
+      1.4388,
+      1.6079,
+      2.3058
+    ],
+    "nonzero": 9761,
+    "timing_exceptions": 0,
+    "top": [
+      [
+        1957,
+        3.2251
+      ],
+      [
+        1956,
+        2.6347
+      ],
+      [
+        1954,
+        2.5135
+      ],
+      [
+        1977,
+        2.4087
+      ],
+      [
+        1955,
+        2.3956
+      ],
+      [
+        1953,
+        2.2868
+      ],
+      [
+        1978,
+        2.0635
+      ],
+      [
+        1959,
+        2.0367
+      ],
+      [
+        1958,
+        2.0358
+      ],
+      [
+        4134,
+        1.9786
+      ],
+      [
+        4131,
+        1.974
+      ],
+      [
+        4132,
+        1.9198
+      ]
+    ],
+    "timing_outliers": [],
+    "half_step_ratio": [
+      0.391,
+      0.9961,
+      1.0952,
+      1.22,
+      1.8
+    ],
+    "edits": [
+      [
+        576,
+        2.7506,
+        1.071,
+        false
+      ],
+      [
+        1248,
+        1.2242,
+        1.335,
+        false
+      ],
+      [
+        1321,
+        22.2522,
+        1.4,
+        false
+      ],
+      [
+        1378,
+        19.5142,
+        1.177,
+        false
+      ],
+      [
+        1462,
+        14.4628,
+        1.123,
+        false
+      ],
+      [
+        1632,
+        2.5026,
+        1.21,
+        false
+      ],
+      [
+        1728,
+        1.1783,
+        1.125,
+        false
+      ],
+      [
+        1952,
+        17.2785,
+        1.044,
+        false
+      ],
+      [
+        1958,
+        34.3722,
+        1.45,
+        false
+      ],
+      [
+        1977,
+        19.3944,
+        1.684,
+        false
+      ],
+      [
+        2070,
+        2.2874,
+        1.027,
+        false
+      ],
+      [
+        2358,
+        5.3819,
+        1.006,
+        false
+      ],
+      [
+        2934,
+        5.6503,
+        1.02,
+        false
+      ],
+      [
+        3225,
+        6.6175,
+        1.114,
+        false
+      ],
+      [
+        3264,
+        4.1829,
+        0.992,
+        false
+      ],
+      [
+        3343,
+        5.3837,
+        0.952,
+        false
+      ],
+      [
+        3542,
+        6.7001,
+        1.029,
+        true
+      ],
+      [
+        3793,
+        53.3589,
+        11.31,
+        true
+      ],
+      [
+        4050,
+        55.7024,
+        6.199,
+        true
+      ],
+      [
+        4590,
+        10.224,
+        1.267,
+        true
+      ],
+      [
+        4638,
+        0.6456,
+        2.5,
+        false
+      ],
+      [
+        4688,
+        4.744,
+        1.005,
+        false
+      ],
+      [
+        4719,
+        2.6279,
+        1.148,
+        false
+      ],
+      [
+        4852,
+        5.951,
+        1.005,
+        false
+      ]
+    ],
+    "active_samples": 1972,
+    "same_pose_to_half_frame": [
+      0.0252,
+      0.1264,
+      0.1944,
+      0.2161,
+      0.2733
+    ]
+  }
+}
