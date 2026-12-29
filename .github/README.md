@@ -11,6 +11,7 @@
 | 想做什么 | 入口 |
 | --- | --- |
 | 在 PICO 4 Ultra 中体验 | 将 8K 全景 MP4 复制到 Movies，选择 360° 单目 2D。平面对照适合电脑播放。 |
+| 查看片中 01:05.983 的云底 | 用浏览器在本地打开[云层修复对照](../film/delivery/05_翻身掠地/05_云层修复对照.html)，或[重新计算连续帧误差](../archive/README.md#复核云层波纹)。 |
 | 旋转手模、拖动握拳进度 | 克隆仓库后，在浏览器打开 [01 手部动作](../film/delivery/06_手部重制/01_手部动作.html)，按 W 检查白模。 |
 | 调整手模 | 下载 [Blender 工程](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Hand.blend) 或 [GLB](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Hand.glb)。在 Blender 里选中 Controls，关闭 Playback，调整 Grip 和 Splay。 |
 | 检查拳峰与冰面的接触 | 把 [姿态工程](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Contact.blend) 和 [侧面机位](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_SideCamera.blend) 放在同一目录。 |

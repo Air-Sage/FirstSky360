@@ -11,6 +11,7 @@
 | `production-06` | 分镜参考、英语音轨、白模、贴图、逐帧触雪形变和旧版路径数据 |
 | `flight-05` | 翻身掠地、云层修复对照、轨迹台、全景影片与配套预览 |
 | `flight-05-original` | 云层修复前的同机位影片和页面，恢复到 `film/work/05_云层修复前` |
+| `sky-05` | 云层取样试验的 224 张对照帧和 6 组连续画面数据 |
 | `flight-04` | 远跃与太空版，含原帧率和高帧率两部影片及配套页面 |
 | `legacy-03` | 早期观影页、试飞节选、全景与穿山、人物跟拍、轨迹台和 PICO 校准片 |
 | `studies-01` | 早期三跳、穿山、二次起飞和翻身试片，白模中间文件 |
@@ -83,6 +84,19 @@ python3 tools/releases.py links flight-05-original
 ```sh
 python3 tools/releases.py restore prototypes-01
 python3 tools/check_prototypes.py
+```
+
+## 复核云层波纹
+
+在本地打开[云层修复对照](../film/delivery/05_翻身掠地/05_云层修复对照.html)，拖动分隔线查看云底。第 1582 帧对应 01:05.983。原始镜头的方向约为右转 12.43°、向下 4.56°。旧版沿视线累积云雾时，多个像素在云层边缘跨过相同的采样深度，出现成排的亮暗带。修复版调整了采样间距和采样位置，保留了原有视线。
+
+用同一条头部运动曲线分别渲染旧版、修复版和更密集的参考画面。先逐帧减去参考画面，再测相邻帧误差的变化，避免把云本身的移动当成闪烁。第 1580 至 1584 帧的局部误差变化降低 84.0%，第 4633 至 4635 帧降低 78.1%。这是压制前的两个小范围测试，成片结果见 [05 高帧率解码记录](../film/work/cloud05/stage/work/cloud/decode48.json)。
+
+只复核这两个区间可下载 6 个 NPZ 文件。安装 NumPy 后，运行以下命令即可对照[原始测量值](../film/work/cloud05/stage/work/cloud/time/qa.json)，不需要显卡或整部影片。
+
+```sh
+python3 tools/releases.py restore sky-05 .npz
+python3 tools/check_sky.py
 ```
 
 ## 从手部网格重新制作 Blender 与 GLB

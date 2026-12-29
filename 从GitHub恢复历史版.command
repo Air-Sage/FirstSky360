@@ -12,7 +12,7 @@ if [[ "${1:-}" == --viewer ]]; then
   exit $?
 fi
 if [[ "${1:-}" == --check ]]; then
-  for tag in flight-04 studies-01 hands-06 render-06 legacy-03 production-06 flight-05 flight-05-original prototypes-01; do
+  for tag in flight-04 studies-01 hands-06 render-06 legacy-03 production-06 flight-05 flight-05-original prototypes-01 sky-05; do
     /usr/bin/python3 -B tools/releases.py list "$tag" > /dev/null
   done
   for name in FirstFlight_05_Trajectory.html FirstFlight_05_Frames.csv 05_云层修复对照.html; do
@@ -38,6 +38,7 @@ print -r -- "
     8   05 云层修复前，恢复到独立目录
     9   06 观影文件，连同原片节选和白模轨迹
    10   早期制作试验的源代码快照
+   11   05 云层采样对照，仅用于画质复核
     0   退出
 "
 printf '%s' '选择要恢复的版本　'
@@ -53,6 +54,7 @@ case "$answer" in
   8) tag=flight-05-original ;;
   9) tag=viewer-06 ;;
   10) tag=prototypes-01 ;;
+  11) tag=sky-05 ;;
   *) exit 0 ;;
 esac
 print -r -- "已保存的文件会先核对 SHA-256。遇到本地修改会保留原文件并退出。"
