@@ -1,0 +1,37 @@
+{
+  "file": "FirstFlight_06_Hand_Studio.mp4",
+  "sha256": "5a144ac2ea3a8724d8cff63bda3e527ed752aa22bddfe1216f83bb0a3101b1da",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": 288,
+  "fps": 24,
+  "seconds": 12.0,
+  "camera": "arc 207 degrees",
+  "silent": true,
+  "mean_interframe": 0.722932681277871,
+  "peak_interframe": 1.2292001028806585,
+  "min_interframe": 0.15295267489711933,
+  "joints": [
+    0.6822402263374485,
+    1.0078215020576131,
+    0.9084336419753086,
+    1.0094418724279834,
+    0.7139197530864198
+  ],
+  "frames_shown": [
+    0,
+    47,
+    77,
+    100,
+    121,
+    145,
+    155,
+    169,
+    206,
+    239,
+    267,
+    287
+  ]
+}

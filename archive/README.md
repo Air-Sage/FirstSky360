@@ -46,6 +46,12 @@ python3 tools/scene06.py frame --frame 3026 --width 3840
 
 帧号从 0 到 4880.5，单位是原片的一帧，支持半帧。改为 1582 可以检查第一次穿云，3026 对应右拳触雪。宽度 7680 输出 8K 等距柱状图。可用 `--rebuild` 强制重建地形。重复渲染时光线与三角形边界的交点可能出现少量像素差异。下载原始交付件时仍要求逐字节一致。
 
+## 实际核验
+
+- [第 3026 帧全景参考](qa/isolated-3026.png) · [独立重建记录](qa/isolated-3026.json)。以 1536 × 768、每像素两次采样渲染。用 GitHub 读回的摘要核实 34 项本地输入后，将它们复制到独立工作区。重新生成地形、编译并渲染，这次生成的 PNG 与对照文件哈希相同。
+- [早期试片恢复记录](qa/restore-study.json)。清理本地文件后，重新从私有仓库恢复过一条三跳试片。
+- [手部拓扑](../film/work/hand06/stage/work/hand/close/qa.json) · [触雪姿态](../film/work/hand06/pivot/work/qa/contact_blend.json) · [侧面机位](../film/work/hand06/stage/work/qa/sidecamera.json) · [GLB 验证](../film/work/hand06/stage/work/qa/portable.json)。手部是依据电影画面拟合的模型，未使用演员扫描数据。
+
 ## 工程位置
 
 - 影片主工程位于 [film/src](../film/src)。[05 云层](../film/work/cloud05/stage/src)保留修复后的渲染和验证代码。

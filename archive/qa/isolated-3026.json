@@ -1,0 +1,18 @@
+{
+  "revision": "1645cb22a2619cc143024dc0d3ae78777630ea06",
+  "tag": "render-06",
+  "verified_sources": 34,
+  "shape": [
+    768,
+    1536,
+    3
+  ],
+  "frame": 3026,
+  "native_sha256": "ecf50562c6dfed3f855b1ee8e8887bc90f08f19144e21e998e3e2a43c3dce4f6",
+  "fresh_sha256": "ecf50562c6dfed3f855b1ee8e8887bc90f08f19144e21e998e3e2a43c3dce4f6",
+  "pixels": 1179648,
+  "changed_pixels": 0,
+  "max_channel_error": 0,
+  "mean_channel_error": 0.0,
+  "data": "locally cloned after comparison to read-back GitHub asset digests"
+}

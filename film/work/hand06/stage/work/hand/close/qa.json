@@ -1,0 +1,25 @@
+{
+  "vertices": 13194,
+  "triangles": 26384,
+  "quads": 13192,
+  "pose_count": 50,
+  "topology": "closed orientable genus 0",
+  "cache": "786c4086e50bd53977f4cebc3df17328c61b8aa64d864ce2236b3aa645844edd",
+  "tests": 726,
+  "smallest_area_mm2": 0.009358461011093678,
+  "minimum_normal_dot": 0.820320941256534,
+  "important": "Right and mirrored left share this local surface. Evaluate arm loading separately.",
+  "self_intersections": [],
+  "max_delta_mm": 17.059751510620117,
+  "mean_delta_mm": 2.128197431564331,
+  "volumes": [
+    421.8627758840901,
+    430.5731611872434,
+    435.7143785857419
+  ],
+  "areas": [
+    44677.21186884584,
+    48801.88784111137,
+    49748.83764882309
+  ]
+}
