@@ -1,0 +1,20 @@
+{
+  "file": "FirstFlight_04_Test_8K_360.mp4",
+  "frame_count": 627,
+  "passed": true,
+  "shape": [
+    7680,
+    3840
+  ],
+  "fps": "24000/1001",
+  "projection": "mono equirectangular",
+  "language": "eng",
+  "aac_sha256": "35288341ad90610fcc5d3fc61a481a33ee2a8e6db57c064747882802736e9774",
+  "sha256": "b7f7143d2d8ea14a4f7aedaf9af88ba48560f4c3293c16696e88ea3c026814db",
+  "size": 149202749,
+  "qc": {
+    "decode_count": 627,
+    "black_count": 0,
+    "warnings": []
+  }
+}

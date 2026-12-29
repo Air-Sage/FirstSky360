@@ -1,0 +1,252 @@
+{
+  "file": "FirstFlight_06_Hand_20s_8K_48fps_360.mp4",
+  "mode": "360 mono",
+  "timeline": "original",
+  "scope": "Stream timing, audio waveform and sampled frame QC. No headset or scene-match test.",
+  "errors": [],
+  "warnings": [],
+  "target": {
+    "native_frames": 480,
+    "native_start": 0,
+    "multiplier": 2,
+    "frames": 960,
+    "fps": "48000/1001",
+    "duration_s": 20.02,
+    "samples": 960960
+  },
+  "container": {
+    "bytes": 83675538,
+    "duration_s": 20.02,
+    "faststart": true,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2"
+  },
+  "video": {
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "profile": "Main",
+    "level": 183,
+    "width": 7680,
+    "height": 3840,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_primaries": null,
+    "color_transfer": null,
+    "sample_aspect_ratio": "1:1",
+    "avg_frame_rate": "48000/1001",
+    "r_frame_rate": "48000/1001",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "duration_ts": 960960,
+    "nb_frames": "960",
+    "duration_s": 20.02,
+    "spherical_mapping": {
+      "side_data_type": "Spherical Mapping",
+      "projection": "equirectangular",
+      "yaw": 0,
+      "pitch": 0,
+      "roll": 0
+    },
+    "stereo_mode": "2D",
+    "packets": {
+      "count": 960,
+      "dts_breaks": 0,
+      "invalid": 0,
+      "off_grid_count": 0,
+      "first_off_grid_indexes": [],
+      "native_timestamps_matched": 480,
+      "duplicate_pts": 0,
+      "missing_pts": 0,
+      "first_missing_indexes": [],
+      "wrong_durations": 0,
+      "mean_mbps": 32.727,
+      "peak_1s_mbps": 43.2951,
+      "peak_1s_dts_s": 1.021854,
+      "peak_2s_mbps": 37.0498,
+      "keyframes": 11
+    }
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bit_rate": "290456",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "duration_ts": 960960,
+    "language": "eng",
+    "duration_s": 20.02,
+    "duration_delta_samples": 0.0,
+    "packets": {
+      "count": 940,
+      "dts_breaks": 0,
+      "invalid": 0,
+      "pts_breaks": 0,
+      "first_pts": -1024,
+      "last_end_pts": 960960
+    },
+    "decoded_samples_per_channel": 961536,
+    "padding_samples": 576,
+    "compared_samples_per_channel": 960960,
+    "pcm16_abs_peak": 13723,
+    "full_scale_samples": 0,
+    "reference": "sections.wav",
+    "zero_lag_correlation_LR": [
+      0.9999011,
+      0.9999032
+    ],
+    "offset_test": {
+      "windows": 10,
+      "interval_s": 2,
+      "positive_means": "output late",
+      "lag_samples": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "confidence": {
+        "min": 0.999663,
+        "p50": 0.999975,
+        "p95": 0.999984,
+        "p99": 0.999985,
+        "max": 0.999985,
+        "mean": 0.999928
+      },
+      "anomalies_s_lag_score": []
+    },
+    "dialogue": {
+      "scope": "Caption intervals, L+R 180–4500 Hz, including overlapping music and FX",
+      "checked": 1,
+      "windows": [
+        {
+          "line": 1,
+          "first_frame": 409,
+          "end_exclusive": 448,
+          "lag_samples": 0,
+          "confidence": 0.999864,
+          "zero_lag_correlation": 0.999864
+        }
+      ]
+    }
+  },
+  "visual": {
+    "decoded_frames": 960,
+    "overview_size": [
+      384,
+      192
+    ],
+    "luma": {
+      "min": 50.265869,
+      "p50": 82.226752,
+      "p95": 108.849172,
+      "p99": 128.391289,
+      "max": 153.405396,
+      "mean": 83.786478
+    },
+    "frame_delta_luma_MAD": {
+      "min": 0.123711,
+      "p50": 3.928372,
+      "p95": 7.136567,
+      "p99": 9.795654,
+      "max": 94.838447,
+      "mean": 3.977214
+    },
+    "black_count": 0,
+    "black_ranges": [],
+    "identical_to_previous_count": 0,
+    "identical_ranges": [],
+    "freeze_ranges_250ms": [],
+    "low_motion_ranges_500ms": []
+  },
+  "seam": {
+    "native_columns_per_side": 16,
+    "sampled_rows": 3840,
+    "chroma_rows": 1920,
+    "frames": 960,
+    "luma_pixel_pairs": 3686400,
+    "units": "8-bit absolute differences, all native rows, no edge resizing",
+    "Y": {
+      "wrap_MAD": {
+        "min": 0.53099,
+        "p50": 1.572266,
+        "p95": 2.469622,
+        "p99": 2.691607,
+        "max": 2.947396,
+        "mean": 1.615323
+      },
+      "nearby_MAD": {
+        "min": 0.245486,
+        "p50": 0.656862,
+        "p95": 1.284831,
+        "p99": 1.394486,
+        "max": 1.40934,
+        "mean": 0.660796
+      },
+      "worst_frame": 1,
+      "suspect_count": 0,
+      "max_3deg_anomalous_fraction": 0.375,
+      "worst_band_frame": 95,
+      "worst_band_start_y": 2592,
+      "suspect_ranges": [],
+      "persistent_ranges": []
+    },
+    "Cb": {
+      "wrap_MAD": {
+        "min": 0.18125,
+        "p50": 0.341406,
+        "p95": 0.478203,
+        "p99": 0.525214,
+        "max": 0.567187,
+        "mean": 0.349791
+      },
+      "nearby_MAD": {
+        "min": 0.003125,
+        "p50": 0.033445,
+        "p95": 0.098013,
+        "p99": 0.108381,
+        "max": 0.115067,
+        "mean": 0.040808
+      },
+      "worst_frame": 929,
+      "suspect_count": 0,
+      "max_3deg_anomalous_fraction": 0.0,
+      "worst_band_frame": 0,
+      "worst_band_start_y": 0,
+      "suspect_ranges": [],
+      "persistent_ranges": []
+    },
+    "Cr": {
+      "wrap_MAD": {
+        "min": 0.306771,
+        "p50": 0.4625,
+        "p95": 0.752604,
+        "p99": 0.843307,
+        "max": 0.952604,
+        "mean": 0.491447
+      },
+      "nearby_MAD": {
+        "min": 0.008557,
+        "p50": 0.061812,
+        "p95": 0.187353,
+        "p99": 0.218201,
+        "max": 0.232515,
+        "mean": 0.079105
+      },
+      "worst_frame": 817,
+      "suspect_count": 0,
+      "max_3deg_anomalous_fraction": 0.1562,
+      "worst_band_frame": 725,
+      "worst_band_start_y": 1752,
+      "suspect_ranges": [],
+      "persistent_ranges": []
+    }
+  },
+  "ok": true,
+  "elapsed_s": 16.065,
+  "report": "FirstFlight_06_Hand_20s_8K_48fps_360.json"
+}

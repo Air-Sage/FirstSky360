@@ -1,0 +1,22 @@
+{
+  "file": "FirstFlight_05_Roll_12s_8K_48fps_360.mp4",
+  "frame_count": 582,
+  "passed": true,
+  "shape": [
+    7680,
+    3840
+  ],
+  "fps": "48000/1001",
+  "projection": "mono equirectangular",
+  "language": "eng",
+  "size": 46404910,
+  "aac_sha256": "3232290faae3322ba886e0f4d39faa9d087d0835b429619d4dddafc989410b88",
+  "sha256": "d63ce69a9a1bea065461cff644c8e5e37f98e88b22c24d0b33edb50cd5219552",
+  "qc": {
+    "native": 291,
+    "decode_count": 582,
+    "black_count": 0,
+    "warnings": [],
+    "one_second_peak": 38.065
+  }
+}

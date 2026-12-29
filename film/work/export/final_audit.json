@@ -1,0 +1,670 @@
+{
+  "release": "FirstFlight",
+  "scope": "本机文件、解码、剪辑点、媒体时钟与浏览器检查。未连接物理头显。",
+  "files": {
+    "00_初次飞行.html": {
+      "size": 6150259,
+      "sha256": "11e581428f44e21aecaa7b3ed02d5e955a05aaf4ee81cee0c0b8641747ec8f72"
+    },
+    "FirstFlight.zh-Hans.srt": {
+      "size": 1059,
+      "sha256": "bdb59271333adffbb16a0f1c1fda64b3f30851b31489d9a88cc6af98d23339f8",
+      "cues": 15
+    },
+    "FirstFlight_1080p_EN_ZH.mp4": {
+      "size": 374438058,
+      "sha256": "9831d6589909998a630c1f6641eeadb23f8fe7189b45ba9b2205147fd1327748",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 8,
+      "language": "eng",
+      "qc": {
+        "decode_count": 4881,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9951875,
+          0.9952455
+        ]
+      }
+    },
+    "FirstFlight_8K_360.mp4": {
+      "size": 1029601909,
+      "sha256": "d48ba294900eed6091dc39cb48ef27ab343711a5a6920e9e0a835ea480b6ad46",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "hevc",
+      "shape": [
+        7680,
+        3840
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "projection": "mono equirectangular",
+      "qc": {
+        "decode_count": 4881,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9998192,
+          0.9998245
+        ],
+        "seam_candidates": {
+          "Y": 0,
+          "Cb": 0,
+          "Cr": 0
+        }
+      }
+    },
+    "FirstFlight_Camera.blend": {
+      "size": 144868001,
+      "sha256": "e9b3d97d888e904b1d6c168805fae8c2976c67ecb1671e9a9554bb883cbfa67a",
+      "frames": [
+        4881,
+        5235
+      ],
+      "rig": {
+        "name": "C · 角色绑定 | FK",
+        "frames": 4881,
+        "bones": 98,
+        "digit_chains": 10,
+        "hand_bones": 40,
+        "reach_frames": 157,
+        "reach_finger_bones": 40,
+        "max_reach_tip_error_mm": 0.000508905001523623,
+        "planted_frames": 43,
+        "max_resting_wrist_toe_travel_mm": 0.0007801492426768103,
+        "support_frames": 838,
+        "support_bones": 22,
+        "max_hand_edge_ratio": [
+          2.6051526069641113,
+          2169
+        ],
+        "packed_images": {
+          "scale.jpg": 106130,
+          "scale_depth.png": 209147,
+          "pile.jpg": 92092,
+          "pile_depth.png": 255556,
+          "shield.jpg": 224346,
+          "shield_depth.png": 413860,
+          "face_skin.jpg": 69416
+        },
+        "web_materials": [
+          "jersey",
+          "crest",
+          "bevel",
+          "metal",
+          "trim",
+          "leg",
+          "boot",
+          "sleeve",
+          "hand",
+          "cape",
+          "collar"
+        ],
+        "uv_errors": {
+          "SourceUV": 0.0,
+          "WebUV": 0.0,
+          "WeaveUV": 0.0
+        },
+        "portrait_vertices": 57474,
+        "portrait_error_mm": 0.0009601887544189647,
+        "min_frame_margin_fraction": 0.07250546354046333,
+        "portrait_faces": 111936,
+        "neck_vertices": 2624,
+        "vertices": 122293,
+        "faces": 238728,
+        "vertex_groups": 95,
+        "max_weight_error": 2.323649823665619e-07,
+        "pose_assets": 70,
+        "clip_assets": 31,
+        "thumbnails": 102,
+        "channels": 497,
+        "max_source_joint_error_mm": 0.006491802364166417,
+        "pose_error_mm": 0.0,
+        "clip_error_mm": 0.0,
+        "test_finger_motion_mm": 26.181679219007492
+      }
+    },
+    "FirstFlight_Climb_1080p.mp4": {
+      "size": 21323642,
+      "sha256": "a73c5c4d50b0428045e7b0015535d43712f94778a07da968d9897694d1a544bf",
+      "frame_count": 388,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 16.182833333333335,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 388,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9999444,
+          0.9999342
+        ]
+      }
+    },
+    "FirstFlight_Fist_1080p.mp4": {
+      "size": 19801385,
+      "sha256": "6f7bc56c0872db1e1caf4f00e33057aed83323cc11c03af03ff68aae414c975a",
+      "frame_count": 259,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 10.802458333333334,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 259,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9995677,
+          0.9996229
+        ]
+      }
+    },
+    "FirstFlight_Frames.csv": {
+      "size": 783240,
+      "sha256": "a7404a15a99b1f19aeb541471a42650ffb12d8d5c54bacc4607e9a148cec99a2",
+      "rows": 4881
+    },
+    "FirstFlight_Frames.html": {
+      "size": 50088246,
+      "sha256": "9de976ffe3fa4ef40dd93c30f1ab264fc19da44ac755fea417180f19f685c91e"
+    },
+    "FirstFlight_Global_1080p.mp4": {
+      "size": 216308917,
+      "sha256": "dedfa7fd04a462251d5f455a8979845d2c6b3c2a80943c9b5cdb15f88250bc12",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 4881,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9998192,
+          0.9998245
+        ]
+      }
+    },
+    "FirstFlight_IcePass.csv": {
+      "size": 23343,
+      "sha256": "85153064bf3bb97b593b8f3652e1b3d7e19593d3706bec7c7b8db7594578ba33",
+      "rows": 118
+    },
+    "FirstFlight_IcePass_Compare.mp4": {
+      "size": 26173768,
+      "sha256": "b4b677854542d8bdd30176c6ed5840e6f18dd4a0ed775a71013a5df73348649f",
+      "frame_count": 618,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 25.77575,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 618,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9999187,
+          0.9999191
+        ]
+      }
+    },
+    "FirstFlight_IcePass_Frames.csv": {
+      "size": 771465,
+      "sha256": "946768771a8f31f680ba01fddc26631f73c6ad1667840233b87fff2fc86d3418",
+      "rows": 4881
+    },
+    "FirstFlight_IcePass_Sample_4K_360.mp4": {
+      "size": 81724858,
+      "sha256": "e575ef16976a233992020a6ff62c9c0548f0bd0d0f5324f1fdaf6ba63c74256f",
+      "frame_count": 618,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 25.77575,
+      "codec": "h264",
+      "shape": [
+        3840,
+        1920
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "projection": "mono equirectangular",
+      "qc": {
+        "decode_count": 618,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9999187,
+          0.9999191
+        ],
+        "seam_candidates": {
+          "Y": 0,
+          "Cb": 0,
+          "Cr": 0
+        }
+      }
+    },
+    "FirstFlight_Performer.html": {
+      "size": 69909927,
+      "sha256": "1045dc082b5b0bf9f906f6eb88eaa30f7a29cb2382df708ccf859f37651c2169"
+    },
+    "FirstFlight_Review.html": {
+      "size": 672637203,
+      "sha256": "56b8b52105ca64918043ce18e9ef01de59cb2aa061326d2f367efa6c0918f650"
+    },
+    "FirstFlight_RimMotion.mp4": {
+      "size": 9803284,
+      "sha256": "ed1bd53a8bcd6319fa0ce4e9b140377aad0f5023bfde967f5af38b92132388c6",
+      "frame_count": 388,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 16.182833333333335,
+      "codec": "h264",
+      "shape": [
+        1152,
+        800
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 388,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9999444,
+          0.9999342
+        ]
+      }
+    },
+    "FirstFlight_Rim_1080p.mp4": {
+      "size": 4649889,
+      "sha256": "7c7f4421384c3aa15a39dd15639edf571696a1de25410c7638435c29fa1dc309",
+      "frame_count": 144,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 6.006,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 144,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.999774,
+          0.9997354
+        ]
+      }
+    },
+    "FirstFlight_Shots.csv": {
+      "size": 7846,
+      "sha256": "a6c4cdd55eae42643f39f584485a55f93f982e6fc236eb6d9111dfcac702c501",
+      "rows": 46
+    },
+    "FirstFlight_Speed.csv": {
+      "size": 6848,
+      "sha256": "ba6db68abfb4d91dfd19abf3b77660e5af6ad7fef00e9f206353e4a45e2e182f",
+      "rows": 31
+    },
+    "FirstFlight_Studio_1080p.mp4": {
+      "size": 196244853,
+      "sha256": "e1d03aa63cfd8b32e7cda55555fd7f4812c5a29dbdcaf04618cb280a5fa2c0d6",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 4881,
+        "audio_hash": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+        "panels": {
+          "model": {
+            "mean_mae": 1.717,
+            "maximum_mae": 1.8776,
+            "worst_frame": 2305
+          },
+          "film": {
+            "mean_mae": 1.5882,
+            "maximum_mae": 1.8666,
+            "worst_frame": 2972
+          },
+          "panorama": {
+            "mean_mae": 1.517,
+            "maximum_mae": 1.8837,
+            "worst_frame": 1977
+          },
+          "ridge_motion": [
+            [
+              0.0921,
+              1.3522,
+              9.5498
+            ],
+            [
+              0.09,
+              1.5506,
+              17.4271
+            ],
+            [
+              0.1482,
+              1.8607,
+              18.373
+            ],
+            [
+              0.1723,
+              1.845,
+              16.3357
+            ],
+            [
+              0.0949,
+              1.788,
+              17.3859
+            ],
+            [
+              0.0815,
+              1.8271,
+              27.347
+            ],
+            [
+              0.1471,
+              1.9546,
+              19.8652
+            ],
+            [
+              0.1717,
+              2.0132,
+              23.1849
+            ]
+          ]
+        }
+      }
+    },
+    "FirstFlight_Studio_Cuts.csv": {
+      "size": 1579,
+      "sha256": "3b30e86600fba7e891feeb6900a1f2027bf597e829f92eb9071cf799a77c86b4",
+      "rows": 5
+    },
+    "FirstFlight_Studio_Frames.csv": {
+      "size": 1249991,
+      "sha256": "bd00a0d47cdcfd5f4bdb3c5f66e213e53faac0c18ef179c07b94a983a3cd39c6",
+      "rows": 5313
+    },
+    "FirstFlight_Trajectory.html": {
+      "size": 122996705,
+      "sha256": "0d51673e3e7ab76fa0635c2f03d39ebb2359129eaed49fd9610b29e78d923469"
+    },
+    "FirstFlight_IcePass_8K_360.mp4": {
+      "size": 1029601909,
+      "sha256": "d48ba294900eed6091dc39cb48ef27ab343711a5a6920e9e0a835ea480b6ad46",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "hevc",
+      "shape": [
+        7680,
+        3840
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "projection": "mono equirectangular",
+      "qc": {
+        "decode_count": 4881,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9998192,
+          0.9998245
+        ],
+        "seam_candidates": {
+          "Y": 0,
+          "Cb": 0,
+          "Cr": 0
+        }
+      },
+      "alias_of": "FirstFlight_8K_360.mp4"
+    },
+    "FirstFlight_IcePass.zh-Hans.srt": {
+      "size": 1059,
+      "sha256": "bdb59271333adffbb16a0f1c1fda64b3f30851b31489d9a88cc6af98d23339f8",
+      "cues": 15,
+      "alias_of": "FirstFlight.zh-Hans.srt"
+    }
+  },
+  "linked": 23,
+  "ridge": {
+    "master": "FirstFlight_8K_360.mp4",
+    "bytes": 1029601909,
+    "native": 4881,
+    "rate": "24000/1001",
+    "ridge": [
+      1929,
+      2046
+    ],
+    "ridge_distinct_frames": 118,
+    "hash_first_frame": 1928,
+    "minimum_audio_peak": 742,
+    "audio_hash": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+    "ok": true
+  },
+  "viewer": {
+    "passed": true,
+    "views": [
+      {
+        "frames": 4881,
+        "audio": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+        "resource": "original.mp4",
+        "video": {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 1920,
+          "avg_frame_rate": "24000/1001",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "duration_ts": 9771762,
+          "nb_frames": "4881"
+        }
+      },
+      {
+        "frames": 5313,
+        "audio": "SHA256=61d7260b749fb68bd4b5ee8ff99efc7f58a30b613bc185c6a9572a19af571b9f",
+        "resource": "studio.mp4",
+        "video": {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 1920,
+          "avg_frame_rate": "24000/1001",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "duration_ts": 10636626,
+          "nb_frames": "5313"
+        }
+      }
+    ],
+    "shared_frames": 4881,
+    "ridge_motion_frames": 118,
+    "ridge_pcm_equal": true,
+    "ridge_minimum_peak": 742,
+    "geographic_holds": 5,
+    "held_pano_frames": 432,
+    "transitions": [
+      {
+        "hold": 3541,
+        "start": 3542,
+        "end": 3628,
+        "minimum_audio_peak": 3620
+      },
+      {
+        "hold": 3792,
+        "start": 3879,
+        "end": 3966,
+        "minimum_audio_peak": 4616
+      },
+      {
+        "hold": 4049,
+        "start": 4223,
+        "end": 4309,
+        "minimum_audio_peak": 2975
+      },
+      {
+        "hold": 4589,
+        "start": 4849,
+        "end": 4935,
+        "minimum_audio_peak": 4246
+      },
+      {
+        "hold": 4718,
+        "start": 5064,
+        "end": 5151,
+        "minimum_audio_peak": 4743
+      }
+    ]
+  },
+  "overview": {
+    "global": {
+      "clip": "FirstFlight_Global_1080p.mp4",
+      "sha256": "dedfa7fd04a462251d5f455a8979845d2c6b3c2a80943c9b5cdb15f88250bc12",
+      "target": "global",
+      "frames": 4881,
+      "sets": 6,
+      "stages": 31,
+      "audio_hash": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+      "audio_packets": 9544,
+      "ring_min": 1.0,
+      "ring_mean": 1.0,
+      "worst": 0,
+      "subtitle_frames": 887,
+      "cues": 15,
+      "chart_cursor_min": 0.8947,
+      "profiles": {
+        "positions": 3656,
+        "opaque": 3513,
+        "cursor_min": 18,
+        "actor_min": 83,
+        "cursor_frame": 1012,
+        "actor_frame": 2031
+      },
+      "passed": true
+    },
+    "studio": {
+      "clip": "FirstFlight_Studio_1080p.mp4",
+      "sha256": "e1d03aa63cfd8b32e7cda55555fd7f4812c5a29dbdcaf04618cb280a5fa2c0d6",
+      "target": "studio",
+      "frames": 4881,
+      "sets": 6,
+      "stages": 31,
+      "audio_hash": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+      "audio_packets": 9544,
+      "ring_min": 1.0,
+      "ring_mean": 1.0,
+      "worst": 0,
+      "profiles": {
+        "positions": 3656,
+        "opaque": 3513,
+        "cursor_min": 16,
+        "actor_min": 81,
+        "cursor_frame": 2068,
+        "actor_frame": 2045
+      },
+      "passed": true
+    }
+  },
+  "companion_files": {
+    "FirstFlight_PICO_Preview_1080p.mp4": {
+      "size": 224688356,
+      "sha256": "8a8b4149b67d6201b05c8fc88103c5d98a37d4cf37484db0e7f6317d8eacb47b",
+      "audio_hash": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "h264",
+      "shape": [
+        1920,
+        1080
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 4881,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9998192,
+          0.9998245
+        ]
+      }
+    },
+    "FirstFlight_Quad_4K.mp4": {
+      "size": 399522638,
+      "sha256": "fdaceedd605e1918b137a8f43515f4a4a40545c9dcf9303acd1fbe5d21c69e64",
+      "audio_hash": "SHA256=fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+      "frame_count": 4881,
+      "frame_rate": "24000/1001",
+      "duration_seconds": 203.578375,
+      "codec": "h264",
+      "shape": [
+        3840,
+        2160
+      ],
+      "sound": "aac",
+      "audio_channels": 2,
+      "language": "eng",
+      "qc": {
+        "decode_count": 4881,
+        "black": 0,
+        "warnings": [],
+        "audio_matches": [
+          0.9998192,
+          0.9998245
+        ]
+      }
+    }
+  },
+  "passed": true
+}

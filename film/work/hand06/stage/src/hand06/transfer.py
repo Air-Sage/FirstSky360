@@ -26,7 +26,10 @@ def validate(which):
     summary=json.loads(audit.read_text())
     ok=False
     if which=='short':
-        proof=json.loads((cache/'metaQA'/(p.stem+'.json')).read_text())
+        receipt=cache/'metaQA'/(p.stem+'.json')
+        if not receipt.exists():
+            receipt=film.parent/'archive/qa'/receipt.name
+        proof=json.loads(receipt.read_text())
         v=proof['video'];stats=v['packets'];pix=proof['visual']
         ok=(summary['approved']and summary['sphere']==name and summary['frames']==target and summary['secs']==20.02
             and proof['ok'] and not proof['errors'] and v['codec_name']=='hevc' and v['codec_tag_string']=='hvc1'
@@ -61,6 +64,7 @@ def main():
         uri='/storage/emulated/0/'+dst.split('/sdcard/')[1]
         report['media']=pico.shell('content query --uri content://media/external/video/media --projection _display_name:_size:duration:width:height --where '+shlex.quote("_data='"+uri+"'"))
     except (OSError,ValueError,sp.SubprocessError):pass
+    (stage/'work/qa').mkdir(exist_ok=True)
     (stage/'work/qa'/(p.stem+'.pico.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print('在头显的「Movies / 初次飞行」打开影片，选择 360° 单目 2D。')
     print(dst)

@@ -1,0 +1,21 @@
+{
+  "file": "FirstFlight_04_Highlights_8K_48fps_360.mp4",
+  "frame_count": 1856,
+  "passed": true,
+  "shape": [
+    7680,
+    3840
+  ],
+  "fps": "48000/1001",
+  "projection": "mono equirectangular",
+  "language": "eng",
+  "sha256": "85c39832e12f72d5b64cb99eab2c5151eb663317e95a4b87df749cb8f21b21ae",
+  "size": 158648697,
+  "qc": {
+    "decode_count": 1856,
+    "black_count": 0,
+    "warnings": [],
+    "native": 928,
+    "one_second_peak": 37.8299
+  }
+}
