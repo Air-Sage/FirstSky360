@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>初次飞行 · 观影与分镜索引</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0f16;--ink:#f5f8fb;--muted:#acbccf;--line:#273442;--sky:#86dae0;--red:#ff685c;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--margin:clamp(16px,5vw,96px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,figure{margin:0}
+a{text-decoration:none;color:inherit}
+a:hover{color:var(--sky)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--sky);outline-offset:4px}
+.wrap{width:min(calc(100% - var(--margin)*2),1480px);margin:auto}
+header{height:76px;display:flex;justify-content:space-between;align-items:center;font-size:14px;letter-spacing:.05em}
+.brand{display:flex;align-items:center;gap:12px;font-weight:650;font-size:17px;letter-spacing:.15em}
+.brand svg{width:34px}
+.brand small{display:block;font:600 9px/1.2 -apple-system,sans-serif;letter-spacing:.205em}
+header>div{display:flex;gap:clamp(14px,3vw,46px);color:#ccd7e4}
+.hero{display:grid;align-items:center;position:relative;isolation:isolate;min-height:clamp(390px,38vw,610px);overflow:hidden;border-radius:10px}
+.hero>img,.hero:before{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:center 53%;z-index:-2}
+.hero:before{content:"";background:linear-gradient(90deg,#020c19d1,#05132585 42%,#02091212 85%),linear-gradient(0deg,#0411294a,transparent 70%);z-index:-1}
+.hero>div{padding:clamp(22px,5vw,88px)}
+.eyebrow{font:550 12px/1.4 var(--mono);letter-spacing:.23em;color:#e8f6ff}
+h1{font-size:clamp(56px,7.2vw,114px);letter-spacing:.1em;line-height:1.12;margin:16px 0 19px;font-weight:650}
+.hero p{color:#e2edf5;letter-spacing:.07em;font-size:clamp(13px,1.3vw,17px)}
+.choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(32px,4vw,78px)}
+.choices a,.strong{display:inline-flex;align-items:center;gap:12px;line-height:1.2;font-size:15px;font-weight:600;padding:15px 22px;border-radius:6px;background:#08182a6b;border:1px solid #f5fcff7a;backdrop-filter:blur(14px)}
+.choices a:first-child,.strong{color:#0c1825;background:white;border-color:white}
+.choices a:first-child:hover,.strong:hover{background:#daf4fa;color:#112034}
+.choices svg{width:16px;fill:currentColor}
+.afterhero{display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:13px;padding:14px 0}
+.afterhero a{color:#dae9f8}
+main section{padding:clamp(32px,4.5vw,72px) 0;border-bottom:1px solid var(--line)}
+.heading,.cap,.jump{display:flex;align-items:baseline;gap:10px}
+.heading{gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.heading em{font:500 15px/1 var(--mono);color:var(--red);border-bottom:1px solid var(--red);padding-bottom:3px}
+h2{font-size:clamp(23px,2.4vw,35px);font-weight:620;letter-spacing:.04em;line-height:1.35}
+h3{font-size:18px;font-weight:600}
+main section>p{max-width:65em;color:var(--muted)}
+.heading>a{margin-left:auto;color:var(--sky)}
+.ice{margin-top:25px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ice img,.pair img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.ice img{border-radius:6px}
+.ice figcaption{display:flex;margin:11px 0;align-items:center;justify-content:space-between;font-weight:550}
+.ice small,.list small,.jump,.cap span,.paths small,.phase button{font:500 12px/1.5 var(--mono);color:var(--muted)}
+.ice a:hover img,.shot:hover .pair{outline:2px solid var(--sky)}
+.ice a:hover small,.jump a:hover{color:var(--sky)}
+.list{margin:24px 0 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,34px)}
+.list>a,.list>section{border:0;border-top:1px solid #647788;padding:19px 0 6px;border-bottom:1px solid var(--line)}
+.list>a{display:flex;flex-direction:column}
+.list a:hover{border-top-color:var(--sky)}
+.list h3{display:flex;justify-content:space-between;align-items:center}
+.list p{color:var(--muted);margin:5px 0 16px;font-size:14px}
+.list small{display:block;margin-top:auto;padding:4px 0 8px;color:#cfdeeb}
+code{font:500 13px/1.6 var(--mono);overflow-wrap:anywhere;color:var(--sky)}
+#vr details p,#more p{margin:12px 0;color:var(--muted);max-width:66em}
+#vr details a,#more a,footer a{color:#b7eaf2}
+#vr details a:hover,#more a:hover,footer a:hover{text-decoration:underline}
+.moments{display:flex;flex-wrap:wrap;align-items:center;gap:5px 24px;margin-top:22px;font-size:14px}
+.moments .focus-link{display:inline-flex;gap:7px;align-items:center;min-height:35px}
+.moments small{font:500 12px var(--mono);color:var(--muted)}
+.moments a:hover small{color:var(--sky)}
+.focus-link{color:var(--sky);display:inline-block}summary{cursor:pointer;font-weight:600;width:fit-content}
+.paths{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:22px 0 0;gap:0;border-top:1px solid var(--line)}
+.paths a{border-top:2px solid transparent;padding:16px 4px 0;font-weight:550}
+.paths a:hover{border-top-color:var(--sky)}
+.paths img{display:block;width:100%;border-radius:5px;margin-bottom:12px;aspect-ratio:1120/772;object-fit:cover}
+.paths small{display:block;margin-bottom:6px}
+.phase{display:flex;gap:4px;padding:12px 0 11px;background:var(--bg);align-items:center;position:sticky;top:0;z-index:3;overflow:auto;margin-top:10px;border-bottom:1px solid var(--line)}
+.phase button{font-family:inherit;letter-spacing:.02em;line-height:1;white-space:nowrap;font-size:14px;padding:12px 15px;border:0;border-radius:5px;background:none;cursor:pointer}
+.phase button:hover{background:#233143}
+.phase [aria-pressed=true]{background:#ebf0f6;color:#0c1521}
+#find{margin-left:auto;white-space:nowrap;font:13px var(--mono);color:var(--muted);padding:4px 0}
+#find input{border:1px solid #445261;background:#111b26;border-radius:4px;padding:7px 8px;width:97px;font:14px var(--mono);margin-left:8px}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(16px,2.7vw,44px);margin-top:26px}
+article{display:flex;flex-direction:column;min-width:0;scroll-margin-top:80px}
+article[hidden]{display:none}
+article:target .pair{outline:2px solid var(--sky)}
+.shot{display:block}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;border-radius:5px;background:#01080d;overflow:hidden}
+.cap{margin:13px 0 3px}
+.cap b{font:600 15px var(--mono);color:var(--red)}
+.cap span,.jump span{margin-left:auto}
+.cap i{color:var(--sky);font:18px/1 sans-serif;padding-left:6px}
+.shot p{color:#c0cfde;font-size:14px;padding:0 0 15px}
+.jump{margin-top:auto;border-top:1px solid var(--line);padding:10px 0 2px}
+.jump a{font-size:12px;color:#e5ebf1}
+.links{display:flex;flex-wrap:wrap;gap:7px 24px;margin:18px 0 32px}
+footer{color:#879bb0;font-size:13px;line-height:1.8;padding:28px 0 48px}
+footer p+p{margin-top:6px}
+@media(min-width:1440px){.board{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:26px}.phase button{padding-inline:20px}}
+@media(max-width:1080px){.phase button{padding-inline:9px;font-size:13px}.paths{grid-template-columns:repeat(3,minmax(0,1fr))}.paths a{font-size:14px}.ice small{font-size:11px}.ice figcaption{flex-wrap:wrap}}
+@media(max-width:780px){.list,.ice,.board{grid-template-columns:1fr}.ice{gap:12px}.board{gap:26px}.list{gap:12px}.paths{grid-template-columns:1fr 1fr}header{height:62px}header>div a:nth-child(2),.afterhero a{display:none}header>div{font-size:12px}.brand{font-size:14px;gap:6px}.brand svg{width:27px}.brand small{font-size:7px}.hero{min-height:380px}.choices{gap:8px}.choices a{padding:13px;font-size:13px;gap:7px}.heading{gap:10px}.heading a{font-size:13px}.hero>div{padding:20px}.hero p{line-height:1.9}h1{font-size:clamp(38px,11vw,66px)}.afterhero{font-size:12px}.phase{top:0}.list p{margin-bottom:8px}#find{padding-right:4px}}
+@media(max-width:480px){header>div a:first-child{display:none}.choices{display:grid;grid-template-columns:1fr 1fr}.choices a{font-size:13px;padding:13px 6px;justify-content:center}.choices a:first-child{grid-column:1/-1;justify-content:center}.jump{font-size:11px}.heading>a{width:100%;margin:0}.paths{gap:8px}.paths a{font-size:13px}.paths small{font-size:10px}}
+.reel{background:#121f2b;border:1px solid var(--line);border-radius:8px;margin-top:32px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 27px}
+.punch{padding:16px 0;color:var(--sky);font-size:14px}.punch img{display:block;width:100%;height:auto;max-width:1350px;margin:20px auto 2px;border:1px solid var(--line);border-radius:9px}
+.reel h3 small{font:500 12px var(--mono);color:var(--sky)}.reel p{color:var(--muted);font-size:14px;margin-top:6px;max-width:50em}.reel a{flex:none}
+@media(max-width:740px){.reel{flex-wrap:wrap;padding:18px}.reel h3 small{display:block;margin-top:6px}}
+@media print{html{color-scheme:light}body{color:black;background:white}header,.hero,.afterhero,.phase,#vr,#paths,#ice,#more,footer{display:none}.board{grid-template-columns:repeat(2,1fr);gap:18px}article{break-inside:avoid}.pair{background:white}.cap,.shot p,.heading,.jump,.jump a,.cap span,main section>p{color:#111}.jump{border:0}.cap i{display:none}.cap{margin:2pt 0 0}.cap h3{font-size:10pt}.shot p{font-size:9pt;padding:0}.jump{padding:0}.jump a,.jump span{font-size:8pt}main section{padding-top:0}}
+.angles{margin:27px 0 8px;display:grid;gap:18px 14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.angles img{display:block;aspect-ratio:16/9;width:100%;border-radius:6px}
+.angles a:hover img{outline:2px solid var(--sky)}
+.angles a div{display:flex;gap:4px 9px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:9px}
+.angles b{font-weight:550}
+.angles span{font:500 12px var(--mono);color:var(--sky)}
+.tour-title{margin:34px 0 4px}
+@media(max-width:860px){.angles{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 11px}.angles b{font-size:14px}}
+@media(max-width:480px){.angles b{font-size:13px}.angles span{font-size:11px}.angles a div{align-content:start}}
+
+.cuts{display:flex;gap:clamp(12px,2vw,36px);align-items:center;padding:13px 0;border-block:1px solid var(--line);margin-top:4px}
+.cuts .format{display:flex;flex:none;gap:3px;border-radius:8px;background:#151f29;padding:4px}
+.cuts button{font:inherit;white-space:nowrap;font-size:14px;color:var(--muted);border:0;border-radius:5px;background:none;padding:6px 13px;cursor:pointer}
+.cuts button[aria-pressed=true]{color:#112532;background:#e4f3f5;font-weight:600}
+.cuts .targets{display:grid;width:100%;grid-template-columns:repeat(6,1fr);gap:10px 4px}
+.cuts a{display:flex;gap:4px;min-height:44px;flex-direction:column;align-items:flex-start;color:#d7e3ef;font-size:14px;line-height:1.4;padding:4px 2px 4px clamp(9px,1.1vw,19px);border-left:1px solid var(--line)}
+.cuts time{color:var(--sky);font:500 13px var(--mono)}
+.cuts a:hover,.cuts button:hover:not([aria-pressed=true]){color:#fff}
+.cuts a:hover{border-left-color:var(--red)}
+@media(max-width:900px){.cuts{display:block}.cuts .format{width:fit-content;margin-bottom:12px}.cuts .targets{gap:7px 2px}}
+@media(max-width:660px){.cuts .targets{grid-template-columns:repeat(3,1fr)}.cuts a{font-size:13px}}
+@media print{.cuts{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="#" aria-label="钢铁之躯"><svg viewBox="0 0 44 40" aria-hidden="true"><path d="M1 31 20 8 43 2 25 30 10 38 14 28Z" fill="#f24a44"/><path d="M14 28 43 2 25 30 10 38Z" fill="#c62028"/><path d="M14 28 10 38 25 30Z" fill="#872031"/></svg>
+<span>钢铁之躯<small>MAN OF STEEL</small></span></a>
+<div><a href="#ice">穿山与起身</a><a href="#paths">空间衔接</a><a href="#vr">PICO 观影</a><a href="#board">46 组分镜</a></div>
+</header>
+<div id="top" class="hero">
+<img src="@@COVER@@" alt="第一人称穿云视角">
+<div>
+<div class="eyebrow">FIRST FLIGHT　 /　 03:23.578</div>
+<h1>初次飞行</h1>
+<p>全局轨迹　·　六处场景同屏　·　英语原声</p>
+<div class="choices">
+<a href="FirstFlight_Global_1080p.mp4"><svg viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1v16l14-8Z"/></svg>播放全局白模视频</a>
+<a href="FirstFlight_Trajectory.html#view=all">旋转轨迹台 ↗</a>
+<a href="FirstFlight_Review.html#view=vr&amp;frame=0">从头看全景 ↗</a>
+</div>
+</div>
+</div>
+<div class="afterhero"><span>全局视频用普通播放器即可观看。打开轨迹台后，拖动旋转，滚轮缩放。</span><a href="#more">分镜表、字幕与工程文件 ↓</a></div>
+<nav class="cuts" aria-label="从指定片段开始播放">
+<div class="format" role="group" aria-label="选择片段的播放版本">
+<button type="button" data-clip="Global" aria-pressed="true">全局白模</button>
+<button type="button" data-clip="Studio" aria-pressed="false">三屏对照</button>
+</div>
+<div class="targets">@@JUMP_LINKS@@</div>
+</nav>
+<main>
+<section id="ice">
+<div class="heading"><em>01</em><h2>从撞入冰脊到第二次起飞</h2><a href="FirstFlight_IcePass_Compare.mp4">看 26 秒的原速对照 ↗</a></div>
+<p>第 20 镜是一个连续的外景。人影从右上方落下，短暂被冰脊挡住，从左侧冲出，随后撞上雪坡。全景保留原片的 118 帧和连续原声。冰层内约四分之一秒的视野，根据入射方向和破口位置推演。<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;frame=1885">从下坠开始三屏对照 ↗</a></p>
+<div class="ice">
+<a href="FirstFlight_Review.html#view=triple&amp;frame=1952&amp;slow=1"><figure><img src="@@BEFORE@@" alt="交臂护头接近冰脊"><figcaption>撞入冰脊<small>F1952　↗</small></figcaption></figure></a>
+<a href="FirstFlight_Review.html#view=triple&amp;frame=1955&amp;slow=1"><figure><img src="@@ICE@@" alt="冰层内的雪雾"><figcaption>山体遮挡<small>F1955　↗</small></figcaption></figure></a>
+<a href="FirstFlight_Review.html#view=triple&amp;frame=1961&amp;slow=1&amp;yaw=180&amp;pitch=29"><figure><img src="@@AFTER@@" alt="从坡外回看破口"><figcaption>出冰后回望<small>F1961　↗</small></figcaption></figure></a>
+</div>
+<div class="reel"><div><h3>雪沿起身　<small>F1977 – 2364</small></h3><p>触雪后顺势滑到雪沿下。停稳缓气，右手直接探出，扣稳后右脚原地蹬住斜坡，左膝收起，再用双掌撑起身体。起身时右脚踏实，左臂前摆，左脚跟上。<br><a class="focus-link" href="FirstFlight_RimMotion.mp4">看 16 秒侧面动作 ↗</a>　<a class="focus-link" href="FirstFlight_Rim_1080p.mp4">看 6 秒修改对照 ↗</a>　<a class="focus-link" href="FirstFlight_Performer.html#climb&amp;frame=2252">旋转看颈肩和手掌 ↗</a></p></div><a class="strong" href="FirstFlight_Climb_1080p.mp4">看三屏分解 ↗</a></div>
+<details class="punch" id="rim"><summary>展开四帧对照，看右手从哪里伸出</summary>
+<p>原片的雪雾遮住了落点。按手臂能触到雪沿的距离推算，滑停后眼睛与雪沿水平相距约 43 厘米，低约 34 厘米。<a class="focus-link" href="FirstFlight_Trajectory.html#view=local&amp;frame=2016">旋转看滑停位置 ↗</a></p>
+<a href="FirstFlight_Rim_1080p.mp4"><img width="1968" height="1260" src="@@RIM@@" alt="播放 6 秒同步对照。第 2016 帧贴沿滑停，第 2056 帧原地缓气，第 2084 帧右手指尖露出，第 2107 帧扣稳。"></a>
+</details>
+<div class="reel"><div><h3>右拳抵雪　<small>F2975 – 3233</small></h3><p>四指收拢，拇指留在食指外侧。拳锋先用一角碰到雪，再随肩膀压下。原片在 F3222 至 F3224 的近景里先抬拳，F3225 切回蹲姿。全景将这两个镜头连成一次蹬地，从 F3225 起提肩离地。<a class="focus-link" href="FirstFlight_Performer.html#fist&amp;frame=3040">转到右后方看 F3040 的手腕 ↗</a></p></div><a class="strong" href="FirstFlight_Fist_1080p.mp4">看落拳特写 ↗</a></div>
+<details class="punch"><summary>展开 F3040 的原片、旧版和新版右拳对照</summary>
+<img width="1656" height="1147" src="@@FIST@@" alt="第 3040 帧修正前后的右拳、手腕和肩肘。模型腕部偏折从 47.7 度降至 3.5 度。"></details>
+</section>
+<section id="vr">
+<div class="heading"><em>02</em><h2>在 PICO 4 Ultra 里看</h2></div>
+<p>将选中的 MP4 复制到头显的本地视频目录，在支持全景的播放器中打开。若出现一幅拉平的长图，手动选 <b>360° 全景、单目 2D、等距柱状投影</b>，关闭左右或上下分屏。正前方对准出舱方向，飞行中可转头看侧面、身后和脚下。移动身体不会改变飞行路线。</p>
+<div class="list">
+<a href="FirstFlight_8K_360.mp4"><h3>8K 全景正片 <span>↗</span></h3><p>从舱门开启到掠过地球。全程跟随原片节奏，穿山时原声连续。</p><code>FirstFlight_8K_360.mp4</code><small>03:23.578　·　4,881 帧　·　@@SIZE_A@@</small></a>
+<a href="FirstFlight_IcePass_Sample_4K_360.mp4"><h3>4K 全景试看片 <span>↗</span></h3><p>从高空失速、滑停伸手到站稳。可先用它检查头显里的方向、流畅度和声音。</p><code>FirstFlight_IcePass_Sample_4K_360.mp4</code><small>00:25.776　·　618 帧　·　@@SIZE_C@@</small></a>
+<a href="FirstFlight_Review.html#view=vr&amp;frame=0"><h3>电脑环顾预览 <span>↗</span></h3><p>鼠标拖动环顾。在同一时刻切换原片、第一人称和三维白模。</p><code>FirstFlight_Review.html</code><small>03:23.578　·　4K 预览　·　@@SIZE_D@@</small></a>
+</div>
+<details><summary>画幅、字幕和设备说明</summary>
+<p>8K 正片采用  7680 × 3840、HEVC、23.976 fps、48 kHz AAC 英语立体声，带等距柱状全景和单目标记。试看片为 3840 × 1920、H.264。已对文件做电脑端解码和球面检查，尚未在实体头显实测。设备格式参考 <a href="https://developer-cn.picoxr.com/document/discover/xr-devices/">PICO 视频编码规格</a>。如果需要可手动选择全景模式和外挂字幕的播放器，可参考 <a href="https://store.picoxr.com/cn/detail/1/7204807087128379426/">PICO 商店的 Moon VR 说明</a>。</p>
+<p>前方视野下部已印入简体中文字幕，直接播放即可。需要视窗字幕时，可在支持外挂文件的播放器中手动选用对应的 SRT。两种字幕同时开启时，正前方会看到两行。</p>
+</details>
+<h3 class="tour-title" id="tour">试试从不同方向看</h3>
+<p>点图进入对应时刻和视线方向。按空格继续播放，拖动环顾。按 B 转身，D 低头，R 回到前方。</p>
+<div class="angles">@@TOUR@@</div>
+<nav class="moments" aria-label="在三屏联播里复看动作">
+<strong>三屏复看</strong>
+<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;frame=1253">连续三跃 <small>F1253</small></a>
+<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;frame=1975">滑停伸手 <small>F1975</small></a>
+<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;frame=3481&amp;slow=1">穿云第 11 秒 <small>F3481　¼×</small></a>
+<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;frame=4317">峡谷出弯 <small>F4317</small></a>
+<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;frame=4524">穿越石拱 <small>F4524</small></a>
+</nav>
+</section>
+<section id="paths">
+<div class="heading"><em>03</em><h2>六处场景，全程轨迹</h2><a href="FirstFlight_Trajectory.html#view=all">打开可旋转的轨迹台 ↗</a></div>
+<p>极地冰原、草原、海岸、峡谷、云顶和近地轨道始终同屏。位置标记随飞行移动，橙线显示已走过的路径，虚线标出转场。各场景独立缩放，跨场距离无法从原片确定。</p>
+<div class="reel"><div><h3>全局轨迹白模　<small>03:23.578　·　4,881 帧　·　@@SIZE_GLOBAL@@</small></h3><p>六处场景始终同屏。看三次跳跃时，留意上方人物的起落。低掠草原、海岸和峡谷时，上方切换成俯视航迹。橙红线表示已经飞过的路线。</p></div><a class="strong" href="FirstFlight_Global_1080p.mp4">播放全局视频 ↗</a></div>
+<div class="reel"><div><h3>全程三屏对照　<small>03:23.578　·　1080p</small></h3><p>左侧看全局轨迹，右侧同时看电影原片和全景正前方。三个画面逐帧同步。</p></div><a class="strong" href="FirstFlight_Studio_1080p.mp4">播放三屏视频 ↗</a></div>
+<h3 class="tour-title">五段跨场推演　<a class="focus-link" href="FirstFlight_Review.html#view=triple&amp;routes=1&amp;frame=0">在网页中开启 ↗</a></h3>
+<p>点下方任一处，再按空格播放。原片和全景会在切场前暂停约 3.6 秒，让白模沿青色弧线飞到下一场，再从下一帧续播。对应的原声在切点附近局部放慢。路线按出入镜方向推演。按 G 可在网页三屏中开关推演。五段推演只在网页中播放，不计入场内速度和里程。</p>
+<div class="paths">@@ROUTES@@</div>
+</section>
+<section id="board">
+<div class="heading"><em>04</em><h2>46 组逐镜对照</h2><a href="FirstFlight_Frames.html#frame=2252">拉动分界线对比两版全景 ↗</a></div>
+<p>每组左图是全景正前方，右图是同一帧的原片。点图片查看该帧，点下方时间回到该镜头的开头。片段从 F0 起算，时间与 8K 正片一致。</p>
+<div class="phase" aria-label="筛选场次">
+<button aria-pressed="true">全部</button><button>出舱</button><button>试跳</button><button>失速</button><button>起身</button><button>再起飞</button><button>掠地</button><button>峡谷</button><button>近地轨道</button>
+<form id="find"><label>原片帧<input type="number" min="0" max="4880" step="1" required aria-label="输入帧号，按回车定位" placeholder="1952"></label></form>
+</div>
+<div class="board">@@BOARD@@</div>
+</section>
+<section id="more">
+<div class="heading"><em>05</em><h2>时间轴与制作文件</h2></div>
+<p>原片取自用户提供的电影，截取全片 F70432 至 F75312，含首尾帧。保留舱门开启后仍在画外延续的台词，略去出舱前的父子对话和片段之后的内容。原片共 4,881 帧、46 组镜头、56 个动作标记。全景时钟按每秒 24,000 / 1,001 帧推进。</p>
+<div class="links"><a href="FirstFlight_1080p_EN_ZH.mp4">1080p 原片片段</a><a href="FirstFlight.zh-Hans.srt">简体中文字幕 SRT</a><a href="FirstFlight_Shots.csv">46 镜分镜表</a><a href="FirstFlight_Frames.csv">原片逐帧表</a><a href="FirstFlight_IcePass_Frames.csv">全景姿态与音频采样</a><a href="FirstFlight_IcePass.csv">穿山局部帧表</a><a href="FirstFlight_Speed.csv">31 段速度与里程</a><a href="FirstFlight_Studio_Cuts.csv">五处跨场时间</a><a href="FirstFlight_Studio_Frames.csv">三屏与跨场逐帧表</a><a href="FirstFlight_Trajectory.html#view=all&amp;frame=3517&amp;routes=1&amp;play=1">独立轨迹台随片推演</a></div>
+<h3>电脑联播</h3>
+<p>在 <a href="FirstFlight_Review.html#view=triple&amp;frame=0">三屏联播页</a> 按 1 看全景，2 看全景与原片，3 看原片，4 加入全局轨迹。拖动左侧画面环顾，拖动右下角旋转白模。J 从下坠开始，K 从触雪开始，I 在四分之一速与原速之间切换，G 开关跨场推演。用逗号和句号逐帧移动，R 回正视角。建议使用支持 WebGL 2 的桌面浏览器。</p>
+<h3>姿势与白模</h3>
+<p><a href="FirstFlight_Performer.html#climb&amp;frame=1977">角色与姿势</a> 可以连看雪沿起身，也可单独查看 35 个动作。选择<a href="FirstFlight_Performer.html#fist&amp;frame=3030">右拳</a>，可点选从垂手到离地的七个瞬间，切换到全身视角时保留当前帧。<a href="FirstFlight_Camera.blend">Blender 工程</a> 含 A 原片同步、B 穿山慢放和 C 角色骨架。A 与 C 场景从 1 起算，网页帧号需加 1，例如 F2252 对应第 2253 帧。B 只为观察穿山细节，含 118 帧外景对应的四倍慢放。场景提供空间、姿态与相机轨迹，最终光照、天气、材质和声音见全景正片。</p>
+</section>
+</main>
+<footer>
+<p>第一人称画面采用三维场景和 Metal 渲染。参考原片的服装和舱门细节，云中加速段合成了即梦 Seedance 2.6 素材。单机位看不到的部分由模型推演，场内高度、速度、空间尺度均为预演估值。画面保留计算机渲染痕迹。</p>
+<p>环境光与材质参考 <a href="https://polyhaven.com/license">Poly Haven 的 CC0 资源</a>。地球与云层采用 <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">NASA Earth Observatory 的 Blue Marble 图像</a>，作者为 Reto Stöckli 和 Robert Simmon。</p>
+</footer>
+</div>
+<script>
+const formats=[...document.querySelectorAll('.cuts button')];
+function selectCutFormat(button){
+ formats.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ for(const link of document.querySelectorAll('.cuts a')){
+   link.setAttribute('href','FirstFlight_'+button.dataset.clip+'_1080p.mp4'+link.hash);
+   link.setAttribute('aria-label',button.textContent+'，'+link.textContent.trim());
+ }
+}
+formats.forEach(b=>b.onclick=()=>selectCutFormat(b));
+selectCutFormat(formats[0]);
+const buttons=[...document.querySelectorAll('.phase button')];
+const cards=[...document.querySelectorAll('article')],section=document.querySelector('#board');
+function show(n){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
+ cards.forEach(c=>c.hidden=n!==0&&n!==+c.dataset.phase);
+}
+buttons.forEach((b,i)=>b.onclick=()=>{
+ show(i);section.scrollIntoView({block:'start'});
+});
+document.querySelector('#find').onsubmit=e=>{
+ e.preventDefault();
+ const f=+e.target.querySelector('input').value;
+ const card=cards.find(c=>f>=+c.dataset.f&&f<+c.dataset.e);
+ if(card){show(0);location.hash=card.id;card.scrollIntoView({block:'center'})}
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2036'%3E%3Cpath%20fill='none'%20stroke='%23e94a25'%20stroke-width='2.8'%20stroke-linejoin='round'%20d='M2%2026L16%207l9%209L38%203%2027%2030l-9-10-8%2012Z'/%3E%3C/svg%3E">
+<title>初次飞行 05 · 三维轨迹台 | 钢铁之躯</title>
+<style>/*STYLE*/</style>
+</head>
+<body class="compare">
+<header>
+  <div class="brand"><svg width="35" height="32" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M1 24 14 7l8 9L35 2l-11 26-10-11-6 9Z" stroke-width="2"/><path d="m9 30 5-5 6 7" stroke-width="1.6"/></svg>
+    <h1>初次飞行<span>05 · 翻身掠地</span></h1></div>
+  <nav class="tabs" id="tabs" aria-label="视图">
+    <button data-mode="all" aria-pressed="true"><i data-i="all"></i>全局</button>
+    <button data-mode="local"><i data-i="local"></i>分段</button>
+    <button data-mode="follow"><i data-i="follow"></i>跟随</button>
+    <button data-mode="eye"><i data-i="eye"></i>第一视角</button>
+  </nav>
+  <div class="tools"><button id="about" title="读图与操作说明" aria-label="读图与操作说明"><i data-i="about"></i></button>
+    <button id="compare" title="切换双画面对照 · C" aria-pressed="true" aria-label="同步对照"><i data-i="dual"></i><span>对照</span></button>
+    <button id="listToggle" title="打开或收起原片与阶段目录" aria-label="原片与阶段目录" aria-expanded="true"><i data-i="side"></i><span>分段表</span></button></div>
+</header>
+<main>
+  <section id="map" aria-label="可旋转缩放的三维预演场景">
+    <canvas id="viewer" aria-label="三维飞行白模"></canvas>
+    <div id="marks"><i id="flightMarker" aria-hidden="true" hidden></i><i id="contactMarker" aria-hidden="true" hidden></i></div>
+    <div class="hud">
+      <button id="now" title="查看当前分段" aria-live="polite"><b id="stageIndex">01</b><strong id="stageName"></strong><i data-i="down"></i></button>
+      <div class="live"><span id="speed">0.0</span><small id="unit">m/s</small></div>
+      <div class="tiny"><span id="speedSource">模型估速</span> <em></em> <span id="heightRef">场内高度</span> <b id="alt"></b></div>
+      <div id="jumpSpan"></div>
+      <div id="landingInfo" hidden></div>
+    </div>
+    <div class="axes">
+      <button id="section" hidden aria-pressed="true" aria-label="隐藏剖面，观察山体表面和雪雾" title="隐藏剖面，观察山体表面和雪雾"><i data-i="section"></i><span>剖面</span></button>
+      <button id="hand" hidden aria-pressed="false" aria-label="看右拳" title="贴近右拳，跟随落拳和离地 · H"><i data-i="fist"></i><span>右拳</span></button>
+      <button id="top" title="俯视 · T" aria-label="俯视"><i data-i="top"></i><span>俯视</span></button>
+      <button id="side" title="侧视 · S" aria-label="侧视"><i data-i="front"></i><span>侧视</span></button>
+      <div></div>
+      <button id="plus" title="放大" aria-label="放大"><i data-i="plus"></i></button>
+      <button id="minus" title="缩小" aria-label="缩小"><i data-i="minus"></i></button>
+      <button id="fit" title="重置当前视角 · R" aria-label="重置当前视角"><i data-i="fit"></i></button>
+    </div>
+    <div id="scale"><span></span><b></b></div>
+    <div id="hints"><i data-i="mouse"></i><span id="drag">拖动旋转 · 滚轮缩放 · 右键平移</span></div>
+    <div id="legend"><span>已走轨迹</span><span>后续轨迹</span><span>切场跳转</span><i></i><b>各场景独立等比缩放</b></div>
+    <div id="cut"></div>
+    <div id="insertUI" hidden>
+      <div class="iceTitle"><strong>慢放</strong><b id="insertTitle">穿越山体</b><span id="insertTime"></span><button id="skipIce" title="跳过慢放，恢复原片">跳过 <i data-i="next"></i></button></div>
+      <input type="range" min="1" max="96" step="1" value="1" id="scrubIce" aria-label="慢放帧号">
+    </div>
+    <div id="cue" class="hidden"></div>
+    <div id="oops" hidden role="alert">请用支持 WebGL 2 的浏览器打开。仍可对照原片、时间轴与分段数值。</div>
+  </section>
+  <button id="split" title="左右拖动，调整画面占比" aria-label="调整左右画面占比" role="separator" aria-orientation="vertical" aria-valuemin="28" aria-valuemax="62" aria-valuenow="44"></button>
+  <aside id="table" aria-label="原片与阶段表">
+    <div class="film">
+      <video id="movie" preload="auto" playsinline></video>
+      <div class="filmTag">原片 <span id="filmTime">F 0000</span></div>
+      <div id="linked"><i data-i="link"></i><span id="linkedText">同步</span></div>
+      <button id="sound" aria-label="静音" title="静音"><i data-i="sound"></i></button>
+      <button id="expand" aria-label="放大原片" title="放大原片"><i data-i="expand"></i></button>
+    </div>
+    <div id="sceneInfo"><div><strong id="sceneName"></strong><span id="shot"></span></div><p id="shotDesc"></p></div>
+    <section id="syncPanel">
+      <div id="sceneSteps"><button id="stageBack" title="上一阶段" aria-label="上一阶段"><i data-i="back"></i></button>
+      <button id="stagePick" aria-label="选择飞行阶段"><b id="syncStage"></b> <i data-i="down"></i></button>
+      <button id="stageNext" title="下一阶段" aria-label="下一阶段"><i data-i="forward"></i></button></div>
+      <span id="filmStamp"></span>
+    </section>
+    <div class="thead"><b>阶段</b><b>均速</b><b>峰速</b></div>
+    <div id="list"></div>
+    <div class="note"><span>速度单位 m/s，最后两段为 km/s</span></div>
+  </aside>
+  <button id="shut" aria-label="关闭分段表"></button>
+</main>
+<footer>
+  <div id="transport">
+    <div class="play">
+      <button id="prev" title="上一帧 · ←" aria-label="上一帧"><i data-i="prev"></i></button>
+      <button id="play" title="同步播放 · 空格" aria-label="同步播放"><i data-i="play"></i><span>同步播放</span></button>
+      <button id="next" title="下一帧 · →" aria-label="下一帧"><i data-i="next"></i></button>
+    </div>
+    <div class="clock"><span id="tc"></span><span id="clockEnd">/ 03:23.578</span></div>
+    <label class="frame" title="输入片段的帧号，从 0 开始"><span>F</span><input id="frame" inputmode="numeric" type="number" min="0" max="4880" aria-label="片段帧号"><span>/ 4880</span></label>
+    <div class="iceControls"><button id="watchIce" title="从原片外景看穿山、触雪和滑行 · J"><i data-i="play"></i>看穿山</button><button id="watchBasin" title="从触雪开始看贴沿滑停、原地伸手和起身 · K">看起身</button><button id="toggleIce" aria-pressed="false" title="原片、白模与原声同步慢放至 ¼ 速"><em></em><span id="toggleLabel">¼ 速</span></button></div>
+    <div class="summary"><span>均速 <b id="avg"></b></span><span>峰速 <b id="peak"></b></span><span>本段里程 <b id="length"></b></span></div>
+    <label class="rate"><select id="rate" aria-label="播放倍速"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select><i data-i="down"></i></label>
+    <button id="loop" aria-pressed="false" title="循环当前阶段" aria-label="循环当前阶段"><i data-i="loop"></i></button>
+  </div>
+  <div id="timeline">
+    <button id="timeMode" class="chartY" aria-pressed="false" title="切换全程或本段时间轴"><b id="timeTxt">全程</b><span id="kind">对数速度</span></button>
+    <div id="scrub">
+      <canvas id="chart"></canvas><div id="head"></div><div id="tick"></div><output id="hover" hidden></output>
+      <input id="seek" type="range" aria-label="逐帧时间轴" min="0" max="4880" step="1" value="0">
+    </div>
+  </div>
+</footer>
+<dialog id="guide">
+<button class="close" id="close" aria-label="关闭"><i data-i="x"></i></button>
+<small>FIRST FLIGHT &nbsp; / &nbsp; <span id="buildVersion"></span></small>
+<h2>怎样看这条航线</h2>
+<a id="joinTheater" href="FirstFlight_05_Review.html" target="_blank" rel="noopener noreferrer">在三屏联播打开这一帧 ↗</a>
+<p>原片、白模与英文原声按同一条 4,881 帧时间轴播放。点击<b>看穿山</b>，从原片的雪山外景开始观察撞入山脊、破出、触雪和滑停。点击<b>看起身</b>，从触雪前一刻看到人物在坑沿旁滑停、原地伸手、撑起站稳。剖面标出冲沟最深处，停点旁的读数给出当地雪面与坑沿的高差。山体遮挡人物时，青色贯通线表示由出入口推算的冰内路径。点白模右上方的<b>剖面</b>可查看山体外侧。选<b>¼ 速</b>可同步慢放画面和原声，帧号保持不变。</p><p>点下方的<b>同步播放</b>或按空格即可一起播放，点击原片右下角的小喇叭切换英文原声。拖中间分隔线可改变画面占比，按 C 切换对照布局。</p><p><b>跨场</b> 可以单独查看五段地域衔接。选择<b>随片推演</b>，原片与英语声音会在切换前暂停 3.6 秒，白模演示后从下一帧接回。推演会延长本次观看时间，原片和全景视频的帧数保持不变。</p>
+<p>六个场景按放映顺序排开。橙线是视点在场内走过的路径，前四条虚线表示场景之间省略的空间，未计入速度和里程。云顶和近地轨道之间的虚线表示模型比例变化，视点始终连续上升。每个场景内，长、宽、高使用同一比例。远景会适度放大人物、部分道具和标记。切换到跟随并拉近可观察人物的实际比例。</p>
+<p><b>分段</b> 自动框住当前动作。<b>跟随</b> 把人物保持在中间，可以绕着他看。<b>第一视角</b> 采用预演相机的朝向，拖动可环顾。转回全局可随时重置。</p>
+<p>在分段视图的第 2975 至 3231 帧，点<b>右拳</b>或按 H，拖动查看握拳、触雪和离地。可选 <b>¼ 速</b>同步慢放。再按 H 回到同一帧的全身构图。</p>
+<p>时间码以截取的 4,881 帧为准，原片每秒 24,000 / 1,001 帧。动作和剪辑来自原片。三维坐标、场内高度与速度均为预演模型估计，无法由单机位影片唯一还原。场内高度是该场的 Y 坐标。三次跳跃以同一比例并排展示。每条弧线顶端标出起落点的水平距离，以及最高点相对起跳雪面的高度。左侧的视点离地高度从正下方的雪面量到眼睛。飞向太空时，蓝色虚线沿地球半径指向正下方的海平面。地表弧长从云顶场景的坐标原点沿球面量起。速度曲线采用 log(1 + 速度)，以便同时看清步行与飞行。</p>
+<div class="keys"><span>空格</span> 播放或暂停 <span>← →</span> 单帧 <span>Shift + ← →</span> 上一段或下一段 <span>1 – 4</span> 视图 <span>J</span> 穿山 <span>K</span> 起身 <span>I</span> ¼ 速 <span>H</span> 右拳 <span>R</span> 复位</div>
+</dialog>
+<script>/*DATA*/</script>
+<script type="application/octet-stream" id="embeddedMovie">/*MOVIE*/</script>
+<script>/*APP*/</script>
+</body></html>

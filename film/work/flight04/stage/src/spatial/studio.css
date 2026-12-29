@@ -1,0 +1,85 @@
+/* A smaller orbit viewport that is driven by the movie review's single clock. */
+body.studio{display:block;overflow:hidden;height:100vh;min-width:0}
+.studio :is(footer,#split,#table,#shut,#hints,#legend,#cue,#insertUI,#cut,#scale,.tools,.brand,#now i,#stageIndex,.tiny em,.axes div,.axes span){display:none!important}
+.studio main,.studio #map{display:block;position:absolute;inset:0;width:100%;height:100%}
+.studio header{position:absolute;left:8px;top:7px;height:27px;width:fit-content;padding:0;background:none;border:0}
+.studio #tabs{position:static;display:flex;padding:2px;gap:1px;width:max-content;background:#f9fbfcdf;box-shadow:0 1px 4px #17374817;border-radius:7px;transform:none}
+.studio #tabs button{min-width:0;padding:0 9px;gap:4px;height:24px;font-size:11px;white-space:nowrap;border-radius:5px}
+.studio #tabs i{display:none}
+.studio #tabs button[aria-pressed=true]{background:#273d4b;color:#f8fcff;box-shadow:none}
+.studio .axes{display:flex;flex-direction:row;gap:0;right:7px;top:7px;bottom:auto;border-radius:7px;background:#f9fbfcdf;z-index:2}
+.studio .axes button{padding:0;width:26px;height:26px;min-width:0}
+.studio .axes svg{width:14px;height:14px}
+.studio .axes button:hover{background:#cfdde7}
+.studio #map .hud{position:absolute;top:auto;bottom:7px;left:8px;right:auto;display:flex;align-items:center;gap:10px;padding:4px 10px;border-radius:6px;box-shadow:0 1px 5px #2f486419;background:#feffffe6;letter-spacing:0;text-shadow:none;transform:none}
+.studio #map #now{pointer-events:none;display:flex;margin:0;padding:0;font-size:11px;height:18px;color:#223946;font-weight:600;white-space:nowrap}
+.studio #stageName{font-size:11px}
+.studio .hud .live{display:flex;align-items:baseline;margin:0;padding:0;gap:4px;font:600 14px/16px var(--mono);letter-spacing:0;color:#126d7a;white-space:nowrap}
+.studio .live small{font:500 10px var(--mono);margin:0;color:inherit}
+.studio .tiny{display:flex;align-items:baseline;gap:4px;margin:0;font-size:10px;color:#465b6b;white-space:nowrap}
+.studio .tiny b{font:500 11px var(--mono)}
+.studio #speedSource{margin-right:4px}
+.studio .mark{font-size:10px}
+@media(max-width:396px){
+ .studio #tabs button{padding-inline:6px}
+ .studio .axes :is(#plus,#minus){display:none}
+ .studio .tiny{font-size:0}
+ .studio .tiny b{font-size:10px}
+ .studio #speedSource{font-size:10px;margin:0}
+}
+@media(max-width:302px){
+ .studio .axes :is(#top,#side),.studio .tiny{display:none}
+ .studio #tabs button{padding-inline:5px}
+}
+@media(max-width:226px),(max-height:115px){
+ .studio #tabs button[data-mode=eye],.studio .tiny,.studio .axes{display:none}
+ .studio #tabs button{height:20px;padding-inline:6px}
+ .studio #map .hud{gap:5px;padding:3px 5px}
+ .studio #stageName{font-size:10px}
+ .studio .hud .live{font-size:11px}
+}
+
+/* A phase-driven overlay, limited to the host's five geographic transitions. */
+.studio.inlineStudy header,.studio.inlineStudy #map :is(.hud,#marks){display:none!important}
+#inlineStudy{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#studyTitle{position:absolute;top:7px;left:8px;display:flex;gap:8px;align-items:center;border-radius:7px;padding:4px 9px 4px 4px;box-shadow:0 1px 4px #17374817;background:#f9fbfce8;color:#254251;letter-spacing:.02em;white-space:nowrap;font-size:11px}
+#studyTitle b{font-size:10px;background:#086e79;color:white;border-radius:4px;padding:2px 5px}
+#inlineStudy .endpoint{display:flex;align-items:center;gap:6px;position:absolute;left:0;top:0;line-height:1;white-space:nowrap;box-shadow:0 1px 3px #14283814;background:#ffffffeb;border:1px solid #859aa133;border-radius:5px;padding:4px 6px;font:10px var(--mono);color:#435660}
+#inlineStudy .endpoint b{font-weight:600;color:#086975}
+#inlineStudy .endpoint i{font-style:normal}
+@media(max-width:395px),(max-height:201px){
+ #inlineStudy .endpoint{font-size:9px;padding:3px 5px}
+ #inlineStudy .endpoint i{display:none}
+ #studyTitle{gap:5px;padding-right:6px;font-size:10px;left:5px}
+}
+@media(max-width:282px),(max-height:135px){
+ #studyTitle{top:4px;left:4px;padding:3px 6px 3px 3px;line-height:1.15}
+ #studyTitle b{font-size:9px;padding:2px 4px}
+ #inlineStudy .endpoint{font-size:8px;padding:2px 3px}
+}
+
+
+@media(min-width:438px){.studio #section{width:49px;gap:4px;flex-direction:row;align-items:center}.studio .axes #section span{display:block!important;font-size:10px}}
+@media(max-width:350px){.studio .axes:has(#section:not([hidden])) #side{display:none}}
+@media(max-width:243px){.studio .axes:has(#section:not([hidden])) #fit{display:none}}
+.studio.jumping .tiny{display:flex;font-size:10px}
+.studio.jumping #speedSource{display:none}
+@media(max-width:320px){.studio.jumping .hud{gap:5px}.studio.jumping .tiny{font-size:0}.studio.jumping .pin.apex{padding:4px;font-size:10px}}
+@media(max-width:245px){.studio.jumping .hud .live{display:none}}
+
+.studio:is(.jumping,.orbiting) #jumpSpan{border-left:1px solid #a1bac3;padding-left:8px;font-size:10.5px}
+@media(max-width:468px){
+ .studio:is(.jumping,.orbiting) #jumpSpan{display:none}
+ .studio.jumping #map .pin.apex{font-size:10px;padding:4px}
+ .studio.jumping #map .pin.apex b{font-size:11px}
+ .studio.jumping #map .pin.apex span{font-size:9px}
+}
+@media(max-width:317px),(max-height:155px){
+ .studio.jumping .pin.apex span{display:none}
+}
+
+@media(min-width:700px){.studio.jumping .pin.apex b i{display:inline}}
+@media(max-width:292px){
+ .studio.jumping #map .pin.apex{padding:3px 2px}
+ .studio.jumping #map .pin.apex b{font-size:10px}
+}

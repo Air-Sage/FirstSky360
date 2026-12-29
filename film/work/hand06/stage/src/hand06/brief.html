@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark">
+<title>初次飞行 06 · 手部建模记录</title>
+<style>
+:root{--ink:#f2f7f9;--soft:#b4c7d2;--mint:#a9eee1;--line:#263943;--deep:#090f15;--num:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{max-width:1550px;margin:0 auto;padding:0 clamp(20px,4.25vw,80px);color:var(--ink);background:radial-gradient(ellipse 90% 16% at 68% 7%,#162630a1,transparent),var(--deep);font:16px/1.78 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}
+button{cursor:pointer;border:0;color:inherit;background:none;font:inherit}a:focus-visible,button:focus-visible{outline:3px solid #ffa879;outline-offset:5px}
+header,.brand,nav,.head,.gallerybar,.selects,.files,footer,.pair,.item{display:flex;align-items:center}header,.head,.gallerybar,footer{justify-content:space-between;gap:16px}
+header{padding:25px 0 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}.brand{gap:12px;color:var(--ink);font-weight:650;letter-spacing:.055em;font-size:24px}.brand svg{width:39px;height:auto;color:#fa524e}.brand b{font:600 15px/1.7 var(--num);border-radius:7px;padding:0 9px;color:var(--mint);background:#16363a;margin-left:3px}.brand span{border-left:1px solid #40505a;font-size:15px;letter-spacing:.02em;color:var(--soft);padding-left:15px;margin-left:2px}nav{gap:24px;font-size:14px;font-weight:550}nav a{color:#d2e0e8}
+.hero,.section,.bench{display:grid;gap:clamp(30px,4.6vw,82px)}.hero{grid-template-columns:.42fr .58fr;align-items:center;padding:clamp(28px,4vw,70px) 0}
+.small,.code{font:600 13px/1.5 var(--num);color:var(--mint)}.small{letter-spacing:.1em}.kicker{color:var(--mint);font-size:14px;font-weight:600;letter-spacing:.1em}.kicker span{display:inline-block;width:36px;height:1px;background:var(--mint);margin:0 12px 4px 0}
+h1,h2,h3,p,figure,dl,dd,ol{margin:0}h1{font-size:clamp(36px,4.28vw,69px);line-height:1.22;letter-spacing:-.038em;margin:17px 0 22px;font-weight:650}h2{font-size:clamp(26px,2.28vw,36px);line-height:1.39;letter-spacing:-.02em;margin:10px 0 16px}h3{font-size:19px;line-height:1.43;margin-bottom:9px}p,dd{color:var(--soft)}.lead{font-size:clamp(16px,1.24vw,20px);line-height:1.85;max-width:26em}.links{display:flex;align-items:center;gap:15px 23px;flex-wrap:wrap;margin:28px 0 18px;font-size:15px}.cta{border-radius:10px;font-weight:650;padding:10px 17px;background:var(--mint);color:#0c262c;white-space:nowrap}.cta:hover{text-decoration:none;background:#c8fff4}.hero small{font-size:13px;color:#93aab9;display:block;max-width:32em}
+.big{border-radius:16px;width:100%;display:block;aspect-ratio:1.5;object-fit:cover}.gallerybar{margin-top:15px;flex-wrap:wrap}.selects{gap:4px;flex-wrap:wrap}.selects button{font-size:14px;border-radius:8px;padding:5px 12px;color:#b3c4d0}.selects button:hover{background:#24333b}.selects button[aria-pressed=true]{color:#0b2228;background:var(--mint);font-weight:600}.gallerybar>a{font-size:14px;white-space:nowrap;color:#c8d9e6}
+section{padding:clamp(32px,4.4vw,70px) 0;border-top:1px solid var(--line)}.section{grid-template-columns: .34fr .66fr;align-items:start}.section>div:first-child{max-width:33em}.aside{font-size:14px;line-height:1.8;color:#93aab9;margin-top:15px}
+.pair{gap:8px;flex-direction:column;align-items:stretch}.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.shots img{display:block;width:100%;aspect-ratio:1.21;border-radius:7px;object-fit:cover}.shots span{display:block;margin:3px 0 0;color:#bbced9;font-size:13px}.shots b{font:550 12px var(--num);display:block;color:var(--mint)}
+.caption{margin:12px 0 0;font-size:13px;color:#93aab9}.item{padding:22px 0;gap:22px;border-top:1px solid var(--line);align-items:flex-start}.item:first-child{padding-top:0;border-top:0}.item:last-child{padding-bottom:0}.item .code{margin-top:5px}.item h3{font-size:18px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.metrics dt{color:var(--mint);font:500 clamp(25px,2.75vw,41px)/1.25 var(--num);white-space:nowrap;letter-spacing:-.04em}.metrics dd{font-size:14px;margin-top:9px;max-width:16em}
+ul{list-style:none;display:grid;gap:15px;padding:0;margin:0}.links a:not(.cta){font-weight:550}.item p a,li a{color:var(--mint);font-weight:600}.filebox{padding:17px 0 20px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:154px 1fr;gap:12px}.filebox:first-child{padding-top:0}.filebox:last-child{border-bottom:0;padding-bottom:0}.filebox>a{font-weight:650}.filebox p{font-size:15px}code{color:#c3d3d9;font:14px var(--num);padding:1px 5px;background:#1c2b34;border-radius:4px}footer{flex-wrap:wrap;color:#8da4b3;font-size:13px;padding:24px 0 37px;border-top:1px solid var(--line)}
+.video{display:grid;grid-template-columns:1fr 1fr;gap:24px}.video video{width:100%;aspect-ratio:16/9;border-radius:13px;display:block;background:#121d27}.video p{font-size:14px;margin-top:8px}.video h3{margin-bottom:14px}.technical .item{font-size:15px}.fine{font-size:14px;line-height:1.72}
+@media(max-width:1040px){body{padding:0 3.5vw}.hero,.section{gap:26px}.gallerybar{gap:7px}.selects button{padding:5px 9px}.hero h1{font-size:39px}.section{grid-template-columns:.33fr .67fr}.filebox{grid-template-columns:116px 1fr}.hero .links{gap:13px;font-size:14px}nav{gap:15px}}
+@media(max-width:810px){.hero,.section,.video{grid-template-columns:1fr}.section>div:first-child,.hero small,.lead{max-width:none}body{padding:0 21px}.hero h1{font-size:clamp(34px,7vw,46px);margin:12px 0}.links{margin:17px 0 9px}.brand{font-size:21px;gap:10px}.brand svg{width:30px}.brand span{padding-left:13px}.hero{gap:20px}.section{gap:23px}.selects button{padding:6px 11px}.hero>figure{max-width:710px}header{padding:18px 0 15px;gap:12px}nav{gap:19px;font-size:14px}.item{gap:15px}.shots{gap:6px}.metrics dt{font-size:28px}.metrics{gap:15px}.hero .links{gap:18px}.filebox{grid-template-columns:125px 1fr}}
+@media(max-width:510px){nav{gap:13px;font-size:13px}.brand span{font-size:14px}.hero h1{font-size:36px}.selects{gap:2px}.selects button{font-size:13px;padding:6px 8px}.filebox{grid-template-columns:1fr;gap:4px}.metrics{gap:12px}.metrics dd,.shots span{font-size:12px}.metrics dt{font-size:22px}.code{font-size:12px}.shots b{font-size:11px}.gallerybar>a{font-size:13px}.video{gap:27px}.hero .links{gap:10px 15px}body{font-size:15px}.filebox p{font-size:14px}}
+.marks{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.marks button,.rate{font-size:14px;padding:6px 12px;border-radius:7px;background:#192a35}.marks span{font:13px var(--num);color:var(--mint);margin-left:2px}.marks button:hover,.rate[aria-pressed=true]{background:var(--mint);color:#0c2428}.marks button:hover span{color:inherit}.land video{display:block;width:100%;aspect-ratio:16/9;background:#0e1721;border-radius:11px;border:1px solid #2b3945}.land figcaption{display:flex;gap:9px;align-items:center;margin-top:12px}.land a{margin-left:auto;font-size:14px}
+</style></head><body id="top">
+<header><div class="brand"><svg viewBox="0 0 48 42" fill="currentColor" aria-hidden="true"><path d="M0 40L25 6 48 0 29 28 17 33 34 12 9 36Z"/><path opacity=".58" d="M13 39L29 25 20 37Z"/></svg>初次飞行<b>06</b><span>手部建模记录</span></div><nav>%%FULL%%<a href="#motion">动作拆解</a><a href="#methods">建模依据</a><a href="#files">模型文件</a></nav></header>
+<main>
+<div class="hero"><div><div class="kicker"><span></span>第一人称手部重制</div><h1>从张掌到握拳</h1>
+<p class="lead">拳峰碰到雪面时，拇指还没有收紧。保留这段时间差，才能看见手先接住身体的重量，再握紧蓄力。</p>
+<div class="links"><a class="cta" href="01_手部动作.html">旋转手模 ↗</a><a href="02_同帧对照.html#frame=3026&amp;view=right">与原片对照 ↗</a></div>
+<small>依据提供的电影画面重建。影片没有展示的掌纹、肤色细节和背面形状由建模补全，未使用演员扫描或片方模型。</small></div>
+<figure><a id="fullpic" href="手模参考/03_拳峰.png" target="_blank" rel="noopener"><img class="big" id="photo" src="手模参考/03_拳峰.png" alt="握紧时高低不同的拳峰"></a>
+<figcaption class="gallerybar"><div class="selects" aria-label="查看摄影棚角度" role="group">%%POSES%%</div><a id="openpic" href="手模参考/03_拳峰.png" target="_blank" rel="noopener">查看原图 ↗</a></figcaption></figure></div>
+%%VIDEO%%
+%%SIDE%%
+<section class="section" id="motion"><div><div class="kicker">动作拆解</div><h2>压雪和扣指，分两步</h2><p>原片从侧面拍，第一视角从上方看。右拳先斜着地，再随着手腕转动逐渐压平。拇指绕过食指，在最后一刻向内扣紧。</p><p class="aside">第 3026 帧约为 02:06.209。第 3043 帧拇指完成扣合，两个动作相隔约 0.71 秒。</p></div>
+<figure><div class="pair"><div class="shots">%%SOURCE%%</div><div class="shots">%%RIG%%</div></div><figcaption class="caption">上排为原片局部，下排为同一时刻的 06 版右手。帧号以试飞片段第一帧为 0。%%ORIGIN%%</figcaption></figure></section>
+<section class="section technical" id="methods"><div><div class="kicker">建模依据</div><h2>让皮肤跟着动作变形</h2><p>先调每根手指的弯曲轨迹，再处理指腹挤压、虎口形状和受力时的皮肤变化。以下研究提供了方法参考。</p><p class="aside">本项目采用预先计算的姿态形变与局部接触校正。没有导入论文的训练权重，也没有重建演员的肌肉组织。</p></div>
+<div>
+<div class="item"><span class="code">01</span><div><h3>给每根手指留出自己的弯曲轨迹</h3><p><a target="_blank" rel="noopener" href="https://mano.is.tue.mpg.de/">MANO ↗</a> 用姿态相关的形状修正描述手部形变。这里把手指的开合分成 25 个阶段，每个阶段保留两种张指宽度。拇指可以独立绕过食指，手腕也会随前臂转动。</p></div></div>
+<div class="item"><span class="code">02</span><div><h3>握紧时保持体积，放松时让掌弓舒展</h3><p><a target="_blank" rel="noopener" href="https://liyuwei.cc/proj/nimble">NIMBLE ↗</a> 将骨骼、肌肉和皮肤分层建模。我们分别调整掌弓、拇指根部的肌肉隆起和指腹软组织。指腹接近掌心时，接触区域会压扁，周围的皮肤保留厚度。</p></div></div>
+<div class="item"><span class="code">03</span><div><h3>撑冰时逐指贴合</h3><p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2611.31950">Beyond Rigid Hands ↗</a> 讨论了关节对位、局部皮肤变形和连续接触。片中按冰面实际高度校正五个指腹，承重后再让掌根下沉。<a href="02_同帧对照.html#frame=2218&amp;view=right">查看第 2218 帧 ↗</a></p></div></div>
+<div class="item"><span class="code">04</span><div><h3>让肤色、掌纹和指甲同时经得住近看</h3><p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2405.07933">UHM ↗</a> 讨论了跨姿态追踪中的皮肤滑动。这里将细节绑定到同一张表面，再随弯曲改变皱褶和关节色泽。指甲单独控制反光，掌面和手背使用不同的肤色与粗糙度。</p></div></div>
+</div></section>
+<section class="section"><div><div class="kicker">几何检查</div><h2>从手模到影片</h2><p class="fine">每只手包含 13,194 个顶点和 13,192 个四边面，影片渲染时转换为 26,384 个三角面。</p></div><div><dl class="metrics"><div><dt>726</dt><dd>组握拳与张指组合，含姿态之间的插值。</dd></div><div><dt>19,524</dt><dd>个实际手势样本，覆盖高帧率版所有时刻的左右手。</dd></div><div><dt>0</dt><dd>个检测到单手网格自相交的样本。</dd></div></dl>
+<p class="aside">检测只统计单手网格内不相邻三角面的相交。第 3026 帧右拳距雪面 0.087 毫米，之后至第 3225 帧，最近点到雪面的有符号距离在 −0.88 至 +0.09 毫米之间。负值表示模型压进雪面的深度。</p><p class="aside">以距雪面 1 毫米为接触范围，第 3026 帧有 12 个网格顶点进入范围，第 3036 帧增加到 79 个，第 3042 帧达到 157 个。这些数字来自手模和地形，用于检查接触过程。它们不能换算成演员实际承受的力。</p></div></section>
+<section class="section" id="files"><div><div class="kicker">文件与使用方法</div><h2>继续调整手势</h2><p>基础网格来自 <a href="https://www.blender.org/download/demo-files/" target="_blank" rel="noopener">Blender Studio 的 Human Base Meshes ↗</a>。选用 Dan Ulrich 制作的 Hand – Realistic，按 CC0 发布。</p></div>
+<div><div class="filebox"><a href="FirstFlight_06_Hand.blend">Blender 工程 ↗</a><p>用 Blender 5.2.6 保存。选择 <code>Controls</code>，在物体自定义属性中关掉 <code>Playback</code>，调节 <code>Grip</code> 握拳、<code>Splay</code> 张指。第 13、39、65 帧分别为张掌、半握和握紧。内含护腕、左手镜像、五台摄影机和三张 4K 贴图。</p></div>
+<div class="filebox"><a href="FirstFlight_06_Contact.blend">触雪场景 ↗</a><p>打开即停在第 3026 帧。按空格播放，或查看第 2982 至 3077 帧。右手、护腕与冰面取自正片求解。四台观察相机分别展示侧面、眼位、贴雪与俯视角度。动作已烘焙为 192 个可编辑的形态，灯光和碎冰为近景展示单独设置。</p></div>
+<div class="filebox"><a href="FirstFlight_06_SideCamera.blend">侧面跟拍机位 ↗</a><p>这是触雪对照里使用的镜头。可以调整摄影机、焦距、灯光和雪地，按 F12 查看当前帧。手和护腕直接引用触雪场景。请将两个工程放在同一目录下。</p></div>
+<div class="filebox"><a href="FirstFlight_06_Hand.glb">GLB 动画 ↗</a><p>单只右手，包含六秒开合动画与皮肤材质。适合在支持形态动画的查看器里预览。此文件不含护腕和环境。</p></div>
+<div class="filebox"><a href="01_手部动作.html">离线手模 ↗</a><p>拖动旋转，滚轮缩放，<code>C</code> 切换 05 与 06，<code>W</code> 切换白模。手模单独演示开合。压雪、拇指延迟和双臂运动在影片场景中计算。</p></div>
+</div></section>
+</main><footer><span>初次飞行 &nbsp; / &nbsp; 06 &nbsp; 手部重制</span><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const buttons=[...document.querySelectorAll('[data-src]')],pic=document.getElementById('photo');
+function choose(i){const a=buttons[i];buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===a)));pic.src=a.dataset.src;pic.alt=a.dataset.alt;for(const k of ['openpic','fullpic'])document.getElementById(k).href=a.dataset.src}
+buttons.forEach((b,i)=>{b.onclick=()=>choose(i);b.onkeydown=e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();const k=(i+(e.key==='ArrowRight'?1:buttons.length-1))%buttons.length;choose(k);buttons[k].focus()}});
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(x=>{if(x!==v)x.pause()})));
+const side=document.getElementById('side');
+if(side){
+ const speedButtons=[...document.querySelectorAll('[data-speed]')];
+ speedButtons.forEach(b=>b.onclick=()=>{side.playbackRate=Number(b.dataset.speed);side.play().catch(()=>{})});
+ side.onratechange=()=>speedButtons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.speed)===side.playbackRate)));
+ for(const b of document.querySelectorAll('[data-land]'))b.onclick=()=>{side.pause();side.currentTime=((+b.dataset.land-2982)*2+.08)*1001/24000};
+}
+</script></body></html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; frame-src blob:; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2040'%3E%3Cpath%20fill='%23f24a44'%20d='M1%2031L20%208%2043%202%2025%2030%2010%2038%2014%2028Z'/%3E%3Cpath%20fill='%23c62028'%20d='M14%2028L43%202%2025%2030%2010%2038Z'/%3E%3C/svg%3E">
+<title>初次飞行 06 · 手部重制 | 360° 全景、原片与飞行轨迹</title>
+<style>
+<!-- css -->
+</style>
+</head>
+<body class="cover loading" data-mode="vr">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.9A1.65 1.65 0 0 1 8.5 3.5l12 7.1a1.65 1.65 0 0 1 0 2.8l-12 7.1A1.65 1.65 0 0 1 6 19.1z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><rect x="5.4" y="4" width="4.6" height="16" rx="1"/><rect x="14" y="4" width="4.6" height="16" rx="1"/></g></symbol>
+ <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.2-5.5L4 9M4 4v5h5"/></symbol>
+ <symbol id="i-forward" viewBox="0 0 24 24"><path d="M18.6 5v14M5.8 5.2l9.5 6.8-9.5 6.8z"/></symbol>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+ <symbol id="i-exit" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+ <symbol id="i-split" viewBox="0 0 24 24"><rect x="2" y="4.8" width="8.1" height="14.4" rx="1.2"/><rect x="13.9" y="4.8" width="8.1" height="14.4" rx="1.2"/></symbol>
+ <symbol id="i-triple" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="M13 4.5v15M13 12h9"/></symbol>
+ <symbol id="i-flat" viewBox="0 0 24 24"><rect x="2.2" y="5" width="19.6" height="14" rx="2"/><path d="M6.5 5v14M17.5 5v14M3 10h3m-3 4h3m12-4h3m-3 4h3"/></symbol>
+ <symbol id="i-sphere" viewBox="0 0 24 24"><path d="M4.1 8.7a8.6 8.6 0 0 1 15.8 0M3.6 14a8.6 8.6 0 0 0 16.8.3M7.8 9.6C3.9 10 1.2 11.1 1.2 12.4c0 1.7 4.8 3 10.8 3s10.8-1.3 10.8-3c0-1.2-2.4-2.2-6-2.7M5.7 7.5l2.6 2.1-2.1 2.5"/></symbol>
+ <symbol id="i-shots" viewBox="0 0 24 24"><rect x="2.8" y="4.2" width="7.4" height="5.9" rx="1"/><rect x="2.8" y="13.9" width="7.4" height="5.9" rx="1"/><path d="M14 5h7m-7 4h5m-5 6h7m-7 4h5"/></symbol>
+ <symbol id="i-key" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="2"/><path d="M5.6 9h.1m4.15 0h.1m4.15 0h.1m4.15 0h.1M5.6 12.2h.1m4.15 0h.1m4.15 0h.1m4.15 0h.1M8.4 15.4h7.2"/></symbol>
+ <symbol id="i-aim" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.8"/><path d="M12 1.5v4.8m0 11.4v4.8M1.5 12h4.8m11.4 0h4.8"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM15.5 8.7c1.7 1.9 1.7 4.7 0 6.6m3-9.5c3.4 3.7 3.4 8.7 0 12.4"/></symbol>
+ <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9.5l5 5m0-5-5 5"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13m0-13-13 13"/></symbol>
+ <symbol id="i-ridge" viewBox="0 0 24 24"><path d="m1.5 18 7.7-12 3.5 5.3 2.4-3.1 7.4 9.8M6 18h11m-3.5-3.1L17 18l-3.5 3.1"/></symbol>
+ <symbol id="i-basin" viewBox="0 0 24 24"><path d="m2 8 5 10h7l4-12h4M4 13l3 5h7m-3-5 4-9m-4 2 4-2 1 4"/></symbol>
+ <symbol id="i-slow" viewBox="0 0 24 24"><path d="M5 18a8.8 8.8 0 1 1 14 0M12 7v2m6 .5-1.3 1.3M6 9.5l1.3 1.3M12 15l-4 2"/><circle cx="12" cy="15" r="1.3"/></symbol>
+ <symbol id="i-hand" viewBox="0 0 32 24"><path d="M10.5 14V9.7a1.35 1.35 0 1 1 2.7 0V5.2a1.4 1.4 0 1 1 2.8 0v4.2a1.4 1.4 0 1 1 2.8 0v1.1a1.4 1.4 0 1 1 2.8.1v3c0 4.8-2 7.2-5.5 7.2s-4.8-1.1-6.8-4.3l-1.7-2.7c-.8-1.4.6-2.5 1.6-1.7L10.5 14ZM5 6 1.5 9.5 5 13m-3.5-3.5H7M27 6l3.5 3.5L27 13m3.5-3.5H25"/></symbol>
+</defs>
+</svg>
+<video id="movie" playsinline preload="auto" aria-hidden="true"></video>
+<video id="studies" playsinline preload="auto" aria-hidden="true"></video>
+<img id="poster" alt="" hidden src="<!-- poster -->">
+<main id="stage">
+ <section id="vr" class="screen">
+  <canvas id="sphere" aria-label="第一人称 360° 全景，可拖动或用方向键环顾"></canvas>
+  <button id="routeSwitch" hidden aria-pressed="false" title="加入五段跨场白模推演（G）"><span>跨场推演</span><i></i></button>
+  <div id="insertUI" hidden>
+   <div><b id="insertTitle"></b><span id="insertTime"></span><span id="frozen"></span>
+    <button id="skipIce" title="跳至下一场">跳过<svg><use href="#i-forward"/></svg></button>
+   </div>
+   <input id="scrubIce" type="range" min="1" max="86" step="1" value="1" aria-label="逐帧查看跨场推演">
+  </div>
+  <div id="lookCaption" hidden></div>
+  <div class="note"><b><svg><use href="#i-sphere"/></svg>第一人称</b><span id="povNote"></span></div>
+ </section>
+ <section id="flat" class="screen">
+  <canvas id="original" aria-label="同一时刻的电影原片"></canvas>
+  <div class="note"><b id="filmBadge"><svg><use href="#i-flat"/></svg>电影原片</b><span id="shotNote"></span></div>
+ </section>
+ <section id="model" class="screen" aria-label="白模轨迹与估算速度">
+   <span id="startingOrbit" role="status">正在对齐三维轨迹…</span>
+   <iframe id="orbit" title="飞行白模，可旋转缩放" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+ </section>
+</main>
+<div id="wash" aria-hidden="true"></div>
+<header class="hud">
+ <button id="brand" aria-label="回到封面" title="回到封面">
+  <svg viewBox="0 0 44 40" fill="none" stroke="none" aria-hidden="true">
+   <path d="M1 31 20 8 43 2 25 30 10 38 14 28Z" fill="#f24a44"/>
+   <path d="M14 28 43 2 25 30 10 38Z" fill="#c62028"/>
+   <path d="M14 28 10 38 25 30 43 2 18 30Z" fill="#872031"/>
+   <path d="M18 30 43 2 25 30 10 38Z" fill="#e63338"/>
+  </svg>
+  <span>钢铁之躯<small>MAN OF STEEL</small></span>
+ </button>
+ <div id="toolDock"></div>
+ <nav id="modes" class="cluster" aria-label="观看模式">
+  <button data-view="vr" title="全景（1）" aria-pressed="true"><svg><use href="#i-sphere"/></svg>全景</button>
+  <button data-view="both" title="同步对照（2）" aria-pressed="false"><svg><use href="#i-split"/></svg>对照</button>
+  <button data-view="flat" title="原片（3）" aria-pressed="false"><svg><use href="#i-flat"/></svg>原片</button>
+  <button data-view="triple" class="orbitUI" title="全景、原片与轨迹一起播放（4）" aria-pressed="false"><svg><use href="#i-triple"/></svg>三屏</button>
+ </nav>
+ <div class="actions">
+  <button id="index" title="分镜目录（L）" aria-expanded="false" aria-controls="panel"><svg><use href="#i-shots"/></svg><span>分镜</span><b id="counter">46</b></button>
+  <button id="keys" title="操作说明（?）" aria-label="操作说明"><svg><use href="#i-key"/></svg></button>
+  <button class="maximize" title="全屏（F）" aria-label="全屏"><svg><use href="#i-full"/></svg></button>
+ </div>
+</header>
+<section id="jacket">
+ <div id="lockup">
+  <div class="kicker">FIRST FLIGHT &nbsp; 06</div>
+  <h1>初次飞行</h1>
+  <div class="details"><span>4K 全景</span><i></i><span>英语原声</span><i></i><span>中文字幕</span><i></i><span id="coverEnd">03:23.578</span></div>
+  <div class="starts">
+   <button id="start"><svg><use href="#i-play"/></svg>开始播放</button>
+   <button id="compare"><svg><use href="#i-split"/></svg>同步对照</button>
+   <button class="orbitUI" id="studio" title="全景、原片与白模同步播放"><svg><use href="#i-triple"/></svg>三屏联播</button>
+  </div>
+  <div id="loading" role="status">正在读取本地影片 <span id="percent">0%</span></div>
+  <div id="iceTools" role="group" aria-label="飞行片段与慢放">
+   <button class="focus04" id="farLeap" title="从蓄力开始三屏看三跳（T）"><svg><use href="#i-ridge"/></svg>看三跳<kbd>T</kbd></button>
+   <button class="focus04" id="farEarth" title="从云顶悬停开始三屏看翻身掠地（O）"><svg><use href="#i-sphere"/></svg>看翻身<kbd>O</kbd></button>
+   <button id="watchIce" title="从 F1885 开始看俯冲与穿山（J）"><svg><use href="#i-ridge"/></svg>看穿山<kbd>J</kbd></button>
+   <button id="watchBasin" title="从 F1975 开始看触雪、贴沿滑停、原地伸手和起身（K）"><svg><use href="#i-basin"/></svg>看起身<kbd>K</kbd></button>
+   <button id="toggleIce" aria-pressed="false" title="全景、原片与原声同步慢放（I）"><svg><use href="#i-slow"/></svg><span id="iceLabel">¼ 速</span><kbd>I</kbd></button>
+  </div>
+ </div>
+ <div class="hint"><svg><use href="#i-hand"/></svg>拖动画面环顾四周<span> · </span>双击回正</div>
+</section>
+<footer id="transport" class="hud">
+ <div id="scrubber">
+  <div class="rail"><div id="played"></div><div id="cuts"></div><div id="studyRanges"></div></div><i id="handle"></i>
+  <input id="seek" type="range" min="0" max="4880" value="0" step="1" aria-label="逐帧时间轴">
+  <div id="peek"><img id="thumb" alt=""><div><b id="peekShot"></b><time id="peekTime"></time></div></div>
+ </div>
+ <div class="controls">
+  <div class="left">
+   <button id="play" title="播放（空格）" aria-label="播放"><svg><use href="#i-play"/></svg></button>
+   <button id="back" title="上一帧（,）" aria-label="上一帧"><svg><use href="#i-forward"/></svg></button>
+   <button id="next" title="下一帧（.）" aria-label="下一帧"><svg><use href="#i-forward"/></svg></button>
+   <div id="sound"><button id="mute" title="静音（M）" aria-label="静音"><svg><use href="#i-sound"/></svg></button>
+    <input id="volume" aria-label="音量" type="range" min="0" max="100" value="100">
+   </div>
+   <div id="timer"><time id="now">00:00</time><span> / <time id="clockEnd">03:23.578</time></span></div>
+  </div>
+  <button id="segment" title="查看当前分镜（L）" aria-controls="panel"><b id="segNo"></b><span id="segTitle"></span></button>
+  <div class="right">
+   <select id="rate" title="回放速度" aria-label="回放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+   <label id="framebox"><span>F</span><input id="frame" inputmode="numeric" autocomplete="off" aria-label="跳到帧号，范围 0 到 4880" maxlength="10" value="0000"><span id="position" role="tooltip"><b id="origin"></b>输入 0–4880 的原片帧号，回车跳转</span></label>
+   <button id="reset" title="视角回正（R）" aria-label="视角回正"><svg><use href="#i-aim"/></svg><span id="heading">0°</span></button>
+   <button class="maximize" title="全屏（F）" aria-label="全屏"><svg><use href="#i-full"/></svg></button>
+  </div>
+ </div>
+</footer>
+<aside id="panel" aria-label="分镜目录" hidden>
+ <div class="panelHead"><h2>分镜目录</h2><span id="total"></span><button id="closePanel" aria-label="关闭目录"><svg><use href="#i-close"/></svg></button></div>
+ <nav id="quick" aria-label="定位并暂停在关键动作">
+  <button data-frame="1264">三跳</button>
+  <button data-frame="1885">穿山</button>
+  <button data-frame="1975">起身</button>
+  <button data-frame="3217">穿云</button>
+  <button data-frame="4050">峡谷</button>
+  <button data-frame="4682">翻身</button>
+ </nav>
+ <div id="indexList"></div>
+ <div id="info"><b id="range"></b><p><em>全景</em><span id="descVR"></span></p><p><em>原片</em><span id="descFilm"></span></p><div id="moments"></div></div>
+</aside>
+<dialog id="help" aria-labelledby="helpTitle">
+ <div class="panelHead"><h2 id="helpTitle">操作说明</h2><button id="closeHelp" aria-label="关闭"><svg><use href="#i-close"/></svg></button></div>
+ <div class="helpLinks"><a id="seeMap" href="../05_翻身掠地/FirstFlight_05_Trajectory.html" target="_blank" rel="noopener noreferrer">当前帧轨迹 ↗</a><a id="seeActor" href="FirstFlight_06_Hand_Comparison_1080p.mp4" target="_blank" rel="noopener noreferrer" title="原片、模拟头显与右手特写同步播放">手部动作对照 ↗</a><a id="seeGuide" href="FirstFlight_06_8K_360.mp4" target="_blank" rel="noopener noreferrer">8K 全景文件 ↗</a></div>
+ <p>拖动画面或按方向键环顾，滚轮或双指缩放，双击回正。转头看不到正前方的字幕时，中文字幕会显示在视窗下方。</p>
+ <p>按 T 看三跳，观察冰裂缝、山脊和蓝冰依次掠过。按 O 从云顶出发，看身体翻转，地球从右侧转到头顶。按 1 可随时切回全景。三屏中的速度和距离均来自模型估算。</p>
+ <p id="studyHelp" hidden>三屏下按 G 可加入五段跨场推演。橙色区间内，原片和全景停在切换前一帧，声音放慢，白模沿推测的航线飞行。退出三屏会恢复原片时长。</p>
+ <dl>
+  <div><dt>播放或暂停</dt><dd><kbd>空格</kbd></dd></div>
+  <div><dt>全景 / 对照 / 原片</dt><dd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></dd></div>
+  <div class="orbitUI"><dt>全景、原片与轨迹联播</dt><dd><kbd>4</kbd></dd></div>
+  <div><dt>三跳 / 冲出大气层</dt><dd><kbd>T</kbd><kbd>O</kbd></dd></div>
+  <div><dt>穿山 / 起身 / ¼ 速慢放</dt><dd><kbd>J</kbd><kbd>K</kbd><kbd>I</kbd></dd></div>
+  <div><dt>在独立轨迹台打开当前帧</dt><dd><kbd>H</kbd></dd></div>
+  <div><dt>上一帧 / 下一帧</dt><dd><kbd>,</kbd><kbd>.</kbd></dd></div>
+  <div><dt>上一镜 / 下一镜</dt><dd><kbd>[</kbd><kbd>]</kbd></dd></div>
+  <div><dt>分镜目录</dt><dd><kbd>L</kbd></dd></div>
+  <div><dt>向后 / 低头 / 回正</dt><dd><kbd>B</kbd><kbd>D</kbd><kbd>R</kbd></dd></div>
+  <div><dt>静音 / 全屏</dt><dd><kbd>M</kbd><kbd>F</kbd></dd></div>
+ </dl>
+ <small>原片帧号为 F0 到 F4880。点击底栏帧号，输入数字或粘贴 F1955 后回车。分镜目录中的六个快捷按钮会定位并暂停。<span class="orbitUI">白模可拖动旋转、滚轮缩放。全景与原片以同一帧号播放。</span></small>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<noscript>请用启用 JavaScript 和 WebGL 的浏览器打开此文件。</noscript>
+<script>
+const config = /* configuration */;
+/* application */
+</script>
+<!-- archive -->
+</body>
+</html>
