@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "repository": "Air-Sage/FirstSky360",
+  "release": "studies-01",
+  "files": [
+    {
+      "path": "film/work/revision/01_三次跳跃.mp4",
+      "bytes": 8142138,
+      "mode": 420,
+      "sha256": "6ce7894b0417539f26c5da15fa4a0a8606d1c5f7d8f227c4ca4b103b63ee4ee0",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-640854e2c657.mp4",
+          "offset": 0,
+          "raw": 8142138,
+          "size": 8142138,
+          "sha256": "6ce7894b0417539f26c5da15fa4a0a8606d1c5f7d8f227c4ca4b103b63ee4ee0"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/01b_三跃与俯冲.mp4",
+      "bytes": 8303538,
+      "mode": 420,
+      "sha256": "a54aa604ebba9220fb08a88a14da4578adbfec6bea5de7347e80aa888c3dba32",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-09c3ca115937.mp4",
+          "offset": 0,
+          "raw": 8303538,
+          "size": 8303538,
+          "sha256": "a54aa604ebba9220fb08a88a14da4578adbfec6bea5de7347e80aa888c3dba32"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/01c_三跃与俯冲.mp4",
+      "bytes": 6792836,
+      "mode": 420,
+      "sha256": "7e81645b92ed8000b402e2d9b7c7601903c9da089bf49d4a858fae772b85ca5b",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-3b91096a6416.mp4",
+          "offset": 0,
+          "raw": 6792836,
+          "size": 6792836,
+          "sha256": "7e81645b92ed8000b402e2d9b7c7601903c9da089bf49d4a858fae772b85ca5b"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/01d_三跃与俯冲.mp4",
+      "bytes": 6134029,
+      "mode": 420,
+      "sha256": "5a06c27e8361743ddc4e31e3a4c943fd8ecf884a6556abd9e70a94b252b59cd9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-3c7ce3aa3806.mp4",
+          "offset": 0,
+          "raw": 6134029,
+          "size": 6134029,
+          "sha256": "5a06c27e8361743ddc4e31e3a4c943fd8ecf884a6556abd9e70a94b252b59cd9"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/02_护头穿山与爬坑.mp4",
+      "bytes": 16267790,
+      "mode": 420,
+      "sha256": "b070532c4272c74b73a899a837518cb02c640f48e527bbe35b31775a3a890203",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-daccf2133918.mp4",
+          "offset": 0,
+          "raw": 16267790,
+          "size": 16267790,
+          "sha256": "b070532c4272c74b73a899a837518cb02c640f48e527bbe35b31775a3a890203"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/02b_格挡与坑沿起身.mp4",
+      "bytes": 15986403,
+      "mode": 420,
+      "sha256": "c2e9757b2e8bb964bfd8fc0b68c915b4ac24fa25bce1b9687ce5860656a700ca",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-ae0ecc442dab.mp4",
+          "offset": 0,
+          "raw": 15986403,
+          "size": 15986403,
+          "sha256": "c2e9757b2e8bb964bfd8fc0b68c915b4ac24fa25bce1b9687ce5860656a700ca"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/02c_格挡与攀爬.mp4",
+      "bytes": 16321782,
+      "mode": 420,
+      "sha256": "c948bf9fd83da4b5b008b2be98a7d378c4d47f75c603980b7ca044db4335ad96",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-679bb3031cdf.mp4",
+          "offset": 0,
+          "raw": 16321782,
+          "size": 16321782,
+          "sha256": "c948bf9fd83da4b5b008b2be98a7d378c4d47f75c603980b7ca044db4335ad96"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/02d_格挡与攀爬.mp4",
+      "bytes": 16449003,
+      "mode": 420,
+      "sha256": "7ca87b1a06d4aabd298a8eeaa5a92d3bfc21b66ffc15650070405837c96afda5",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-bb95382dd9a8.mp4",
+          "offset": 0,
+          "raw": 16449003,
+          "size": 16449003,
+          "sha256": "7ca87b1a06d4aabd298a8eeaa5a92d3bfc21b66ffc15650070405837c96afda5"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/02e_格挡与攀爬.mp4",
+      "bytes": 15880327,
+      "mode": 420,
+      "sha256": "7fc673baefbab312f6c577c7abb97e14a26c85bc7ebe115ff0fe8bb03264e6e6",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-990f42ccf8d7.mp4",
+          "offset": 0,
+          "raw": 15880327,
+          "size": 15880327,
+          "sha256": "7fc673baefbab312f6c577c7abb97e14a26c85bc7ebe115ff0fe8bb03264e6e6"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/02f_格挡与贴沿起身.mp4",
+      "bytes": 10513593,
+      "mode": 420,
+      "sha256": "84f0563ece8ca6055b36e46361948584a45e8c1f25d6071716cb9b6a3e72d88a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-a225124353f9.mp4",
+          "offset": 0,
+          "raw": 10513593,
+          "size": 10513593,
+          "sha256": "84f0563ece8ca6055b36e46361948584a45e8c1f25d6071716cb9b6a3e72d88a"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/03_二次起飞穿云.mp4",
+      "bytes": 9622251,
+      "mode": 420,
+      "sha256": "9146f675454ee78dba524d59cd0db5edc495e1dee09ce5b9785369ec2af6ecca",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-044a6ffbf80a.mp4",
+          "offset": 0,
+          "raw": 9622251,
+          "size": 9622251,
+          "sha256": "9146f675454ee78dba524d59cd0db5edc495e1dee09ce5b9785369ec2af6ecca"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/03b_二次起飞穿云.mp4",
+      "bytes": 10368504,
+      "mode": 420,
+      "sha256": "7b668e562dbfdeb2e1b04bc57a68bccd650dc506cff875b42256abcc85ea44af",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-43c1109ae06e.mp4",
+          "offset": 0,
+          "raw": 10368504,
+          "size": 10368504,
+          "sha256": "7b668e562dbfdeb2e1b04bc57a68bccd650dc506cff875b42256abcc85ea44af"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/03c_二次起飞穿云.mp4",
+      "bytes": 10424206,
+      "mode": 420,
+      "sha256": "3c1e72caa1453614be9dbe990996c50192820bc73f071d2f2eb6006e913ab0a0",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-7927e6abd97e.mp4",
+          "offset": 0,
+          "raw": 10424206,
+          "size": 10424206,
+          "sha256": "3c1e72caa1453614be9dbe990996c50192820bc73f071d2f2eb6006e913ab0a0"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/03d_二次起飞穿云.mp4",
+      "bytes": 8145283,
+      "mode": 420,
+      "sha256": "98c09b029d133377d56eb9b2e2735fe4f7ff0aee5d7f12f4099555c850b3aa2a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-1f94592bb152.mp4",
+          "offset": 0,
+          "raw": 8145283,
+          "size": 8145283,
+          "sha256": "98c09b029d133377d56eb9b2e2735fe4f7ff0aee5d7f12f4099555c850b3aa2a"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/04_峡谷至太空.mp4",
+      "bytes": 8579089,
+      "mode": 420,
+      "sha256": "378837da10e0c1b540c01de67fa1ed81c3c14e0877e73658a1b30e2a34c2eab9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-3fc00a5069e0.mp4",
+          "offset": 0,
+          "raw": 8579089,
+          "size": 8579089,
+          "sha256": "378837da10e0c1b540c01de67fa1ed81c3c14e0877e73658a1b30e2a34c2eab9"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/04b_峡谷加速与穿拱.mp4",
+      "bytes": 19351968,
+      "mode": 420,
+      "sha256": "da383e73dd41f48b0877a3285bfa0e6a074bdf98dffc772df1b34e79cc9e4c08",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-3bda6d578f94.mp4",
+          "offset": 0,
+          "raw": 19351968,
+          "size": 19351968,
+          "sha256": "da383e73dd41f48b0877a3285bfa0e6a074bdf98dffc772df1b34e79cc9e4c08"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/04c_峡谷加速与穿拱.mp4",
+      "bytes": 19607983,
+      "mode": 420,
+      "sha256": "f70ebb6564c665d7cb8ac5af696e96e19895bb6435630832308668cf79666fff",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-f1cd2d75e002.mp4",
+          "offset": 0,
+          "raw": 19607983,
+          "size": 19607983,
+          "sha256": "f70ebb6564c665d7cb8ac5af696e96e19895bb6435630832308668cf79666fff"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/04d_峡谷加速与穿拱.mp4",
+      "bytes": 18522688,
+      "mode": 420,
+      "sha256": "6cfe1c9cc5d67d30df1efece3115a2384186ae056662aa270f1d8ae67c3f8de1",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "item-f9db5f6fb424.mp4",
+          "offset": 0,
+          "raw": 18522688,
+          "size": 18522688,
+          "sha256": "6cfe1c9cc5d67d30df1efece3115a2384186ae056662aa270f1d8ae67c3f8de1"
+        }
+      ]
+    },
+    {
+      "path": "film/work/revision/bench8.mp4",
+      "bytes": 4919346,
+      "mode": 420,
+      "sha256": "6e64548b7754d94ca09bdbe2320104e782173ab4186d54bd4fff424e9c7cd5d5",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "bench8.mp4",
+          "offset": 0,
+          "raw": 4919346,
+          "size": 4919346,
+          "sha256": "6e64548b7754d94ca09bdbe2320104e782173ab4186d54bd4fff424e9c7cd5d5"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/highlights04/test/FirstFlight_04_Highlights_48fps_1080p.mp4",
+      "bytes": 7600591,
+      "mode": 420,
+      "sha256": "a388ebc124a1e1a5fd115b14d5a19ffb1aea0dd36673e0a0d5b7b9c98efc4e2d",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_04_Highlights_48fps_1080p.mp4",
+          "offset": 0,
+          "raw": 7600591,
+          "size": 7600591,
+          "sha256": "a388ebc124a1e1a5fd115b14d5a19ffb1aea0dd36673e0a0d5b7b9c98efc4e2d"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/highlights04/test/highlightstest.mp4",
+      "bytes": 17651641,
+      "mode": 420,
+      "sha256": "5918600e2e9b09e35340a9c792ac2fbe030d36cf029675d579259550b422672e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "highlightstest.mp4",
+          "offset": 0,
+          "raw": 17651641,
+          "size": 17651641,
+          "sha256": "5918600e2e9b09e35340a9c792ac2fbe030d36cf029675d579259550b422672e"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/orbits/data.js",
+      "bytes": 65542557,
+      "mode": 420,
+      "sha256": "6fcd5207477fde737af78a90cefbc71ee20db9d90dc53345a5419f3827154fd8",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "data.js.part000.zlib",
+          "offset": 0,
+          "raw": 33554432,
+          "size": 18201127,
+          "sha256": "ab6394f51af8e2401c15dec116acd43b2d8f060314886e50bd15acd5df0557df"
+        },
+        {
+          "name": "data.js.part001.zlib",
+          "offset": 33554432,
+          "raw": 31988125,
+          "size": 21105813,
+          "sha256": "1912f4a55e8147ffe44116a294fc5a7684861fe09c0f76ea9040590e8e0be18a"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/orbits/embed.html",
+      "bytes": 66568896,
+      "mode": 420,
+      "sha256": "bbe756c4bb4f242c2041eec9c3efc907be02c081535eeff0248eeec9b2411f78",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "embed.html.part000.zlib",
+          "offset": 0,
+          "raw": 33554432,
+          "size": 18174079,
+          "sha256": "e6bc6052a79a159c8fb1e9258a6761403aacee55d666a9fc4e0dded90f28abc9"
+        },
+        {
+          "name": "embed.html.part001.zlib",
+          "offset": 33554432,
+          "raw": 33014464,
+          "size": 21457296,
+          "sha256": "6f236b813dd5434fe9f85d2536d5b27e95ad790ae5d178d7d6bae52d937668ce"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/quad04/white.mp4",
+      "bytes": 161582951,
+      "mode": 420,
+      "sha256": "01da93e7f52a39f9a7e9c3f4075d428895278f4ca16adc0f9cd6eba96985758d",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "white.mp4.part000",
+          "offset": 0,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "701aba14d03061fd8849e4da8a05a78a146b6b4ca52710a6cef7257a68ebf562"
+        },
+        {
+          "name": "white.mp4.part001",
+          "offset": 33554432,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "3fad41d3160f44f2d8ad9ca203196c749821cb7823616594193649f4e68d84b0"
+        },
+        {
+          "name": "white.mp4.part002",
+          "offset": 67108864,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "caa81c3e70f11d1910bd70d80df50b7dab28f42535ae9ca9827a634c068f2507"
+        },
+        {
+          "name": "white.mp4.part003",
+          "offset": 100663296,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "8c344728fcc11afea80442a8bee7f9d29f66aeb3a9a15e3ea13c2ecbb4ab7e8e"
+        },
+        {
+          "name": "white.mp4.part004",
+          "offset": 134217728,
+          "raw": 27365223,
+          "size": 27365223,
+          "sha256": "6197439000ea168d123060ee779e153890ac935d95f6e9beb7b690faa7cf45ea"
+        }
+      ]
+    },
+    {
+      "path": "film/work/quad_flight/white.mp4",
+      "bytes": 161518972,
+      "mode": 420,
+      "sha256": "db679a1a9553ed058d372ac99f6b918afada01326d129d241b42a8c1f310252d",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "8929c199ffce-white.mp4.part000",
+          "offset": 0,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "3c134210d2f1aea479152f9e9bb0f1601fbdd91ef6229dc32367babef4173a83"
+        },
+        {
+          "name": "8929c199ffce-white.mp4.part001",
+          "offset": 33554432,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "a73501f591f63ba942cb5717f92b911797c638db872350849a3e17b2579a6407"
+        },
+        {
+          "name": "8929c199ffce-white.mp4.part002",
+          "offset": 67108864,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "65a3a919b91046fac5ef09b62f32b8b482d9e9c8adb337289fc5511a60e114c9"
+        },
+        {
+          "name": "8929c199ffce-white.mp4.part003",
+          "offset": 100663296,
+          "raw": 33554432,
+          "size": 33554432,
+          "sha256": "3f6b680945c888f434e053d7d15242ff2818a19bd1c3874536d7ed7539c64388"
+        },
+        {
+          "name": "8929c199ffce-white.mp4.part004",
+          "offset": 134217728,
+          "raw": 27301244,
+          "size": 27301244,
+          "sha256": "810c055643c688262b8a792f4ec5cb57e4efbeedcc055487eb908a053add3bf0"
+        }
+      ]
+    }
+  ]
+}

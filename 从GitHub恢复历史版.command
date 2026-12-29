@@ -1,0 +1,42 @@
+#!/bin/zsh
+set -eu
+cd -- "${0:A:h}"
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+if [[ "${1:-}" == --check ]]; then
+  for tag in flight-04 studies-01 hands-06; do
+    /usr/bin/python3 -B tools/releases.py list "$tag" > /dev/null
+  done
+  print -r -- "已核对本地版本清单。"
+  exit 0
+fi
+if ! command -v gh >/dev/null 2>&1 || ! gh auth status --active >/dev/null 2>&1; then
+  print -r -- "请先安装 GitHub CLI 并使用有私有仓库访问权的账号运行 gh auth login。"
+  exit 1
+fi
+if [[ $# -gt 0 ]];then
+  exec /usr/bin/python3 -Bu tools/releases.py restore "$@"
+fi
+print -r -- "
+    初次飞行   /   从私有仓库恢复
+
+    1   04 远跃与太空
+    2   早期动作试片与白模
+    3   06 手部重制
+    0   退出
+"
+printf '%s' '选择要恢复的版本　'
+IFS= read -r answer
+case "$answer" in
+  1) tag=flight-04 ;;
+  2) tag=studies-01 ;;
+  3) tag=hands-06 ;;
+  *) exit 0 ;;
+esac
+print -r -- "已保存的文件会先核对 SHA-256。遇到本地修改会保留原文件并退出。"
+if /usr/bin/python3 -Bu tools/releases.py restore "$tag"; then
+  print -r -- "恢复完成，所有文件均已核验。"
+else
+  print -r -- "本次恢复未完成。已下载的完整分段会保留，再次打开可继续。"
+fi
+printf '%s' '按回车关闭窗口…'
+IFS= read -r answer

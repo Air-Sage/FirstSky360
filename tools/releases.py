@@ -1,0 +1,243 @@
+"""Back up and restore hand-picked film project files from private GitHub Releases.
+
+Use python3 tools/releases.py list TAG to list files, or
+    python3 tools/releases.py restore TAG [path-fragment]
+The release index stores the original paths. The downloader validates each part
+and the assembled file before making it visible. Never replace an unrelated file.
+"""
+import hashlib,sys,os,re,json,time,tempfile,subprocess as sp,shutil,threading,concurrent.futures as cf,zlib,struct
+from pathlib import Path as P
+ROOT=P(__file__).resolve().parents[1]
+os.chdir(ROOT)
+repo='Air-Sage/FirstSky360'
+M=1<<20
+lock=threading.RLock()
+base=P('.git/transfer')
+if not (P('.git').is_dir()):base=P('.recovery')
+db=P('archive')
+def log(*v):
+    with lock:print(time.strftime('%m-%d %H:%M:%S'),*v,flush=True)
+def require(ok,msg):
+    if not ok:raise ValueError(str(msg))
+def checkpath(p):
+    p=P(p)
+    require(str(p).startswith(('film/delivery/','film/work/','film/assets/','docs/','deliver/','work/','archive/')),p)
+    require(not(p.is_absolute()or any(v.startswith('.')for v in p.parts)),p)
+    require(not any(x.is_symlink()for x in [p,*p.parents]),p)
+    require(ROOT in p.resolve().parents,p)
+    return p
+def dig(v):return hashlib.sha256(v).hexdigest()
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb')as r:
+        for a in iter(lambda:r.read(2*M),b''):h.update(a)
+    return h.hexdigest()
+def save(p,data):
+    p.parent.mkdir(exist_ok=True,parents=True)
+    tmp=p.with_suffix(p.suffix+'.new')
+    with tmp.open('w',encoding='utf8')as w:
+        json.dump(data,w,ensure_ascii=False,indent=2);w.write('\n');w.flush();os.fsync(w.fileno())
+    tmp.replace(p)
+def api(s=''):
+    for n in range(6):
+        r=sp.run(['gh','api','repos/'+repo+s],stdout=sp.PIPE,stderr=sp.PIPE)
+        if r.returncode==0:return json.loads(r.stdout)
+        if n==5:raise RuntimeError('GitHub API unavailable for '+s.split('?')[0]+'. Check gh auth status.')
+        time.sleep(1+n*3)
+def private():
+    r=api()
+    require(r.get('private') and r.get('full_name')==repo, 'A private project repository is required')
+def tags(tag):
+    require(re.fullmatch(r'[A-Za-z0-9_.-]+',tag) and not tag.startswith('.'),tag)
+    return db/(tag+'.json')
+def manifest(tag):
+    data=json.loads(tags(tag).read_text())
+    require(data['repository']==repo and data['release']==tag and data['version']==1,'Manifest mismatch')
+    return data
+def invent(tag,files,block,allow_single=False):
+    out=tags(tag)
+    items=manifest(tag)['files'] if out.exists() else []
+    known={x['path']:x for x in items}
+    names={p['name']for x in items for p in x['parts']}
+    for path in files:
+        f=checkpath(path)
+        require(f.is_file(),f)
+        size=f.stat().st_size
+        require(0<size<2**34,f)
+        if str(f)in known:
+            require(sha(f)==known[str(f)]['sha256'],str(f)+' changed since snapshot')
+            continue
+        h=hashlib.sha256();parts=[];ispress=f.suffix in ('.html','.js','.f32','.npy','.csv','.bin') and size>48*M
+        span=size if (allow_single or size<=block) else block
+        basekey=f.name if re.fullmatch(r'[0-9a-zA-Z_][0-9a-zA-Z_.-]*',f.name)else 'item-'+dig(str(f).encode())[:12]+f.suffix
+        if any(n==basekey or n.startswith(basekey+'.')for n in names):
+            basekey=dig(str(f).encode())[:12]+'-'+basekey
+        with f.open('rb')as src:
+            while src.tell()<size:
+                at=src.tell()
+                b=src.read(min(span,size-at));require(b,f);h.update(b)
+                q=zlib.compress(b,3)if ispress else b
+                nm=basekey+(('.part%03d'%len(parts))if size>span else '')+('.zlib'if ispress else '')
+                require(nm not in names and len(q)<2**31 and len(nm)<200,nm)
+                parts.append(dict(name=nm,offset=at,raw=len(b),size=len(q),sha256=dig(q)))
+                names.add(nm)
+        entry=dict(path=str(f),bytes=size,mode=f.stat().st_mode&0o777,sha256=h.hexdigest(),encoding='zlib'if ispress else 'raw',parts=parts)
+        require(sha(f)==entry['sha256'],str(f)+' changed during inventory')
+        items.append(entry);known[str(f)]=entry
+    require(len(names)<990,'Choose another release tag')
+    save(out,dict(version=1,repository=repo,release=tag,files=items))
+    log(tag,'indexed',len(items),'files',len(names),'assets',round(sum(x['bytes']for x in items)/M,1),'MiB')
+def matches(tag,pat):
+    results=[e for e in manifest(tag)['files'] if not pat or any(s in e['path']for s in pat)]
+    require(results,'No matching indexed files')
+    for e in results:
+        checkpath(e['path'])
+        at=0
+        for q in e['parts']:
+            require(q['offset']==at and re.fullmatch('[A-Za-z0-9_.-]+',q['name']),q['name'])
+            at+=q['raw']
+        require(at==e['bytes'],e['path'])
+    return results
+def remotes(tag):
+    key=api('/releases/tags/'+tag)['id']
+    result={};i=1
+    while True:
+        page=api('/releases/%d/assets?per_page=100&page=%d'%(key,i))
+        for a in page:result[a['name']]=a
+        if len(page)<100:return result
+        i+=1
+def check(q,a):
+    require(a and a['state']=='uploaded' and a['name']==q['name'] and a['size']==q['size'] and a.get('digest')=='sha256:'+q['sha256'],'Remote record mismatch '+q['name'])
+def download(a,q):
+    for n in range(5):
+        try:
+            x=sp.run(['gh','api','repos/'+repo+'/releases/assets/'+str(a['id']),'-H','Accept: application/octet-stream'],stdout=sp.PIPE,stderr=sp.PIPE,timeout=900)
+        except sp.TimeoutExpired:continue
+        if x.returncode==0 and len(x.stdout)==q['size'] and dig(x.stdout)==q['sha256']:return x.stdout
+        if n<4:time.sleep(3+7*n)
+    raise RuntimeError('Readback failed '+q['name'])
+def decoded(e,q,a):
+    check(q,a)
+    b=download(a,q);raw=zlib.decompress(b)if e['encoding']=='zlib'else b
+    require(len(raw)==q['raw'],q['name'])
+    return raw
+def receipt(tag,q):return base/tag/(q['name']+'.checked')
+def signed(tag,q,a):
+    p=receipt(tag,q)
+    return p.exists() and json.loads(p.read_text())==dict(repo=repo,id=a['id'],name=q['name'],sha256=q['sha256'],size=q['size'])
+def remember(tag,q,a):
+    save(receipt(tag,q),dict(repo=repo,id=a['id'],name=q['name'],sha256=q['sha256'],size=q['size']))
+def localpart(e,q):
+    p=checkpath(e['path'])
+    with p.open('rb')as f:
+        f.seek(q['offset']);b=f.read(q['raw'])
+    raw=b if e['encoding']=='raw' else zlib.compress(b,3)
+    require(len(raw)==q['size'] and dig(raw)==q['sha256'],str(p)+' changed since indexing')
+    return raw
+def transmit(tag,e,q):
+    name=q['name'];p=checkpath(e['path'])
+    raw=localpart(e,q)
+    with tempfile.TemporaryDirectory(dir=base)as d:
+        if name==p.name and e['bytes']==q['size'] and e['encoding']=='raw':target=p
+        else:
+            require(shutil.disk_usage(base).free>1650*M+len(raw),'Preserve workspace')
+            target=P(d)/name;target.write_bytes(raw)
+        del raw
+        log('upload',name,round(q['size']/M,2),'MiB')
+        attempt=sp.run(['gh','release','upload',tag,str(target),'--repo',repo],stdout=sp.PIPE,stderr=sp.PIPE)
+        if attempt.returncode:
+            msg=attempt.stderr.decode(errors='ignore')
+            log(name,'upload status',re.findall(r'HTTP [0-9]+|timed out|timeout|EOF|reset by peer|already exists|connection refused',msg)[:2])
+    return remotes(tag).get(name)
+def mirror(tag,items,op,jobs):
+    base.mkdir(parents=True,exist_ok=True)
+    private()
+    assets=remotes(tag)
+    def handle(pair):
+        e,q=pair;nm=q['name']
+        a=assets.get(nm)
+        if a is None and op=='upload':
+            for j in range(4):
+                if j:
+                    time.sleep(j*7);a=remotes(tag).get(nm)
+                    if a:break
+                a=transmit(tag,e,q)
+                if a:break
+        check(q,a)
+        if op=='status':return
+        if signed(tag,q,a) and op!='reread':return
+        raw=decoded(e,q,a)
+        path=checkpath(e['path'])
+        if path.is_file():
+            with path.open('rb')as z:z.seek(q['offset']);require(z.read(q['raw'])==raw,'Bytes differ '+nm)
+        remember(tag,q,a);log('readback OK',nm,round(q['size']/M,2),'MiB')
+    pairs=[(e,q)for e in items for q in e['parts']]
+    with cf.ThreadPoolExecutor(max_workers=jobs)as pool:
+        futures=[pool.submit(handle,p)for p in pairs]
+        err=[]
+        for f in cf.as_completed(futures):
+            try:f.result()
+            except Exception as ex:log('Problem',type(ex).__name__,str(ex)[:145]);err.append(str(ex))
+    require(not err,err[:3])
+    for e in items:
+        path=checkpath(e['path'])
+        if path.is_file():require(sha(path)==e['sha256'],path)
+    log(tag,op,'complete',len(pairs),'assets')
+def restore(tag,entries,target=ROOT):
+    private();assets=remotes(tag)
+    file=db/'placeholders.json'
+    replaceable=json.loads(file.read_text()) if file.exists() and tag=='flight-04' else {}
+    # Restore media first. A partially restored edition keeps its archive page.
+    for e in sorted(entries,key=lambda e: (e['path']in replaceable, '00_初次飞行' in e['path'])):
+        f=checkpath(e['path'])
+        p=target/f
+        expected=None
+        if p.exists():
+            if sha(p)==e['sha256']:
+                log('already present',p);continue
+            expected=replaceable.get(str(f))
+            require(expected and not p.is_symlink() and sha(p)==expected,
+                    'Local changes, retaining '+str(p))
+        p.parent.mkdir(exist_ok=True,parents=True)
+        for v in [p,*p.parents]:require(not v.is_symlink(),v)
+        temp=p.with_suffix(p.suffix+'.recovering')
+        require(not temp.is_symlink(),temp)
+        if temp.exists():
+            size=temp.stat().st_size
+            if size not in [q['offset']for q in e['parts']]+[e['bytes']]:
+                require(False,'Incomplete recovery file '+str(temp)+'. Preserve or move it, then retry.')
+        with temp.open('ab')as w:
+            for q in e['parts']:
+                if w.tell()>q['offset']:continue
+                require(w.tell()==q['offset'],q['name'])
+                require(shutil.disk_usage(p.parent).free>q['raw']+256*M,'Local disk low')
+                a=assets[q['name']]
+                b=decoded(e,q,a)
+                w.write(b);w.flush();os.fsync(w.fileno())
+                log('restored part',q['name'])
+        require(sha(temp)==e['sha256'] and temp.stat().st_size==e['bytes'],temp)
+        temp.chmod(e['mode']&0o755)
+        if expected:
+            require(not p.is_symlink() and sha(p)==expected,'Local archive page modified during restore')
+            temp.replace(p)
+        else:
+            os.link(temp,p);temp.unlink()
+        log('restored',f)
+if __name__=='__main__':
+    import argparse
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('action',choices=['index','list','status','upload','verify','reread','restore'])
+    p.add_argument('tag')
+    p.add_argument('files',nargs='*')
+    p.add_argument('-j','--jobs',type=int,default=2)
+    p.add_argument('--block',type=int,default=48)
+    p.add_argument('--single',action='store_true')
+    a=p.parse_args()
+    require(1<=a.jobs<=6 and 1<=a.block<=256,'Invalid transfer settings')
+    if a.action=='index':invent(a.tag,a.files,a.block*M,a.single)
+    else:
+        entries=matches(a.tag,a.files)
+        if a.action=='list':
+            for e in entries:print(e['path'],e['bytes'],e['sha256'])
+        elif a.action=='restore':restore(a.tag,entries)
+        else:mirror(a.tag,entries,a.action,a.jobs)
