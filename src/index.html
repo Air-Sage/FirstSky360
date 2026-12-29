@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>试飞 · 片段核对与 360° 试播</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f3;color:#152e39;font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}main,header{width:min(1070px,90vw);margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:21px 0;border-bottom:1px solid #ccd6d5}header strong{font-weight:700;font-size:16px;white-space:nowrap;letter-spacing:.04em}header strong i{display:inline-block;border:2px solid #058384;height:18px;width:18px;border-radius:50%;margin:0 10px -3px 0;position:relative}header strong i:after{position:absolute;content:"";width:24px;border-top:2px solid #058384;left:-5px;top:6px;transform:rotate(-25deg)}button,a{cursor:pointer;color:inherit;font:inherit}button{background:none;border:0}a{text-decoration-color:#5ea6a4;text-underline-offset:4px}nav{display:flex;gap:6px}nav button{font-size:15px;font-weight:600;padding:8px 16px;border-radius:8px;color:#4f6974}nav button[aria-selected=true]{color:white;background:#123848}button:hover,a:hover{color:#009287}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #ef7d40}article{padding:44px 0 60px}article[hidden]{display:none}.eyebrow,.time,.digits{font:550 13px/1.3 ui-monospace,"SF Mono",monospace;font-variant-numeric:tabular-nums;letter-spacing:.04em}.eyebrow{color:#087872;letter-spacing:.115em;margin-bottom:11px}h1{font-size:clamp(29px,4.1vw,46px);font-weight:720;letter-spacing:-.025em;margin:0 0 10px;line-height:1.24}h2{font-size:23px;line-height:1.35;margin:32px 0 12px;letter-spacing:-.02em}p{margin:6px 0;color:#496069}.intro{max-width:720px;font-size:16px}.mainline{display:flex;justify-content:space-between;align-items:center;gap:24px}.measure{color:#0a7c7a;text-align:right;min-width:218px}.measure b{display:block;font:600 clamp(27px,3.1vw,41px)/1.22 ui-monospace,"SF Mono",monospace;letter-spacing:-.035em}.measure span{font-size:13px;letter-spacing:.05em}.scale{margin:32px 0 23px;position:relative;padding:30px 0 31px}.track{height:17px;background:#dfe6e4;display:flex;border-radius:5px;overflow:hidden;position:relative}.track strong{background:#0b7776;position:absolute;left:19.7%;right:4.58%;height:100%}.track:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(3.733% - 1px),#fff6 calc(3.733% - 1px),#fff6 3.733%)}.pos{position:absolute;top:0;font-size:13px;font-weight:650;line-height:1.4;font-variant-numeric:tabular-nums}.pos:after{content:"";position:absolute;height:30px;top:20px;left:0;border-left:2px solid #e46939}.end{right:4.58%}.end:after{left:auto;right:0}.start{left:19.7%}.sub{position:absolute;bottom:3px;font-size:13px;color:#5e6e74}.note{border-left:3px solid #e46939;padding:0 0 0 16px;color:#384f59;max-width:950px;font-size:15px}.row{display:grid;grid-template-columns:12% 20% 1fr;gap:18px;border-top:1px solid #d1dbda;padding:17px 0}.row .time{color:#087873;font-size:15px;line-height:1.8;text-decoration:none}.row a:after{content:" ↗";font-size:13px}.row b{font-size:16px}.row p{margin:0;font-size:15px}.foot{font-size:14px;margin:23px 0 0;padding-top:15px;border-top:1px solid #c8d6d5}.frame{background:#0a2230;position:relative;width:100%;border-radius:12px;isolation:isolate;overflow:hidden;color:white;margin:22px 0 14px}.frame canvas{display:block;width:100%;aspect-ratio:2/1;touch-action:none;cursor:grab;background:linear-gradient(#507688,#244753)}.frame canvas:active{cursor:grabbing}.frame:fullscreen{width:100vw;height:100vh;margin:0;border-radius:0}.frame:fullscreen canvas{height:100%;aspect-ratio:auto}.ctrl{display:flex;gap:14px;align-items:center;position:absolute;bottom:0;width:100%;background:linear-gradient(transparent,#06151bea);padding:45px 18px 16px}.ctrl button{font-size:15px;font-weight:500;color:#fff;padding:6px;white-space:nowrap}.ctrl button:hover{background:#ffffff29;border-radius:6px}.ctrl input{width:0;flex:1;accent-color:#ff9568}.chip{position:absolute;left:20px;top:18px;border:1px solid #ffffff48;background:#092c39e8;color:white;padding:6px 12px;border-radius:7px;font:600 13px/1.6 ui-monospace,monospace;pointer-events:none}.views{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.views button{font-size:14px;color:#123848;padding:6px 12px;border-radius:7px;background:#e7ecea}.views button:hover{background:#cddedc}.views .right{margin-left:auto;color:#6d7e85;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.grid p{font-size:15px}.grid h2{font-size:17px}.warn{position:absolute;inset:20%;display:grid;place-items:center;text-align:center;background:#123848ee;padding:20px}.warn:empty{display:none}#s{padding-top:30px}#s h1{font-size:32px}#s video{display:none}
+@media(max-width:700px){header{display:block;padding:12px 0 10px}nav{margin:10px 0 0}nav button{padding:5px 10px;font-size:14px}.mainline{display:block}.measure{text-align:left;margin-top:17px;display:flex;gap:10px;align-items:baseline}.measure span{font-size:12px}.pos{font-size:12px}.start{left:12%}.start:after{left:6.9vw}article{padding-top:26px}.row{display:grid;grid-template-columns:76px 1fr;gap:6px}.row p{grid-column:1/3}.ctrl{padding:20px 10px 9px;gap:5px}.ctrl .digits{font-size:11px}.ctrl button{padding:5px;font-size:13px}.frame canvas{aspect-ratio:1.1/1}.views .right{margin:2px 0}.grid{display:block}.chip{left:10px;top:10px;font-size:12px}.note{font-size:14px}h2{font-size:20px}.grid h2{margin-top:20px}}
+@media(min-width:701px) and (max-height:860px){
+header{padding:10px 0}#s{padding-top:17px}#s .eyebrow{display:none}#s h1{font-size:25px;margin-bottom:4px}
+#s p{font-size:14px}.frame{margin-top:13px;margin-bottom:10px}.frame:not(:fullscreen) canvas{max-height:calc(100vh - 240px);min-height:255px}
+}
+@media(max-width:390px){.pos{font-size:11px}.start{left:8%}.start:after{left:10.52vw}.ctrl .digits{letter-spacing:0;font-size:10px}.views{gap:4px}.views button{padding:5px 8px}}
+.bili{border-bottom:1px solid #c8d6d5;padding-bottom:26px;margin-bottom:30px}
+.bili .row{grid-template-columns:120px minmax(110px,165px) 1fr;gap:12px;padding:12px 0}
+.bili .time{font-variant-numeric:tabular-nums}
+.bili .ref{font-size:14px;margin:17px 0 13px}
+#r .bili .note{margin:15px 0 0}
+#r h2.version{font-size:clamp(23px,3.5vw,32px);margin:0 0 6px}
+@media(max-width:700px){.bili .row{grid-template-columns:106px 1fr;gap:3px}}
+</style></head>
+<body><header><strong><i></i>第一人称试飞研究</strong><nav><button id="a" aria-selected="true">原片核对</button><button id="b" aria-selected="false">360° 白模试播</button></nav></header>
+<main><article id="r">
+<section class="bili">
+<div class="eyebrow">BILIBILI &nbsp; / &nbsp; MAN OF STEEL &nbsp; 2013</div>
+<div class="mainline"><div><h1>《钢铁之躯》试飞段</h1><p class="intro">这版从舱门开启直接进入试飞，临近结束仍能看到地球。<br><a href="https://www.bilibili.com/video/BV1xT4y1L7N6/" target="_blank" rel="noopener">查看 B 站《超人钢铁之躯 首次飞行》 ↗</a></p></div>
+<div class="measure"><b>03:24</b><span>B 站播放器显示时长</span></div></div>
+<p class="ref">以下是静音抽查时刻，时间取自网页播放器，精确到约 0.1 秒。点击时间可以从附近开始看。</p>
+<div class="row"><a class="time" href="https://www.bilibili.com/video/BV1xT4y1L7N6/" target="_blank" rel="noopener">00:00.3</a><b>第一道亮光</b><p>开始不到一秒，舱门缝中已经透出强光。前面没有长段父子对话。</p></div>
+<div class="row"><a class="time" href="https://www.bilibili.com/video/BV1xT4y1L7N6/?t=87" target="_blank" rel="noopener">01:27.7</a><b>雪地支撑</b><p>张开的手伸向雪面，近处的雪粒清晰可见。这是撞山后恢复动作的一部分。</p></div>
+<div class="row"><a class="time" href="https://www.bilibili.com/video/BV1xT4y1L7N6/?t=128" target="_blank" rel="noopener">02:08.8</a><b>再次蓄力</b><p>同样贴近地面，这次手已经握成拳。两处手部特写分别表现失衡后的支撑和自主发力。</p></div>
+<div class="row"><a class="time" href="https://www.bilibili.com/video/BV1xT4y1L7N6/?t=200" target="_blank" rel="noopener">03:23.5</a><b>地球弧面</b><p>离播放结束约 0.3 秒，仍是地球与云层的远景，未见 HBO Max 的片尾宣传。</p></div>
+<p class="note">这版网页实测约 203.8 秒，比下方 HBO Max 版所选范围长约 0.9 秒。比较两个版本时应按画面核对，不能假定全程有固定的时间偏移。网页标题标注了 4K HDR，本次看到的播放流为 852 × 360，无法由此确认上传母版的画质或帧率。</p>
+</section>
+<div class="eyebrow">HBO MAX &nbsp; / &nbsp; YOUTUBE</div>
+<div class="mainline"><div><h2 class="version">对照版本的取舍</h2><p class="intro">从舱门外景开始，保留飞出大气层的远景，跳过父子对话和片尾宣传。<br><a href="https://www.youtube.com/watch?v=76GpM2OVbYo&t=52s" target="_blank" rel="noopener">查看指定的 YouTube 片源 ↗</a></p></div>
+<div class="measure"><b>03:22.85</b><span>约计有效时长</span></div></div>
+<div class="scale"><div class="pos start">入点　00:52.76</div><div class="pos end">出点　04:15.61</div><div class="track"><strong></strong></div><div class="sub">00:00</div><div class="sub" style="right:0">04:27.88</div></div>
+<p class="note">在网页播放器中逐格检查，00:52.736 仍为面部近景，00:52.777 已切到舱门。04:15.585 仍能看到云层，04:15.626 已出现宣传卡。图中时间按相邻读数的中点估算。由这些读数推算，时长约在 03:22.81 至 03:22.89 之间。准确帧号须以源文件的呈现时间戳为准。</p>
+<h2>YouTube 版画面观察</h2>
+<p style="font-size:14px;margin:0 0 16px">下列时间是抽看的位置，点击左侧时间可跳转原片。中段没有逐帧遍历。</p>
+<section id="rows"></section>
+<p class="foot">以上记录来自静音查看。视频为单一取景方向，画面没有提供观众头后方的视野。人物在画面里的位移同时受到角色运动和摄影机运动影响，无法直接由此量出真实速度、距离或飞行轨迹。原片逐帧改编需由你上传视频文件。此页不包含电影拷贝。</p>
+</article>
+<article id="s" hidden>
+<div class="eyebrow">PICO 4 ULTRA &nbsp; / &nbsp; PROJECTION TEST</div><h1>检查环顾与前进方向</h1><p>独立的 22 秒无声校准片，只有标尺和白模。拖动画面环顾，滚轮改变视野，双击回到正前方。</p>
+<div class="frame" id="frame"><canvas tabindex="0" id="sphere" aria-label="全景试播区，按方向键环顾"></canvas><video muted playsinline preload="auto" id="movie"></video>
+<div class="chip" id="angle">000°　+00°</div><div class="warn" id="warn"></div>
+<div class="ctrl"><button id="play">播放</button><span class="digits" id="t">00:00 / 00:22</span><input aria-label="时间轴" type="range" id="seek" min="0" max="22" step=".01" value="0"><button id="home">回正</button><button id="full">全屏</button></div></div>
+<div class="views"><button data-dir="-90,0">左看</button><button data-dir="90,0">右看</button><button data-dir="180,0">回望</button><button data-dir="0,80">抬头</button><button data-dir="0,-83">低头</button><span class="right">电脑预览 2048 × 1024 · 30 fps</span></div>
+<div class="grid"><div><h2>01　方向</h2><p>开场的正前方为 000°，右侧 090°，后方 180°，左侧 270°。回望时，180° 数字应在同一个完整的标牌上。</p></div><div><h2>02　运动</h2><p>约 8 秒通过门框，随后离开平台。蓝色在左、橙色在右。第 8 组标尺过后，远处靶心应回到正前方。相机不强制转头或翻滚。</p></div><div><h2>03　头显</h2><p>把同目录的 MP4 复制到头显的 Movies 目录，用支持全景的本地播放器打开。选择 360° 全景和单目 2D，关闭左右或上下分屏。</p></div></div>
+<p class="foot">头显文件为 5760 × 2880，60 fps，HEVC，约 41.4 Mbps。已验证 1,320 帧解码及等距柱状投影信息，未经头显实测。旋转头部可改变视线，平移身体不会产生新的视差。参考 <a href="https://developer.picoxr.com/zh/document/discover/xr-devices/" target="_blank" rel="noopener">PICO 设备规格</a> 和 <a href="https://github.com/google/spatial-media/blob/master/docs/spherical-video-v2-rfc.md" target="_blank" rel="noopener">球面视频规范</a>。</p>
+</article></main>
+<script>
+const $=id=>document.getElementById(id)
+const cues=[
+[53,"舱门外景","摄影机在雪地上朝舱内看。人物后方的大面积亮光遮住了舱内结构，无法从这一个机位看清身后的走廊。"],
+[64,"背影与远山","画面以披风、肩线和远山建立尺度。后续远景里，雪地与天际线占据了大半画面。"],
+[84,"落脚和停步","低位取景突出靴子和受风的披风。约 01:32 可以看到他站定，面向侧前方的阳光。"],
+[105,"第一次发力","面部近景先表现紧张，随后雪地和山坡迅速移出画面。高速掠过的景物给人强烈的起跳感。"],
+[114,"雪面与跃起","有雪雾遮挡，随后画面又能看到空中的人物。这段剪辑呈现了雪面冲击和再次腾空。"],
+[121,"表情变化","兴奋的笑容转成专注。画面随后出现摆臂和身体失衡，没有足够依据把原因判定为缺氧。"],
+[132,"失去平衡","空中姿态开始翻转，随后出现山脊碎石。切到远景后，山体为冲击的尺度提供参照。"],
+[140,"触地与恢复","手掌撑到雪面，接着能看到上身和起身动作。近景重新建立重力感，较远的景别让观众看清站姿。"],
+[159,"第二次准备","镜头停留在背影与山体，约 02:54 出现闭眼的近景。这个停顿将前次的失衡与后面的起飞区分开来。"],
+[181,"拳头与碎屑","视线被引向地面和手部。贴近拳头的细小碎屑比远处雪山更早表现出变化。"],
+[190,"冲入云层","人物在云层前显得很小，随后面部近景与远景交替。没有用声音或物理数据去反推音爆发生的准确帧。"],
+[207,"低空掠过","草原动物、树木和地表快速掠过。近处地表与远山移动量的差异使速度更易感知。"],
+[223,"峡谷","岩壁距离更近，画面更新很快。在原片里能看到横向追拍和快速摇镜，它们不能直接等同于人物在转头。"],
+[246,"穿云与地球","云层中的轮廓逐渐缩小，约 04:11 出现地球弧面，视域从局部地形扩展到行星尺度。"]]
+function mm(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s)%60).padStart(2,'0')}
+$('rows').innerHTML=cues.map(([s,h,p])=>'<div class="row"><a class="time" href="https://www.youtube.com/watch?v=76GpM2OVbYo&t='+s+'s" target="_blank" rel="noopener">'+mm(s)+'</a><b>'+h+'</b><p>'+p+'</p></div>').join('')
+let playEpoch=0;let v=$('movie'),c=$('sphere'),f=$('frame'),init=false,g,pr,texture,valid=false,yaw=0,pitch=0,fov=86;
+function show(view){
+ $('s').hidden=!view;$('r').hidden=view;$('a').setAttribute('aria-selected',String(!view));$('b').setAttribute('aria-selected',String(view))
+ if(!view)v.pause()
+ else if(!init){init=true;try{start()}catch(e){$('warn').textContent='当前环境未能启用 WebGL，请用 Chrome 或 Safari 打开这个文件。'}}else draw()
+}
+$('a').onclick=()=>show(false);$('b').onclick=()=>show(true)
+function start(){
+ g=c.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true})
+ if(!g)throw Error('WebGL2')
+ const shader=(kind,src)=>{let sh=g.createShader(kind);g.shaderSource(sh,src);g.compileShader(sh);if(!g.getShaderParameter(sh,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(sh));return sh}
+ pr=g.createProgram()
+ g.attachShader(pr,shader(g.VERTEX_SHADER,`#version 300 es
+ out vec2 xy;void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);xy=p;gl_Position=vec4(p,0.,1.);}`))
+ g.attachShader(pr,shader(g.FRAGMENT_SHADER,`#version 300 es
+ precision highp float; in vec2 xy;uniform vec4 p;uniform sampler2D img;out vec4 color;
+ void main(){vec3 d=normalize(vec3(xy*vec2(p.z,p.w),1.));
+ float a=cos(p.y),b=sin(p.y);
+ d.yz=mat2(a,-b,b,a)*d.yz;
+ float u=fract(0.5+(atan(d.x,d.z)+p.x)/6.283185307);float v=.5-asin(clamp(d.y,-1.,1.))/3.14159265;
+ color=texture(img,vec2(u,v));}`))
+ g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS))throw Error('WebGL link')
+ g.useProgram(pr);texture=g.createTexture();g.bindTexture(g.TEXTURE_2D,texture)
+ for(const f of [g.TEXTURE_MAG_FILTER,g.TEXTURE_MIN_FILTER])g.texParameteri(g.TEXTURE_2D,f,g.LINEAR)
+ g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.REPEAT)
+ v.onerror=()=>{$('warn').textContent='预览解码失败，请用本地全景播放器打开 MP4。'}
+ v.onloadeddata=()=>{valid=true;draw(true)};v.onseeked=()=>draw(true)
+ v.onplay=()=>{$('play').textContent='暂停';render(++playEpoch)};v.onpause=()=>{playEpoch++;$('play').textContent=v.ended?'重播':'播放';draw(true)}
+ v.onended=()=>{$('play').textContent='重播'};v.src=$('clip').textContent.trim()
+ new ResizeObserver(()=>draw()).observe(f)
+}
+function draw(update=false){
+ if(!valid||$('s').hidden)return
+ const w=Math.max(2,Math.round(c.clientWidth*Math.min(devicePixelRatio,2))),h=Math.max(2,Math.round(c.clientHeight*Math.min(devicePixelRatio,2)))
+ if(c.width!=w||c.height!=h){c.width=w;c.height=h}
+ g.viewport(0,0,w,h)
+ if(update&&v.readyState>=2)g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,v)
+ const z=Math.tan(fov*Math.PI/360);g.uniform4f(g.getUniformLocation(pr,'p'),yaw*Math.PI/180,pitch*Math.PI/180,z,z*h/w);g.drawArrays(g.TRIANGLES,0,3)
+ $('t').textContent=mm(v.currentTime)+' / 00:22';$('seek').value=v.currentTime
+ $('angle').textContent=String(((Math.round(yaw)%360)+360)%360).padStart(3,'0')+'°　'+(pitch>=0?'+':'−')+String(Math.abs(Math.round(pitch))).padStart(2,'0')+'°'
+}
+function render(n){if(v.paused||n!==playEpoch)return;draw(true);if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(()=>render(n));else requestAnimationFrame(()=>render(n))}
+function go(){if(v.paused){if(v.ended)v.currentTime=0;v.play().catch(()=>{})}else v.pause()}
+$('play').onclick=go;$('seek').oninput=e=>{v.currentTime=+e.target.value}
+const reset=()=>{yaw=0;pitch=0;fov=86;draw()};$('home').onclick=reset;c.ondblclick=reset
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():f.requestFullscreen()
+document.onfullscreenchange=()=>{$('full').textContent=document.fullscreenElement?'退出':'全屏';draw()}
+document.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>{[yaw,pitch]=b.dataset.dir.split(',').map(Number);draw()})
+let last=null
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);last=[e.clientX,e.clientY];c.focus({preventScroll:true})}
+c.onpointermove=e=>{if(!last)return;const ratio=1.25*fov/c.clientWidth;yaw-=(e.clientX-last[0])*ratio;pitch=Math.max(-89.99,Math.min(89.99,pitch+(e.clientY-last[1])*ratio));last=[e.clientX,e.clientY];draw()}
+c.onpointerup=c.onpointercancel=c.onlostpointercapture=()=>last=null
+c.onwheel=e=>{e.preventDefault();fov=Math.min(119,Math.max(45,fov+e.deltaY*.08));draw()}
+c.onkeydown=e=>{if(e.key==' '){go();e.preventDefault();return}if(!e.key.startsWith('Arrow'))return;e.preventDefault();yaw+=e.key=='ArrowLeft'?-8:e.key=='ArrowRight'?8:0;pitch=Math.min(89,Math.max(-89,pitch+(e.key=='ArrowUp'?6:e.key=='ArrowDown'?-6:0)));draw()}
+window.addEventListener('DOMContentLoaded',()=>show(location.hash=='#360'))
+</script><script id="clip" type="application/octet-stream">data:video/mp4;base64,___VIDEO___</script></body></html>
