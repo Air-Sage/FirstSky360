@@ -8,6 +8,7 @@
 | --- | --- |
 | `hands-06` | 可编辑的手模、手部动作、对照与 8K 试看 |
 | `render-06` | 06 版全景单帧渲染需要的 34 项场景资产，不含声音 |
+| `production-06` | 分镜参考、英语音轨、白模、贴图、逐帧触雪形变和旧版路径数据 |
 | `flight-04` | 远跃与太空版，含原帧率和高帧率两部影片及配套页面 |
 | `legacy-03` | 早期观影页、试飞节选、全景与穿山、人物跟拍、轨迹台和 PICO 校准片 |
 | `studies-01` | 早期三跳、穿山、二次起飞和翻身试片，白模中间文件 |
@@ -22,6 +23,7 @@
 python3 tools/releases.py list hands-06
 python3 tools/releases.py plan flight-04
 python3 tools/releases.py restore hands-06
+python3 tools/releases.py restore production-06
 python3 tools/releases.py restore flight-04
 python3 tools/releases.py restore studies-01
 ```

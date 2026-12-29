@@ -1,0 +1,857 @@
+{
+  "version": 1,
+  "repository": "Air-Sage/FirstSky360",
+  "release": "production-06",
+  "files": [
+    {
+      "path": "film/assets/kloofendal_48d_partly_cloudy_puresky_hdri_1k.hdr",
+      "bytes": 1435119,
+      "mode": 420,
+      "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "kloofendal_48d_partly_cloudy_puresky_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1435119,
+          "size": 1435119,
+          "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/lago_disola_hdri_1k.hdr",
+      "bytes": 1620185,
+      "mode": 420,
+      "sha256": "d97326341ead6aa22d35c3275c2997f43bb421b2720f0d71590814995c9b9be0",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "lago_disola_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1620185,
+          "size": 1620185,
+          "sha256": "d97326341ead6aa22d35c3275c2997f43bb421b2720f0d71590814995c9b9be0"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/pizzo_pernice_hdri_1k.hdr",
+      "bytes": 1498460,
+      "mode": 420,
+      "sha256": "69dac904fa16ba509f9f498159a409e54e3eef8906c647bb7253fc500b00ed42",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "pizzo_pernice_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1498460,
+          "size": 1498460,
+          "sha256": "69dac904fa16ba509f9f498159a409e54e3eef8906c647bb7253fc500b00ed42"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/qwantani_sunrise_puresky_hdri_1k.hdr",
+      "bytes": 1033946,
+      "mode": 420,
+      "sha256": "af34ac1f1e859b44956eda8f6eedc2b8fc0b71a2beac74a5a365fab03f20f574",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "qwantani_sunrise_puresky_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1033946,
+          "size": 1033946,
+          "sha256": "af34ac1f1e859b44956eda8f6eedc2b8fc0b71a2beac74a5a365fab03f20f574"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/scythian_tombs_puresky_hdri_1k.hdr",
+      "bytes": 1300031,
+      "mode": 420,
+      "sha256": "9b55cbb5ab539d5019580a5d7f5bc9636a7fcb494b4c5e90027a5b7f3bb8dedd",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "scythian_tombs_puresky_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1300031,
+          "size": 1300031,
+          "sha256": "9b55cbb5ab539d5019580a5d7f5bc9636a7fcb494b4c5e90027a5b7f3bb8dedd"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/snow_field_2_puresky_hdri_1k.hdr",
+      "bytes": 1012239,
+      "mode": 420,
+      "sha256": "959e3e44781465c2c89f4f111e7370053c1dcfd0db5e28dea3133e459677fae4",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "snow_field_2_puresky_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1012239,
+          "size": 1012239,
+          "sha256": "959e3e44781465c2c89f4f111e7370053c1dcfd0db5e28dea3133e459677fae4"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wasteland_clouds_puresky_hdri_1k.hdr",
+      "bytes": 1219444,
+      "mode": 420,
+      "sha256": "cb5729bca3698ed59078c909a5afea746b198cec30b16be958b2489b4de50702",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "wasteland_clouds_puresky_hdri_1k.hdr",
+          "offset": 0,
+          "raw": 1219444,
+          "size": 1219444,
+          "sha256": "cb5729bca3698ed59078c909a5afea746b198cec30b16be958b2489b4de50702"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/face_skin.jpg",
+      "bytes": 69416,
+      "mode": 420,
+      "sha256": "fcca80ad9e7adfb596cffcdbe387d8c66ab57627b22c328419b3822aefe4f354",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "face_skin.jpg",
+          "offset": 0,
+          "raw": 69416,
+          "size": 69416,
+          "sha256": "fcca80ad9e7adfb596cffcdbe387d8c66ab57627b22c328419b3822aefe4f354"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/hands.bin",
+      "bytes": 16171528,
+      "mode": 420,
+      "sha256": "1019c47e1c4ef82525e783e8ebbfc64d2cbd5388d233b9eb5586a9e6bdeab84c",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "hands.bin",
+          "offset": 0,
+          "raw": 16171528,
+          "size": 16171528,
+          "sha256": "1019c47e1c4ef82525e783e8ebbfc64d2cbd5388d233b9eb5586a9e6bdeab84c"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/head.npz",
+      "bytes": 1130383,
+      "mode": 420,
+      "sha256": "7a999464d14c052aabbfcc188b4d7d2b5d7455fe6ace3f5234dfe586325dc37a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "head.npz",
+          "offset": 0,
+          "raw": 1130383,
+          "size": 1130383,
+          "sha256": "7a999464d14c052aabbfcc188b4d7d2b5d7455fe6ace3f5234dfe586325dc37a"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/pile.jpg",
+      "bytes": 92092,
+      "mode": 420,
+      "sha256": "0ee3368861faae1e4f6a8fc522ec2c11570bbf51b23152e429584adf96138114",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "pile.jpg",
+          "offset": 0,
+          "raw": 92092,
+          "size": 92092,
+          "sha256": "0ee3368861faae1e4f6a8fc522ec2c11570bbf51b23152e429584adf96138114"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/pile_depth.png",
+      "bytes": 255556,
+      "mode": 420,
+      "sha256": "5cc81cca1e6922a8871de12ac6e2021d52ed347b4ed128685f37cccbb0e4ecea",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "pile_depth.png",
+          "offset": 0,
+          "raw": 255556,
+          "size": 255556,
+          "sha256": "5cc81cca1e6922a8871de12ac6e2021d52ed347b4ed128685f37cccbb0e4ecea"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/ridge.bin",
+      "bytes": 52164,
+      "mode": 420,
+      "sha256": "a2d6f61da990954e4427a79e428f791a017c155eb9db24dab7d5b8101d85afa1",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "ridge.bin",
+          "offset": 0,
+          "raw": 52164,
+          "size": 52164,
+          "sha256": "a2d6f61da990954e4427a79e428f791a017c155eb9db24dab7d5b8101d85afa1"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/scale.jpg",
+      "bytes": 106130,
+      "mode": 420,
+      "sha256": "5a8b7b26d0ea9dbffd4c0fdb81bb6130a7bbc8139c2492db83a0ee35bf15b154",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "scale.jpg",
+          "offset": 0,
+          "raw": 106130,
+          "size": 106130,
+          "sha256": "5a8b7b26d0ea9dbffd4c0fdb81bb6130a7bbc8139c2492db83a0ee35bf15b154"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/scale_depth.png",
+      "bytes": 209147,
+      "mode": 420,
+      "sha256": "df245e064dfd9b08b377b621d45a02f2b5667b9116285ba2f9bec684e66e3603",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "scale_depth.png",
+          "offset": 0,
+          "raw": 209147,
+          "size": 209147,
+          "sha256": "df245e064dfd9b08b377b621d45a02f2b5667b9116285ba2f9bec684e66e3603"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/shield.jpg",
+      "bytes": 224346,
+      "mode": 420,
+      "sha256": "41f9094f54b8170ba1d9feb60ceeeb270cddedb1d8a1117105ca10dbc90b9fe0",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "shield.jpg",
+          "offset": 0,
+          "raw": 224346,
+          "size": 224346,
+          "sha256": "41f9094f54b8170ba1d9feb60ceeeb270cddedb1d8a1117105ca10dbc90b9fe0"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/shield_depth.png",
+      "bytes": 413860,
+      "mode": 420,
+      "sha256": "3e1e070f3de439dd58434912fd3b78c902034c7a1454df40347aa518118f384f",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "shield_depth.png",
+          "offset": 0,
+          "raw": 413860,
+          "size": 413860,
+          "sha256": "3e1e070f3de439dd58434912fd3b78c902034c7a1454df40347aa518118f384f"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/glb/closed-fist-hand.glb",
+      "bytes": 1260028,
+      "mode": 420,
+      "sha256": "493d9bc621fef6ddc4b9e90d12e2bf57fd34c7cc0c050224539931a5a7457e47",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "closed-fist-hand.glb",
+          "offset": 0,
+          "raw": 1260028,
+          "size": 1260028,
+          "sha256": "493d9bc621fef6ddc4b9e90d12e2bf57fd34c7cc0c050224539931a5a7457e47"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/glb/hand-gripping-pose.glb",
+      "bytes": 1242548,
+      "mode": 420,
+      "sha256": "0df0bba58480298747aaed40a1fcbf6a9dcce716434453043e0dd849da45cd1a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "hand-gripping-pose.glb",
+          "offset": 0,
+          "raw": 1242548,
+          "size": 1242548,
+          "sha256": "0df0bba58480298747aaed40a1fcbf6a9dcce716434453043e0dd849da45cd1a"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/glb/open-palm-hand.glb",
+      "bytes": 1273324,
+      "mode": 420,
+      "sha256": "90240dbb2bdbcb09e37c214631667fc9b48adb38a4a85492ee2d4d76932ac0f9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "open-palm-hand.glb",
+          "offset": 0,
+          "raw": 1273324,
+          "size": 1273324,
+          "sha256": "90240dbb2bdbcb09e37c214631667fc9b48adb38a4a85492ee2d4d76932ac0f9"
+        }
+      ]
+    },
+    {
+      "path": "work/path.bin",
+      "bytes": 15840,
+      "mode": 420,
+      "sha256": "1a341b57b012acdaeb41ea676b40fd46cd9eaf9aeb8662aec58b93da4e63c028",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "path.bin",
+          "offset": 0,
+          "raw": 15840,
+          "size": 15840,
+          "sha256": "1a341b57b012acdaeb41ea676b40fd46cd9eaf9aeb8662aec58b93da4e63c028"
+        }
+      ]
+    },
+    {
+      "path": "work/geo.bin",
+      "bytes": 2291112,
+      "mode": 420,
+      "sha256": "9358ae0fb48b195c81b628e8d3b16a94137308f2d6e8b93c557b69c9af939634",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "geo.bin",
+          "offset": 0,
+          "raw": 2291112,
+          "size": 2291112,
+          "sha256": "9358ae0fb48b195c81b628e8d3b16a94137308f2d6e8b93c557b69c9af939634"
+        }
+      ]
+    },
+    {
+      "path": "work/signs.bin",
+      "bytes": 4194304,
+      "mode": 420,
+      "sha256": "c2d00dc510f2d624d503c478c7727abaf9c8eb5427e700748b53e57114173551",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "signs.bin",
+          "offset": 0,
+          "raw": 4194304,
+          "size": 4194304,
+          "sha256": "c2d00dc510f2d624d503c478c7727abaf9c8eb5427e700748b53e57114173551"
+        }
+      ]
+    },
+    {
+      "path": "work/signs.png",
+      "bytes": 65217,
+      "mode": 420,
+      "sha256": "90b9843015169e298ca283d78128843531692dd9b5572e4575d2d21ae4a961b5",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "signs.png",
+          "offset": 0,
+          "raw": 65217,
+          "size": 65217,
+          "sha256": "90b9843015169e298ca283d78128843531692dd9b5572e4575d2d21ae4a961b5"
+        }
+      ]
+    },
+    {
+      "path": "work/preview.mp4",
+      "bytes": 15687529,
+      "mode": 420,
+      "sha256": "48c3f01848c3437d043c99c3a1a998a192bd7db37595d96a61169421a3b3ad57",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "preview.mp4",
+          "offset": 0,
+          "raw": 15687529,
+          "size": 15687529,
+          "sha256": "48c3f01848c3437d043c99c3a1a998a192bd7db37595d96a61169421a3b3ad57"
+        }
+      ]
+    },
+    {
+      "path": "film/work/sound_master.wav",
+      "bytes": 39087092,
+      "mode": 420,
+      "sha256": "f16638212fae1c6b310d7acdf8276dda367991a9a67730fc7fd1799ab4daac0d",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "sound_master.wav.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "40d1eee5ddc18a54afb2fba44f224999642d8529e0e86c65f81e43f63e41c32f"
+        },
+        {
+          "name": "sound_master.wav.part001",
+          "offset": 25165824,
+          "raw": 13921268,
+          "size": 13921268,
+          "sha256": "1ef3d394607dcbaa39a5845db8695381a9324eca4fa40bf2214ee63245482aae"
+        }
+      ]
+    },
+    {
+      "path": "film/work/reference.mp4",
+      "bytes": 42406611,
+      "mode": 420,
+      "sha256": "f9b2e9c6000e3e9221f6d8c3eab21256056f251bb83a408a7300c26b201977fc",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "reference.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "c97504026ec4edfb843555151938d04191b641f1a357f70528417ff4f9786e09"
+        },
+        {
+          "name": "reference.mp4.part001",
+          "offset": 25165824,
+          "raw": 17240787,
+          "size": 17240787,
+          "sha256": "af2aa4c09b15eb7ac0b04a84cc9bd23dfc8a8002e46f3b9b7a6f162230a0029c"
+        }
+      ]
+    },
+    {
+      "path": "film/work/path.bin",
+      "bytes": 937152,
+      "mode": 420,
+      "sha256": "5cc2aa51c19ac895e3448d6cba90e9def814a81b94f2524db125a616d5efc052",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "17e0a7b111b2-path.bin",
+          "offset": 0,
+          "raw": 937152,
+          "size": 937152,
+          "sha256": "5cc2aa51c19ac895e3448d6cba90e9def814a81b94f2524db125a616d5efc052"
+        }
+      ]
+    },
+    {
+      "path": "film/work/path_insert.bin",
+      "bytes": 955584,
+      "mode": 420,
+      "sha256": "4c6906528f15d711e5d0c4a0e8a74cd2c3219aaa09a666e870e13cbfee43e7cd",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "path_insert.bin",
+          "offset": 0,
+          "raw": 955584,
+          "size": 955584,
+          "sha256": "4c6906528f15d711e5d0c4a0e8a74cd2c3219aaa09a666e870e13cbfee43e7cd"
+        }
+      ]
+    },
+    {
+      "path": "film/work/block0.npz",
+      "bytes": 3863995,
+      "mode": 420,
+      "sha256": "e61d80a2e6086afca29115c758710f67eff420eaf962663ab973d0356827dcbd",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "block0.npz",
+          "offset": 0,
+          "raw": 3863995,
+          "size": 3863995,
+          "sha256": "e61d80a2e6086afca29115c758710f67eff420eaf962663ab973d0356827dcbd"
+        }
+      ]
+    },
+    {
+      "path": "film/work/block1.npz",
+      "bytes": 2641503,
+      "mode": 420,
+      "sha256": "7cf41bb55d3b094ec3de8e87f034dc79f73c6b437358429870a464a46ae3af9a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "block1.npz",
+          "offset": 0,
+          "raw": 2641503,
+          "size": 2641503,
+          "sha256": "7cf41bb55d3b094ec3de8e87f034dc79f73c6b437358429870a464a46ae3af9a"
+        }
+      ]
+    },
+    {
+      "path": "film/work/block2.npz",
+      "bytes": 2431852,
+      "mode": 420,
+      "sha256": "18fe17b99582f952175267f0a2f6c234cdf681cc6559e129915e5d1c1cba7c34",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "block2.npz",
+          "offset": 0,
+          "raw": 2431852,
+          "size": 2431852,
+          "sha256": "18fe17b99582f952175267f0a2f6c234cdf681cc6559e129915e5d1c1cba7c34"
+        }
+      ]
+    },
+    {
+      "path": "film/work/block3.npz",
+      "bytes": 2955159,
+      "mode": 420,
+      "sha256": "376149efaaa411cf5e9a815ae91b8cadd0d377c9de1fa87bca21e66fd1022f2b",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "block3.npz",
+          "offset": 0,
+          "raw": 2955159,
+          "size": 2955159,
+          "sha256": "376149efaaa411cf5e9a815ae91b8cadd0d377c9de1fa87bca21e66fd1022f2b"
+        }
+      ]
+    },
+    {
+      "path": "film/work/block4.npz",
+      "bytes": 35595,
+      "mode": 420,
+      "sha256": "4d359f9b731e3695f6f61536ef25dfb87a4faf53adf0f97013fcd53987eab669",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "block4.npz",
+          "offset": 0,
+          "raw": 35595,
+          "size": 35595,
+          "sha256": "4d359f9b731e3695f6f61536ef25dfb87a4faf53adf0f97013fcd53987eab669"
+        }
+      ]
+    },
+    {
+      "path": "film/work/block5.npz",
+      "bytes": 50783,
+      "mode": 420,
+      "sha256": "98a411b677a3243edf8cb6c569e1bc03984e4cc83e1c24590b382f0661029c2e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "block5.npz",
+          "offset": 0,
+          "raw": 50783,
+          "size": 50783,
+          "sha256": "98a411b677a3243edf8cb6c569e1bc03984e4cc83e1c24590b382f0661029c2e"
+        }
+      ]
+    },
+    {
+      "path": "film/work/reel/route-sound.mp4",
+      "bytes": 8541650,
+      "mode": 420,
+      "sha256": "643318bb228e18f0a34e80c70a36a0c588d1f686785a192de7cd9c8c1dc06aee",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "route-sound.mp4",
+          "offset": 0,
+          "raw": 8541650,
+          "size": 8541650,
+          "sha256": "643318bb228e18f0a34e80c70a36a0c588d1f686785a192de7cd9c8c1dc06aee"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/valley04.npz",
+      "bytes": 13302196,
+      "mode": 420,
+      "sha256": "f92f71a72a29eaba3937160be45e8364caaff663e465800eb5ac8efcb50adeaa",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "valley04.npz",
+          "offset": 0,
+          "raw": 13302196,
+          "size": 13302196,
+          "sha256": "f92f71a72a29eaba3937160be45e8364caaff663e465800eb5ac8efcb50adeaa"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/block0.npz",
+      "bytes": 6770931,
+      "mode": 420,
+      "sha256": "17ce85b80bf6f5e1aac7cff86435ee8d21f69290cb0750e16b864c7fee128545",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "bffc48485c34-block0.npz",
+          "offset": 0,
+          "raw": 6770931,
+          "size": 6770931,
+          "sha256": "17ce85b80bf6f5e1aac7cff86435ee8d21f69290cb0750e16b864c7fee128545"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/path.bin",
+      "bytes": 937152,
+      "mode": 420,
+      "sha256": "799231ab9ffd1e4e59a61d39a6a47ba6565aac70e242fa352fb6f43486c413dc",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "f69af7d9eee9-path.bin",
+          "offset": 0,
+          "raw": 937152,
+          "size": 937152,
+          "sha256": "799231ab9ffd1e4e59a61d39a6a47ba6565aac70e242fa352fb6f43486c413dc"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight04/stage/work/base03.bin",
+      "bytes": 937152,
+      "mode": 420,
+      "sha256": "5cc2aa51c19ac895e3448d6cba90e9def814a81b94f2524db125a616d5efc052",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "base03.bin",
+          "offset": 0,
+          "raw": 937152,
+          "size": 937152,
+          "sha256": "5cc2aa51c19ac895e3448d6cba90e9def814a81b94f2524db125a616d5efc052"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight05/stage/work/block0.npz",
+      "bytes": 6770931,
+      "mode": 420,
+      "sha256": "17ce85b80bf6f5e1aac7cff86435ee8d21f69290cb0750e16b864c7fee128545",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "7801e85be1bd-block0.npz",
+          "offset": 0,
+          "raw": 6770931,
+          "size": 6770931,
+          "sha256": "17ce85b80bf6f5e1aac7cff86435ee8d21f69290cb0750e16b864c7fee128545"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight05/stage/work/base04.bin",
+      "bytes": 937152,
+      "mode": 420,
+      "sha256": "799231ab9ffd1e4e59a61d39a6a47ba6565aac70e242fa352fb6f43486c413dc",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "base04.bin",
+          "offset": 0,
+          "raw": 937152,
+          "size": 937152,
+          "sha256": "799231ab9ffd1e4e59a61d39a6a47ba6565aac70e242fa352fb6f43486c413dc"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight05/stage/work/orbits/embed.html",
+      "bytes": 66416667,
+      "mode": 420,
+      "sha256": "9cd6d4ce1d5c18fae9f4fbd61e8f1d85e548722f5301f9f0986386b15b26dec1",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "embed.html.part000.zlib",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 12193201,
+          "sha256": "e00fc3d7706906714912aa0a014f233d2be29dcab48c78fc26375814ed3fa37a"
+        },
+        {
+          "name": "embed.html.part001.zlib",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 17361713,
+          "sha256": "eb295990c2750d19cae51e703307f5795b2b5ade594292b64c7a271b04a70e6b"
+        },
+        {
+          "name": "embed.html.part002.zlib",
+          "offset": 50331648,
+          "raw": 16085019,
+          "size": 10147578,
+          "sha256": "661e150d6fbff9b7c8606d2e5dd5bade8a204d3eae2d54518be0dec19b2a548b"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight05/stage/work/orbits/data.js",
+      "bytes": 65389614,
+      "mode": 420,
+      "sha256": "5759111e31fe1d8757159b4cdba24ecbdd41db91fa6c842dc46cae23cefa5a6a",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "data.js.part000.zlib",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 12218705,
+          "sha256": "480ac6afdc2c22e10f477aba858a88038dca68100ecbe380a20bac3a3815cf73"
+        },
+        {
+          "name": "data.js.part001.zlib",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 17359245,
+          "sha256": "e3555af817bbe078ebe147fc3c0eeb33f71771ccb9b986f9fd44c742d13985bf"
+        },
+        {
+          "name": "data.js.part002.zlib",
+          "offset": 50331648,
+          "raw": 15057966,
+          "size": 9799063,
+          "sha256": "5ad1439aa1a10051ef094d2214af0f445b25470143b7b81bd2a451359adbf7ef"
+        }
+      ]
+    },
+    {
+      "path": "film/work/cloud05/stage/work/quad04/white.mp4",
+      "bytes": 161634659,
+      "mode": 420,
+      "sha256": "88e14d24260b29edb50c0e5430a7352d68fe5a713c600a9d21b257f0aca54e44",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "white.mp4.part000",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "57e053da35126419199737662d08ccf83215be5ac6353a22a88ca3db3650054c"
+        },
+        {
+          "name": "white.mp4.part001",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "7a4076c40e1d93334dc05ec7ca3edf628860f1f9bd6ee16e25bed3dd93c07c31"
+        },
+        {
+          "name": "white.mp4.part002",
+          "offset": 50331648,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "ad958adc7b8e53a2f4cf9f67b2e96d653c4bccee43ea5db3adddbc18f053484a"
+        },
+        {
+          "name": "white.mp4.part003",
+          "offset": 75497472,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "0b0dbdeae9e2f278f7ddcc337dda6a84294ce7f9be5118d0e22601b6cae81784"
+        },
+        {
+          "name": "white.mp4.part004",
+          "offset": 100663296,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "6ac6df0050db8aa0d2d665d3d913d05e9ab757214144145f6ad70f1cbce7a8d9"
+        },
+        {
+          "name": "white.mp4.part005",
+          "offset": 125829120,
+          "raw": 25165824,
+          "size": 25165824,
+          "sha256": "cbb93879b4d6b8e38fd546a01d4ec3e1900bee0a227c5bb8751d10c7db1f7aab"
+        },
+        {
+          "name": "white.mp4.part006",
+          "offset": 150994944,
+          "raw": 10639715,
+          "size": 10639715,
+          "sha256": "ee0930cdf6effdebd7188efdaf30cdcebbcfe323bca51816bbd61032f03e5eab"
+        }
+      ]
+    },
+    {
+      "path": "film/work/hand06/pivot/work/studio/load/cuff.tex",
+      "bytes": 89320,
+      "mode": 420,
+      "sha256": "61994259c796e67f20df8e875c7fd2d4fd823f7cfc5fe7dfd68ca1bbb2b8eb47",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "cuff.tex",
+          "offset": 0,
+          "raw": 89320,
+          "size": 89320,
+          "sha256": "61994259c796e67f20df8e875c7fd2d4fd823f7cfc5fe7dfd68ca1bbb2b8eb47"
+        }
+      ]
+    },
+    {
+      "path": "film/work/hand06/pivot/work/studio/load/motion.f32",
+      "bytes": 56127744,
+      "mode": 420,
+      "sha256": "a6061d71dd86b521bb1ab3fb7e068463086bdf04b94a3fe4fe6690edf982e4b7",
+      "encoding": "zlib",
+      "parts": [
+        {
+          "name": "motion.f32.part000.zlib",
+          "offset": 0,
+          "raw": 25165824,
+          "size": 22709108,
+          "sha256": "dc634a220ca79fd5c6cf26d11a016b4b020f8319a1a8a94bc855e728e2fa8ee1"
+        },
+        {
+          "name": "motion.f32.part001.zlib",
+          "offset": 25165824,
+          "raw": 25165824,
+          "size": 22598918,
+          "sha256": "b8e4ae759c93a8e16337d61a5611527eb4a4ecb78bc37914c55fc3c2ace7c423"
+        },
+        {
+          "name": "motion.f32.part002.zlib",
+          "offset": 50331648,
+          "raw": 5796096,
+          "size": 5201310,
+          "sha256": "22fa0efd8b908ea1068be0402cf89bdc5aab6fd1ffbdb6b6c3c64897beea8e38"
+        }
+      ]
+    }
+  ]
+}

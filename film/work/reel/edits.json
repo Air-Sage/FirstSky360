@@ -1,0 +1,73 @@
+{
+  "frames": 5313,
+  "duration": 221.596375,
+  "rate": "24000/1001",
+  "samples": 10636626,
+  "holds": [
+    {
+      "reason": "越过雪峰，向草原降高",
+      "from_frame": 3542,
+      "through_frame": 3627,
+      "frames": 86,
+      "seconds": 3.586917,
+      "begin": "02:27.731",
+      "next_time": "02:31.318",
+      "source_hold": 3541,
+      "source_resume": 3542,
+      "stretch_start": 3486,
+      "stretch_end": 3597
+    },
+    {
+      "reason": "从低空掠过草地，爬升至海崖",
+      "from_frame": 3879,
+      "through_frame": 3965,
+      "frames": 87,
+      "seconds": 3.628625,
+      "begin": "02:41.787",
+      "next_time": "02:45.415",
+      "source_hold": 3792,
+      "source_resume": 3793,
+      "stretch_start": 3737,
+      "stretch_end": 3848
+    },
+    {
+      "reason": "由海面抬升，转入峡谷入口",
+      "from_frame": 4223,
+      "through_frame": 4308,
+      "frames": 86,
+      "seconds": 3.586917,
+      "begin": "02:56.134",
+      "next_time": "02:59.721",
+      "source_hold": 4049,
+      "source_resume": 4050,
+      "stretch_start": 3994,
+      "stretch_end": 4105
+    },
+    {
+      "reason": "越过石拱，升至云顶",
+      "from_frame": 4849,
+      "through_frame": 4934,
+      "frames": 86,
+      "seconds": 3.586917,
+      "begin": "03:22.244",
+      "next_time": "03:25.831",
+      "source_hold": 4589,
+      "source_resume": 4590,
+      "stretch_start": 4534,
+      "stretch_end": 4645
+    },
+    {
+      "reason": "向上加速，转入近地轨道",
+      "from_frame": 5064,
+      "through_frame": 5150,
+      "frames": 87,
+      "seconds": 3.628625,
+      "begin": "03:31.211",
+      "next_time": "03:34.840",
+      "source_hold": 4718,
+      "source_resume": 4719,
+      "stretch_start": 4663,
+      "stretch_end": 4774
+    }
+  ]
+}
