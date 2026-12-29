@@ -173,7 +173,7 @@ const errors=[];
    await p.click('#keys');
    const routeTarget=new URL(await p.locator('#seeMap').evaluate(a=>a.href));
    assert.equal(new URLSearchParams(routeTarget.hash.slice(1)).get('frame'),String(f));
-   assert(routeTarget.pathname.endsWith('FirstFlight_05_Trajectory.html'));
+   assert(routeTarget.pathname.endsWith('FirstFlight_06_Trajectory.html'));
    await p.click('#closeHelp');
   }
   console.log('Climb shortcut, stopped and returned to triple',res);

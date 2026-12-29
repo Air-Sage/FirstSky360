@@ -1,0 +1,25 @@
+{
+  "file": "FirstFlight_06_8K_48fps_360.mp4",
+  "frame_count": 9762,
+  "passed": true,
+  "shape": [
+    7680,
+    3840
+  ],
+  "fps": "48000/1001",
+  "projection": "mono equirectangular",
+  "language": "eng",
+  "size": 831772601,
+  "aac_sha256": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521",
+  "sha256": "c8170d287493b2c903232c7bdcd572d1a645d05dedbcb73c3a4d4646921c2da7",
+  "qc": {
+    "native": 4881,
+    "decode_count": 9762,
+    "black_count": 0,
+    "warnings": [],
+    "one_second_peak": 43.8578
+  },
+  "stage_sha256": "446a5cc8f3ad7b70482ed468e49b282e9d3c01eda46de02c70673c0fabddb7fd",
+  "contact_sha256": "6eb989b64faecb96220275c59493b664057fa14e3a84a37b647ff93d14635121",
+  "hevc_sha256": "19b565dfd9ea4052cdedceb937f98ebe256698872ebbd426e338a0398dc16b75"
+}

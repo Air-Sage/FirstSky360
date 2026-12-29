@@ -2,7 +2,7 @@ import json,sys,subprocess as sp
 import numpy as np
 from PIL import Image
 from mix import paths,check,TARGET,folder
-shots=[0,155,508,975,1018,1321,1349,1424,1536,1582,1590,1616,1691,1764,1823,1952,1955,2107,2218,2660,3013,3026,3036,3050,3225,3302,3343,3658,3997,4526,4634,4719,4811,4854,4880]
+shots=[0,155,508,975,1018,1321,1349,1424,1536,1582,1590,1616,1691,1764,1823,1952,1955,2107,2218,2660,3013,3026,3036,3050,3225,3302,3343,3658,3997,4526,4634,4719,4789,4811,4854,4880]
 def samples(source,width,height):
     expr='+'.join('eq(n,%d)'%f for f in shots)
     cmd=['ffmpeg','-nostdin','-v','error','-xerror','-hwaccel','videotoolbox','-threads','3','-i',str(source),'-vf',f"select='{expr}',scale={width}:{height}:flags=area,format=rgb24",'-fps_mode','passthrough','-an','-f','rawvideo','-']
@@ -22,7 +22,7 @@ def validate():
     assert sig==audio(paths[2])
     print('checking entire video stream',flush=True)
     proof=samples(TARGET,1280,720)
-    Image.fromarray(np.vstack([np.hstack([a,b]) for a,b in zip(proof[::2],proof[1::2])])).resize((1216,3420),Image.Resampling.LANCZOS).save('proof.jpg',quality=93)
+    Image.fromarray(np.vstack([np.hstack([a,b]) for a,b in zip(proof[::2],proof[1::2])])).resize((1216,342*(len(shots)//2)),Image.Resampling.LANCZOS).save('proof.jpg',quality=93)
     Image.fromarray(proof[2]).save('subtitle.jpg',quality=94)
     for i,src in enumerate(paths):
         local=f'src-{i}.npy'

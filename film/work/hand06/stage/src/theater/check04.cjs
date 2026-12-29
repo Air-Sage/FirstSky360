@@ -66,7 +66,7 @@ try{
  const refs04=await page.evaluate(()=>['seeMap','seeActor','seeGuide'].map(id=>decodeURI(new URL($(id).href).pathname)));
  console.log('links',refs04.map(x=>path.basename(x)));
  if(!link.includes('test04'))assert(refs04.every(x=>fs.existsSync(x)),JSON.stringify(refs04));
- assert(refs04[0].includes('05_Trajectory')&&refs04.slice(1).every(x=>x.includes('06_')));
+ assert(refs04.every(x=>x.includes('06_')));
  await snapshot(page,'05_help');
  let record={info,samples,errors,refs04};
  fs.writeFileSync('work/theater/check04'+(link.includes('test04')?'_dry':'')+'.json',JSON.stringify(record,null,2));

@@ -2,7 +2,7 @@
 const data=%%INFO%%;
 const $=id=>document.getElementById(id), film=$('film'),range=$('seek'),group=$('chapters'), tabs=[...document.querySelectorAll('[data-mode]')];
 const fps=24000/1001, fmt=(t,m=true)=>{let ms=Math.round(t*1000),sec=Math.floor(ms/1000);return String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')+(m?'.'+String(ms%1000).padStart(3,'0'):'')};
-const all=[[0,'舱门打开'],[960,'张掌与握拳'],[1254,'三连跳'],[1536,'云下加速'],[1732,'失速与穿山'],[2070,'撑冰起身'],[2982,'右拳触雪'],[3210,'二次起飞'],[3542,'低掠草原'],[3793,'贴海破浪'],[4050,'峡谷穿拱'],[4590,'松拳与翻身']];
+const all=[[0,'舱门打开'],[960,'张掌与握拳'],[1254,'三连跳'],[1536,'云下加速'],[1732,'失速与穿山'],[2070,'撑冰起身'],[2982,'右拳触雪'],[3210,'二次起飞'],[3542,'低掠草原'],[3793,'贴海破浪'],[4050,'峡谷穿拱'],[4590,'云顶松拳'],[4686,'翻身掠地']];
 const plans={
  smooth:{src:'FirstFlight_06_PICO_Preview_48fps_1080p.mp4',rate:fps*2,count:9762,step:2,chapters:all.map(([a,n])=>[a*2,n])},
  pov:{src:'FirstFlight_06_PICO_Preview_1080p.mp4',rate:fps,count:4881,step:1,chapters:all},
@@ -33,7 +33,7 @@ function fill(){
  const vals=Array.from({length:plan.count},(_,j)=>{
   if(mode==='studio')return data.grip[j]*1.0;
   if(mode==='contact')return data.touch[j];
-  return Math.log1p(data.speed[Math.floor(sourceAt(j))]/20)
+  return Math.log1p(data.speed[sourceAt(j)*2]/20)
  });
  let yMax=Math.max(1,...vals);
  chart=vals.map(v=>64-58*v/yMax);
@@ -63,15 +63,18 @@ function display(j,manual=false){
  $('code').textContent=mark;
  const t=fmt(f===null?j/24:f/fps);
  $('clock').textContent=t;
- const v=data.speed[fi];
+ const v=data.speed[frame*2];
  let label=plan.chapters[active][1];
  $('speed').textContent=mode==='studio'?Math.round(data.grip[j]*100)+'%':mode==='contact'?data.touch[j]+' 个':v>=1000?(v/1000).toFixed(2)+' km/s':v.toFixed(1)+' m/s';
  if(!plan.title){
-  if(fi>=1269&&fi<=1462){
-   const hop=fi<=1321?0:fi<=1378?1:2;
-   label='第'+['一','二','三'][hop]+'跳　'+data.leaps[fi-1269]+' / '+[200,360,801][hop]+' m';
+  if(frame>=1269&&frame<=1462){
+   const hop=frame<=1321?0:frame<=1378?1:2;
+   label='第'+['一','二','三'][hop]+'跳　'+data.leaps[2*(frame-1269)]+' / '+[200,360,801][hop]+' m';
   }
-  if(fi>=4690)label=(fi>=4879?'背朝地球':'翻身 '+Math.round(data.turn[fi-4686])+'°')+'　'+data.alt[fi-4690].toFixed(1)+' km';
+  if(frame>=4686){
+   const n=2*(frame-4686), angle=Math.round(data.turn[n]);
+   label=(angle===180?'背朝地球':'翻身 '+angle+'°')+'　海拔 '+data.alt[n].toFixed(1)+' km';
+  }
  }
  $('event').textContent=label;
  $('marker').style.left=(j*100/(plan.count-1))+'%';
@@ -79,7 +82,7 @@ function display(j,manual=false){
  range.value=j;range.setAttribute('aria-valuetext',mark+' '+t);
  const vr='FirstFlight_06_Review.html#frame='+fi+'&native=1&yaw='+data.head[fi][0]+'&pitch='+data.head[fi][1]+'&view=';
  $('triple').href=vr+'triple';$('free').href=vr+'vr';
- $('model').href='../05_翻身掠地/FirstFlight_05_Trajectory.html#frame='+fi+'&view='+(fi>=4590?'follow':'local');
+ $('model').href='FirstFlight_06_Trajectory.html#frame='+fi+'&view='+(fi>=4590?'follow':'local');
  if(manual&&ready)bookmark();
 }
 function bookmark(){

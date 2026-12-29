@@ -1,7 +1,6 @@
 """Compile the offline 06 viewer with a per-exposure film clock."""
 from pathlib import Path as P
-import re, json, sys, csv, base64, os, subprocess as sp
-from urllib.parse import unquote
+import re, json, sys, csv, base64, struct, math, subprocess as sp
 from fractions import Fraction as F
 draft='--test' in sys.argv
 target=P('../../../delivery/06_手部重制').resolve()
@@ -16,19 +15,55 @@ def jpg(img):
     return 'data:image/jpeg;base64,'+base64.b64encode(img.read_bytes()).decode()
 def cuts(file):return [line.split() for line in P(file).read_text().splitlines() if line.strip()]
 contact={round(float(r[0])*2):int(r[2]) for r in cuts('../pivot/work/qa/contact_live.tsv')}
+poses=list(struct.iter_unpack('<24f', P('work/path.bin').read_bytes()))
+assert len(poses)==9762 and all(q[3]==i/2 for i,q in enumerate(poses))
+
+def world(q):
+    x,y,z,f=q[:4]
+    if 1632<=f<3542:
+        z+=900  # Local ice coordinates were rebased within the shot.
+    if f>=4590:
+        radius=6371000
+        arc=z/radius
+        y,z=(radius+y)*math.cos(arc)-radius,(radius+y)*math.sin(arc)
+    return x,y,z
+
+points=list(map(world, poses))
+native=json.loads(P('work/track_speed.json').read_text())['speed']
+assert len(native)==4881
+speed=[]
+for i,v in enumerate(native):
+    # Keep the exact readings shared with the white-model timeline. Estimate
+    # the intervening exposure from its neighbours in the same location.
+    a=2*i
+    end=i+1 in (3542,3793,4050,4590,4881)
+    b=a+1 if end else a+2
+    mid=math.dist(points[a],points[b])*48000/(1001*(b-a))
+    speed.extend((round(v,3),round(mid,3)))
+
+def span(q):
+    start=1269 if q[3]<=1321 else 1321 if q[3]<=1378 else 1378
+    origin=poses[2*start]
+    return round(math.hypot(q[0]-origin[0],q[2]-origin[2]))
+
 data=dict(cut=[round(float(r[0])*2) for r in cuts('work/reel/lens.tsv')],
           grip=[round(r[4],5) for r in json.loads(P('work/studio/turn/framing.json').read_text())],
           touch=[contact.get(i+5964,0) for i in range(192)],
-          speed=[round(s,3) for s in json.loads(P('work/track_speed.json').read_text())['speed']],
+          speed=speed,
           head=[[round(float(q),3)for q in r[1:3]]for r in cuts('work/mirror04/head.tsv')])
 with P('work/quad04/frames.csv').open(encoding='utf-8-sig')as r: names,*rows=csv.reader(r)
 assert names[28]=='已跃水平位移(m)' and names[16]=='倾斜角(°)' and names[12]=='视点Y或海拔(m)'
 assert all(int(r[0])==i for i,r in enumerate(rows))
-data.update(leaps=[round(float(r[28] or 0))for r in rows[1269:1463]],
-            turn=[round(-float(r[16]),1)for r in rows[4686:]],alt=[round(float(r[12])/1000,1)for r in rows[4690:]])
-assert list(map(len,data.values()))==[960,288,192,4881,4881,194,195,191]
+data.update(leaps=[span(q) for q in poses[2*1269:2*1462+1]],
+            turn=[round(-math.degrees(q[6]),1) for q in poses[2*4686:]],
+            alt=[round(q[1]/1000,1) for q in poses[2*4686:]])
+assert list(map(len,data.values()))==[960,288,192,9762,4881,387,390,390]
+assert data['leaps'][::2]==[round(float(r[28])) for r in rows[1269:1463]]
+assert data['turn'][::2]==[round(-float(r[16]),1) for r in rows[4686:]]
+assert data['alt'][::2]==[round(float(r[12])/1000,1) for r in rows[4686:]]
+assert all(abs(float(r[17])-speed[2*i])<.001 for i,r in enumerate(rows))
 assert data['touch'][88]==12 and not any(data['touch'][:88])
-assert [data['leaps'][t-1269]for t in (1321,1378,1462)]==[200,360,801] and data['turn'][-1]==180
+assert [data['leaps'][2*(t-1269)]for t in (1321,1378,1462)]==[200,360,801] and data['turn'][-1]==180
 assert data['cut']==[i for l,k in [(960,1032),(1536,1632),(2166,2262),(2982,3078),(4590,4638),(4767,4839)] for i in range(l*2,k*2)]
 def card(f,t,v):
     return f'<a href="02_同帧对照.html#frame={f}&amp;view={v}"><figure><img alt="{t}，第 {f} 帧" src="{jpg(pictures / (str(f)+"_"+v+".jpg"))}"></figure><div class="tools"><strong>{t}</strong><span>F{f} ↗</span></div></a>'
@@ -46,6 +81,8 @@ for f in sorted(files):
             if not link.exists():link.symlink_to(parent)
         else:
             original=target/f
+            if f=='FirstFlight_06_Trajectory.html' and not original.exists():
+                original=(P('work/theater')/f).resolve()
             if not original.exists():
                 original=target.parent/'05_翻身掠地'/f.replace('_06_','_05_')
                 if not original.exists():

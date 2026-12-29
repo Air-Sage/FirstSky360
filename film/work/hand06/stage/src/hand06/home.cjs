@@ -6,7 +6,20 @@ const dir=(test?'work/site-test/':'work/qa/')+'viewer_';
  const b=await chromium.launch({channel:'chrome',headless:true,args:['--disable-background-networking','--disable-extensions']});
  const errors=[],checks=[];
  try{
-  const p=await b.newPage({viewport:{width:1480,height:974},deviceScaleFactor:1});
+  const p=await b.newPage({viewport:{width:1480,height:974},deviceScaleFactor:1,offline:true});
+  // Verify the picture actually handed to the compositor, independently
+  // of the UI clock. Check both halves of an original-frame interval.
+  const exposures=[];
+  await p.addInitScript(()=>{
+    document.addEventListener('DOMContentLoaded',()=>{
+      const video=document.getElementById('film');
+      const sample=(_,m)=>{
+        window.presented={src:video.currentSrc,time:m.mediaTime};
+        video.requestVideoFrameCallback(sample);
+      };
+      video.requestVideoFrameCallback(sample);
+    });
+  });
   p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url())});
   p.setDefaultTimeout(18000);
   const wait=()=>p.waitForFunction(()=>film.readyState>=2&&!film.seeking&&!film.error);
@@ -14,7 +27,16 @@ const dir=(test?'work/site-test/':'work/qa/')+'viewer_';
   const proof=async(label,fullPage=false)=>{await p.screenshot({path:dir+label+'.jpg',quality:90,fullPage})};
   const read=async key=>p.locator('#'+key).textContent();
   const mode=async name=>{await p.locator('[data-mode='+name+']').click();await wait();assert.equal(await p.locator('[data-mode='+name+']').getAttribute('aria-pressed'),'true')};
-  const code=async value=>{await wait();await p.waitForFunction(v=>document.getElementById('code').textContent===v,value);checks.push(value)};
+  const code=async value=>{
+    await wait();
+    await p.waitForFunction(v=>document.getElementById('code').textContent===v,value);
+    await p.waitForFunction(()=>window.presented?.src===film.currentSrc&&Math.abs(presented.time*plan.rate-pos)<.01);
+    const row=await p.evaluate(()=>({mode,pos,seconds:presented.time,code:document.getElementById('code').textContent,
+      speed:document.getElementById('speed').textContent,event:document.getElementById('event').textContent}));
+    assert.equal(row.code,value);
+    assert(!/NaN|undefined/.test(row.speed+row.event));
+    exposures.push(row);checks.push(value)
+  };
   await p.goto(url);
   await p.evaluate(async()=>{document.querySelector('video').muted=true;await Promise.all([...document.images].map(x=>x.decode()));await document.fonts.ready});
   await proof('cover',true);
@@ -39,7 +61,7 @@ const dir=(test?'work/site-test/':'work/qa/')+'viewer_';
   await p.keyboard.press('l');assert.equal(await p.locator('#loop').getAttribute('aria-pressed'),'false');
   await mode('studio');await code('#001');await p.locator('#next').click();await code('#002');
   await nav('#frame=3050&view=studio&index=144');await code('#145');await mode('smooth');await code('F3050');
-  for(const [i,end] of [[1321,'200 / 200'],[1378,'360 / 360'],[1462,'801 / 801'],[4880,'背朝地球']]){
+  for(const [i,end] of [[1321,'200 / 200'],[1321.5,'第二跳'],[1378,'360 / 360'],[1378.5,'第三跳'],[1462,'801 / 801'],[4634,'云顶松拳'],[4686,'翻身'],[4789,'90°'],[4880,'背朝地球'],[4880.5,'海拔 410.2 km']]){
    await nav('#frame='+i+'&view=smooth');await code('F'+i);assert((await read('event')).includes(end));checks.push(end)
   }
   await proof('roll');
@@ -49,6 +71,6 @@ const dir=(test?'work/site-test/':'work/qa/')+'viewer_';
    if(width===390){await nav('#frame=3026&view=contact');await code('F3026');await proof('mobile',true)}
   }
   assert(await p.locator('#error').isHidden());
-  assert(!errors.length,JSON.stringify(errors));console.log('PASS',checks.length,links.length,'links');fs.writeFileSync(dir+'checks.json',JSON.stringify({checks,errors,links},null,2))
+  assert(!errors.length,JSON.stringify(errors));console.log('PASS',checks.length,links.length,'links',exposures.length,'displayed frames');fs.writeFileSync(dir+'checks.json',JSON.stringify({checks,exposures,errors,links},null,2))
  }catch(e){console.error(errors,e);process.exitCode=1}finally{await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

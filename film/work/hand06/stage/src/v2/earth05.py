@@ -61,10 +61,11 @@ def fit(frame,row):
     px=.5+.5*ray[0]/ray[2]/math.tan(math.radians(51))
     py=.5-.5*ray[1]/ray[2]/math.tan(math.radians(34.79))
     return [k,theta,ang,ang-theta,count,math.degrees(loss),delta,contrast,px,py,diff]
-def run(mode):
+def run(mode,path=None):
     test=mode=='test'
     rate=1 if mode=='standard' else 2
-    path=dest/('FirstFlight_05_Roll_12s_8K_48fps_360.mp4' if test else 'FirstFlight_05_8K_'+('48fps_' if rate==2 else '')+'360.mp4')
+    if path is None:
+        path=dest/('FirstFlight_05_Roll_12s_8K_48fps_360.mp4' if test else 'FirstFlight_05_8K_'+('48fps_' if rate==2 else '')+'360.mp4')
     start=4719; origin=4590 if test else 0; a=q[start*2::2//rate]
     cmd=['ffmpeg','-nostdin','-v','error','-threads','4','-xerror','-hwaccel','videotoolbox','-ss','%.10f'%((start-origin-.035)*1001/24000),'-i',str(path),'-map','0:v','-an','-frames:v',str(len(a)),'-filter_threads','3','-vf',f'scale={W}:{H}:flags=area,format=gray','-fps_mode','passthrough','-f','rawvideo','pipe:1']
     items=[]

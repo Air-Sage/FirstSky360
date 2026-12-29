@@ -699,7 +699,7 @@ function focusLinks(){
  if(movie.playbackRate===.25)options.set('slow','1');
  if(useRoutes)options.set('routes','1');
  if(state.route>=0)options.set('sub',String(state.at-routes[state.route].from_frame+1));
- $('seeMap').href='../05_翻身掠地/FirstFlight_05_Trajectory.html?v='+Date.now().toString(36)+'#'+options;
+ $('seeMap').href='FirstFlight_06_Trajectory.html?v='+Date.now().toString(36)+'#'+options;
  $('seeActor').href='FirstFlight_06_Hand_Comparison_1080p.mp4';
  $('seeGuide').href='FirstFlight_06_8K_360.mp4';
 }

@@ -78,6 +78,23 @@ def check_captions(hz):
         sky(key)
 
 
+def earth(hz):
+    """Measure the last turn from the encoded Earth limb at every exposure."""
+    import earth05
+    meta = ready(hz)
+    style = 'smooth' if hz == 48 else 'standard'
+    earth05.run(style, movie(hz))
+    path = P('work/v05') / ('earth-' + style + '.json')
+    check = read(path)
+    obs = check['observations']
+    assert len(obs) == 162 * (hz // 24)
+    assert all(row[0] == 4719 + i * 24 / hz for i, row in enumerate(obs))
+    assert max(abs(row[3]) for row in obs) < 1.5
+    assert abs(obs[-1][2] - 180) < .5 and obs[-1][9] < .3
+    check['sha256'] = meta['sha256']
+    path.write_text(json.dumps(check, indent=1))
+
+
 def timing():
     import paircheck05 as pairs
     import flow05 as flow
@@ -112,7 +129,10 @@ if __name__ == '__main__':
             sky(key, True)
     elif sys.argv[1:] == ['timing']:
         timing()
+    elif sys.argv[1:] in (['earth', '24'], ['earth', '48']):
+        earth(int(sys.argv[2]))
     elif sys.argv[1:] in (['24'], ['48']):
         check_captions(int(sys.argv[1]))
+        earth(int(sys.argv[1]))
     else:
-        raise SystemExit('Choose baseline, timing, 24 or 48')
+        raise SystemExit('Choose baseline, timing, 24, 48, earth 24 or earth 48')
