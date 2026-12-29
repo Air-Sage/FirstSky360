@@ -1,0 +1,180 @@
+{
+  "scene": {
+    "assets/cloud_combined_2048.jpg": {
+      "file": "film/assets/cloud_combined_2048.jpg",
+      "bytes": 829367,
+      "sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793"
+    },
+    "assets/flight_cloud.mp4": {
+      "file": "film/assets/flight_cloud.mp4",
+      "bytes": 12791057,
+      "sha256": "4a8f9f707089f2302608c5fb91ce1dded1f5cd96669e7271c9be258014c44c32"
+    },
+    "assets/kloofendal_48d_partly_cloudy_puresky_hdri_4k.hdr": {
+      "file": "film/assets/kloofendal_48d_partly_cloudy_puresky_hdri_4k.hdr",
+      "bytes": 20674857,
+      "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88"
+    },
+    "assets/land_ocean_ice_cloud_2048.jpg": {
+      "file": "film/assets/land_ocean_ice_cloud_2048.jpg",
+      "bytes": 593729,
+      "sha256": "fb67ac030214c1891994c8f976e7f6c9cd5b0f21586aba8567250781a4fe708e"
+    },
+    "assets/photo/coast.png": {
+      "file": "film/assets/photo/coast.png",
+      "bytes": 2055604,
+      "sha256": "008d5482e93e7997c6c76c2af8e24b5082aa7e314cb5f1a5ad8ff9d5fc57ff99"
+    },
+    "assets/photo/cumulus.png": {
+      "file": "film/assets/photo/cumulus.png",
+      "bytes": 1898039,
+      "sha256": "23b849c91a67505d08cf829a410e0a2d25152c8610d94046c3ab36e79a114043"
+    },
+    "assets/photo/gorge.png": {
+      "file": "film/assets/photo/gorge.png",
+      "bytes": 2739205,
+      "sha256": "081eb049b2322c1f6c574b612720c8cb02b05c09e2583d762c10e6a028f6f076"
+    },
+    "assets/photo/polar.png": {
+      "file": "film/assets/photo/polar.png",
+      "bytes": 2012693,
+      "sha256": "8940060e26b4854e93e798dd697c846a3ebc696ea0b9836eb58d19b143ae3904"
+    },
+    "assets/photo/savanna.png": {
+      "file": "film/assets/photo/savanna.png",
+      "bytes": 2829849,
+      "sha256": "3c12a5807749e2833b9cc6ba3c7bcbde39c7ed772d1b35b7556f9e4d3cfdfb5d"
+    },
+    "assets/photo/summit.png": {
+      "file": "film/assets/photo/summit.png",
+      "bytes": 2433076,
+      "sha256": "82a6b43f082212fee7c6d1233a66281b8ae6feb006a2f63100500f8baa76c913"
+    },
+    "assets/qwantani_sunrise_puresky_hdri_4k.hdr": {
+      "file": "film/assets/qwantani_sunrise_puresky_hdri_4k.hdr",
+      "bytes": 16880600,
+      "sha256": "832faa8891cf47d5fc55dbd07cc0b6c8f0dedc2ef136a64410cf81ad0c671c99"
+    },
+    "assets/rock_face_03_Diffuse_2k.jpg": {
+      "file": "film/assets/rock_face_03_Diffuse_2k.jpg",
+      "bytes": 3814362,
+      "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+    },
+    "assets/rock_face_03_nor_gl_2k.jpg": {
+      "file": "film/assets/rock_face_03_nor_gl_2k.jpg",
+      "bytes": 4473242,
+      "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+    },
+    "assets/rocky_terrain_Diffuse_2k.jpg": {
+      "file": "film/assets/rocky_terrain_Diffuse_2k.jpg",
+      "bytes": 3287952,
+      "sha256": "b6f927896afeaf7f39fc54dbe08de6a4198ccc68e7e996eaece00e2d06f21261"
+    },
+    "assets/rocky_terrain_nor_gl_2k.jpg": {
+      "file": "film/assets/rocky_terrain_nor_gl_2k.jpg",
+      "bytes": 4149933,
+      "sha256": "72031698aa65fe0ed7caabd3ecef02ac09bb5b23e6ea262fdad7a2f53f874342"
+    },
+    "assets/rusty_metal_02_Diffuse_2k.jpg": {
+      "file": "film/assets/rusty_metal_02_Diffuse_2k.jpg",
+      "bytes": 1952454,
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a"
+    },
+    "assets/rusty_metal_02_nor_gl_2k.jpg": {
+      "file": "film/assets/rusty_metal_02_nor_gl_2k.jpg",
+      "bytes": 1307478,
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce"
+    },
+    "assets/snow_02_Diffuse_2k.jpg": {
+      "file": "film/assets/snow_02_Diffuse_2k.jpg",
+      "bytes": 1314409,
+      "sha256": "d185c2853c7e674161789db4eed1c5708d85e4f6e3dcb5698209568adf02aa98"
+    },
+    "assets/snow_02_nor_gl_2k.jpg": {
+      "file": "film/assets/snow_02_nor_gl_2k.jpg",
+      "bytes": 4761595,
+      "sha256": "288539ee33387e91035be4dc8d10da574bf6a95c8374d33b6b1dc465c6949e8f"
+    },
+    "assets/wardrobe/crest.bin": {
+      "file": "film/assets/wardrobe/crest.bin",
+      "bytes": 335096,
+      "sha256": "fe5af28326dae0c1832d19dfd72bdfc5346095ea7b14565c23528098960b330e"
+    },
+    "assets/wardrobe/hands.bin": {
+      "file": "film/work/hand06/stage/assets/wardrobe/hands.bin",
+      "bytes": 16307752,
+      "sha256": "786c4086e50bd53977f4cebc3df17328c61b8aa64d864ce2236b3aa645844edd"
+    },
+    "assets/wardrobe/opposition.bin": {
+      "file": "film/work/hand06/stage/assets/wardrobe/opposition.bin",
+      "bytes": 7916400,
+      "sha256": "9c17b0f638f533ccde504cd00b285cca983571a62730c84f8e2aaf4e16507469"
+    },
+    "assets/wardrobe/skin.bin": {
+      "file": "film/work/hand06/stage/assets/wardrobe/skin.bin",
+      "bytes": 211104,
+      "sha256": "eb6aac3f276a29785050ad8ad983a165e8a1b04131d20e19798c14e0ac25234f"
+    },
+    "assets/wasteland_clouds_puresky_hdri_4k.hdr": {
+      "file": "film/assets/wasteland_clouds_puresky_hdri_4k.hdr",
+      "bytes": 17626631,
+      "sha256": "f5076d12387720b253bb1cc9a826d10fcd1f5295041f39bfaa206475a4f8042a"
+    },
+    "assets/withered_grass_Diffuse_2k.jpg": {
+      "file": "film/assets/withered_grass_Diffuse_2k.jpg",
+      "bytes": 4632786,
+      "sha256": "0cf0fca68cbf4277199a2b9b7b3a8013357e4087247b1367f86d4a53b4fafa7e"
+    },
+    "assets/withered_grass_nor_gl_2k.jpg": {
+      "file": "film/assets/withered_grass_nor_gl_2k.jpg",
+      "bytes": 6194953,
+      "sha256": "5fd42baf06224086cb9afcb2f7a3b9f26feddd719bf1f9aed65ec49c586e7ff9"
+    },
+    "work/capidx.bin": {
+      "file": "film/work/capidx.bin",
+      "bytes": 4881,
+      "sha256": "643a52fd800ab1e4216316f07e5d0a3ab1841d2e1c9086ed3b315e5e8d121f4c"
+    },
+    "work/captions.bin": {
+      "file": "film/work/captions.bin",
+      "bytes": 5767168,
+      "sha256": "65077964f28cdb4e7e3d3229d4892a2fa0589f2d360b06de8fed83546393a342"
+    },
+    "work/path.bin": {
+      "file": "film/work/flight05/stage/work/path.bin",
+      "bytes": 937152,
+      "sha256": "6bdd295900dfdaad8974c4a8b1941f782b77ef94fcb809d099e207a71bb2a820"
+    },
+    "work/ref/0.jpg": {
+      "file": "film/work/ref/0.jpg",
+      "bytes": 196884,
+      "sha256": "5aa0e0d5eefa050985da84d67c53643b84080ef971c0db5451b1ad45c47e5731"
+    },
+    "work/ref/1070.jpg": {
+      "file": "film/work/ref/1070.jpg",
+      "bytes": 97379,
+      "sha256": "a5ff55e61c63aab9e38be15cadf196788dc4b001f7cb9ca63f478e1e6d3e900a"
+    },
+    "work/subtimes.json": {
+      "file": "film/work/subtimes.json",
+      "bytes": 223,
+      "sha256": "b0d236155cdb8bd7f193bb166829447299fc13cea2252acab590c202451efeff"
+    },
+    "work/volume.bin": {
+      "file": "film/work/volume.bin",
+      "bytes": 16384000,
+      "sha256": "663c9f3f89d005e5ea9b1cd0d37ab4a6722794eb5518c05e5e93718c214958b9"
+    },
+    "work/fist.bin": {
+      "file": "film/work/hand06/load/work/fist.bin",
+      "bytes": 158328,
+      "sha256": "3c338b307db05703cbe42386c9849cc59c2f36474ab0113c43cbf3e116840c8d"
+    }
+  },
+  "terrain": {
+    "orig0.idx": "c30d81232572288e62ef7358b714e8f1d60f0d16b84e5e31960dd3e10dacb30c",
+    "orig0.vtx": "316b13b4f082652ee8d5f7039ffb1a0737dc795c4126a5e92fde07fe56445ba6",
+    "set0.idx": "3cf30b5944d3e7915c10c184424e5c9f738441e7f39184f162bdc3f56e58d77c",
+    "set0.vtx": "a79bd525502b28e26918575ed1704ec1db8048698c1d6e5adca43aa9c92ffe86"
+  }
+}

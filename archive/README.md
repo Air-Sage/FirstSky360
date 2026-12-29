@@ -7,6 +7,7 @@
 | 标签 | 收录内容 |
 | --- | --- |
 | `hands-06` | 可编辑的手模、手部动作、对照与 8K 试看 |
+| `render-06` | 06 版全景单帧渲染需要的 34 项场景资产，不含声音 |
 | `flight-04` | 远跃与太空版，含原帧率和高帧率两部影片及配套页面 |
 | `studies-01` | 早期三跳、穿山、二次起飞和翻身试片，白模中间文件 |
 
@@ -30,6 +31,18 @@ python3 tools/releases.py restore hands-06 Contact.blend SideCamera.blend
 ```
 
 工具按清单从 GitHub 下载，校验每一段，必要时解压并拼接，最后核对完整文件的 SHA-256。若本地文件已被修改，恢复程序会保留本地内容并停止。仓库中的分段文件请通过工具恢复。文件名完整的单个 MP4、GLB 和 Blender 文件也可以从 Releases 直接下载。
+
+## 用归档资产重建一帧 360° 全景
+
+需要支持 Metal 光线追踪的 Mac、Xcode 命令行工具、FFmpeg 和 Python。验证环境使用 NumPy 2.0.2、SciPy 1.13.1、OpenCV 4.10 和 Pillow 11。首次运行时会在临时工作区重建冰原地形并比对四个几何文件的哈希，建议预留至少 2 GiB。渲染结果保存在项目的 `.recovery` 目录，同名文件会得到保护。
+
+```sh
+python3 tools/releases.py restore render-06
+python3 tools/scene06.py check
+python3 tools/scene06.py frame --frame 3026 --width 3840
+```
+
+帧号从 0 到 4880.5，单位是原片的一帧，支持半帧。改为 1582 可以检查第一次穿云，3026 对应右拳触雪。宽度 7680 输出 8K 等距柱状图。可用 `--rebuild` 强制重建地形。重复渲染时光线与三角形边界的交点可能出现少量像素差异。下载原始交付件时仍要求逐字节一致。
 
 ## 工程位置
 

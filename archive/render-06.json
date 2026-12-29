@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "repository": "Air-Sage/FirstSky360",
+  "release": "render-06",
+  "files": [
+    {
+      "path": "film/assets/cloud_combined_2048.jpg",
+      "bytes": 829367,
+      "mode": 420,
+      "sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "cloud_combined_2048.jpg",
+          "offset": 0,
+          "raw": 829367,
+          "size": 829367,
+          "sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/flight_cloud.mp4",
+      "bytes": 12791057,
+      "mode": 384,
+      "sha256": "4a8f9f707089f2302608c5fb91ce1dded1f5cd96669e7271c9be258014c44c32",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "flight_cloud.mp4",
+          "offset": 0,
+          "raw": 12791057,
+          "size": 12791057,
+          "sha256": "4a8f9f707089f2302608c5fb91ce1dded1f5cd96669e7271c9be258014c44c32"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/kloofendal_48d_partly_cloudy_puresky_hdri_4k.hdr",
+      "bytes": 20674857,
+      "mode": 420,
+      "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "kloofendal_48d_partly_cloudy_puresky_hdri_4k.hdr",
+          "offset": 0,
+          "raw": 20674857,
+          "size": 20674857,
+          "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/land_ocean_ice_cloud_2048.jpg",
+      "bytes": 593729,
+      "mode": 420,
+      "sha256": "fb67ac030214c1891994c8f976e7f6c9cd5b0f21586aba8567250781a4fe708e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "land_ocean_ice_cloud_2048.jpg",
+          "offset": 0,
+          "raw": 593729,
+          "size": 593729,
+          "sha256": "fb67ac030214c1891994c8f976e7f6c9cd5b0f21586aba8567250781a4fe708e"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/photo/coast.png",
+      "bytes": 2055604,
+      "mode": 420,
+      "sha256": "008d5482e93e7997c6c76c2af8e24b5082aa7e314cb5f1a5ad8ff9d5fc57ff99",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "coast.png",
+          "offset": 0,
+          "raw": 2055604,
+          "size": 2055604,
+          "sha256": "008d5482e93e7997c6c76c2af8e24b5082aa7e314cb5f1a5ad8ff9d5fc57ff99"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/photo/cumulus.png",
+      "bytes": 1898039,
+      "mode": 420,
+      "sha256": "23b849c91a67505d08cf829a410e0a2d25152c8610d94046c3ab36e79a114043",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "cumulus.png",
+          "offset": 0,
+          "raw": 1898039,
+          "size": 1898039,
+          "sha256": "23b849c91a67505d08cf829a410e0a2d25152c8610d94046c3ab36e79a114043"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/photo/gorge.png",
+      "bytes": 2739205,
+      "mode": 420,
+      "sha256": "081eb049b2322c1f6c574b612720c8cb02b05c09e2583d762c10e6a028f6f076",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "gorge.png",
+          "offset": 0,
+          "raw": 2739205,
+          "size": 2739205,
+          "sha256": "081eb049b2322c1f6c574b612720c8cb02b05c09e2583d762c10e6a028f6f076"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/photo/polar.png",
+      "bytes": 2012693,
+      "mode": 420,
+      "sha256": "8940060e26b4854e93e798dd697c846a3ebc696ea0b9836eb58d19b143ae3904",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "polar.png",
+          "offset": 0,
+          "raw": 2012693,
+          "size": 2012693,
+          "sha256": "8940060e26b4854e93e798dd697c846a3ebc696ea0b9836eb58d19b143ae3904"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/photo/savanna.png",
+      "bytes": 2829849,
+      "mode": 420,
+      "sha256": "3c12a5807749e2833b9cc6ba3c7bcbde39c7ed772d1b35b7556f9e4d3cfdfb5d",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "savanna.png",
+          "offset": 0,
+          "raw": 2829849,
+          "size": 2829849,
+          "sha256": "3c12a5807749e2833b9cc6ba3c7bcbde39c7ed772d1b35b7556f9e4d3cfdfb5d"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/photo/summit.png",
+      "bytes": 2433076,
+      "mode": 420,
+      "sha256": "82a6b43f082212fee7c6d1233a66281b8ae6feb006a2f63100500f8baa76c913",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "summit.png",
+          "offset": 0,
+          "raw": 2433076,
+          "size": 2433076,
+          "sha256": "82a6b43f082212fee7c6d1233a66281b8ae6feb006a2f63100500f8baa76c913"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/qwantani_sunrise_puresky_hdri_4k.hdr",
+      "bytes": 16880600,
+      "mode": 420,
+      "sha256": "832faa8891cf47d5fc55dbd07cc0b6c8f0dedc2ef136a64410cf81ad0c671c99",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "qwantani_sunrise_puresky_hdri_4k.hdr",
+          "offset": 0,
+          "raw": 16880600,
+          "size": 16880600,
+          "sha256": "832faa8891cf47d5fc55dbd07cc0b6c8f0dedc2ef136a64410cf81ad0c671c99"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/rock_face_03_Diffuse_2k.jpg",
+      "bytes": 3814362,
+      "mode": 420,
+      "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "rock_face_03_Diffuse_2k.jpg",
+          "offset": 0,
+          "raw": 3814362,
+          "size": 3814362,
+          "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/rock_face_03_nor_gl_2k.jpg",
+      "bytes": 4473242,
+      "mode": 420,
+      "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "rock_face_03_nor_gl_2k.jpg",
+          "offset": 0,
+          "raw": 4473242,
+          "size": 4473242,
+          "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/rocky_terrain_Diffuse_2k.jpg",
+      "bytes": 3287952,
+      "mode": 420,
+      "sha256": "b6f927896afeaf7f39fc54dbe08de6a4198ccc68e7e996eaece00e2d06f21261",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "rocky_terrain_Diffuse_2k.jpg",
+          "offset": 0,
+          "raw": 3287952,
+          "size": 3287952,
+          "sha256": "b6f927896afeaf7f39fc54dbe08de6a4198ccc68e7e996eaece00e2d06f21261"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/rocky_terrain_nor_gl_2k.jpg",
+      "bytes": 4149933,
+      "mode": 420,
+      "sha256": "72031698aa65fe0ed7caabd3ecef02ac09bb5b23e6ea262fdad7a2f53f874342",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "rocky_terrain_nor_gl_2k.jpg",
+          "offset": 0,
+          "raw": 4149933,
+          "size": 4149933,
+          "sha256": "72031698aa65fe0ed7caabd3ecef02ac09bb5b23e6ea262fdad7a2f53f874342"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/rusty_metal_02_Diffuse_2k.jpg",
+      "bytes": 1952454,
+      "mode": 420,
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "rusty_metal_02_Diffuse_2k.jpg",
+          "offset": 0,
+          "raw": 1952454,
+          "size": 1952454,
+          "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/rusty_metal_02_nor_gl_2k.jpg",
+      "bytes": 1307478,
+      "mode": 420,
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "rusty_metal_02_nor_gl_2k.jpg",
+          "offset": 0,
+          "raw": 1307478,
+          "size": 1307478,
+          "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/snow_02_Diffuse_2k.jpg",
+      "bytes": 1314409,
+      "mode": 420,
+      "sha256": "d185c2853c7e674161789db4eed1c5708d85e4f6e3dcb5698209568adf02aa98",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "snow_02_Diffuse_2k.jpg",
+          "offset": 0,
+          "raw": 1314409,
+          "size": 1314409,
+          "sha256": "d185c2853c7e674161789db4eed1c5708d85e4f6e3dcb5698209568adf02aa98"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/snow_02_nor_gl_2k.jpg",
+      "bytes": 4761595,
+      "mode": 420,
+      "sha256": "288539ee33387e91035be4dc8d10da574bf6a95c8374d33b6b1dc465c6949e8f",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "snow_02_nor_gl_2k.jpg",
+          "offset": 0,
+          "raw": 4761595,
+          "size": 4761595,
+          "sha256": "288539ee33387e91035be4dc8d10da574bf6a95c8374d33b6b1dc465c6949e8f"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wardrobe/crest.bin",
+      "bytes": 335096,
+      "mode": 420,
+      "sha256": "fe5af28326dae0c1832d19dfd72bdfc5346095ea7b14565c23528098960b330e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "crest.bin",
+          "offset": 0,
+          "raw": 335096,
+          "size": 335096,
+          "sha256": "fe5af28326dae0c1832d19dfd72bdfc5346095ea7b14565c23528098960b330e"
+        }
+      ]
+    },
+    {
+      "path": "film/work/hand06/stage/assets/wardrobe/hands.bin",
+      "bytes": 16307752,
+      "mode": 420,
+      "sha256": "786c4086e50bd53977f4cebc3df17328c61b8aa64d864ce2236b3aa645844edd",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "hands.bin",
+          "offset": 0,
+          "raw": 16307752,
+          "size": 16307752,
+          "sha256": "786c4086e50bd53977f4cebc3df17328c61b8aa64d864ce2236b3aa645844edd"
+        }
+      ]
+    },
+    {
+      "path": "film/work/hand06/stage/assets/wardrobe/opposition.bin",
+      "bytes": 7916400,
+      "mode": 420,
+      "sha256": "9c17b0f638f533ccde504cd00b285cca983571a62730c84f8e2aaf4e16507469",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "opposition.bin",
+          "offset": 0,
+          "raw": 7916400,
+          "size": 7916400,
+          "sha256": "9c17b0f638f533ccde504cd00b285cca983571a62730c84f8e2aaf4e16507469"
+        }
+      ]
+    },
+    {
+      "path": "film/work/hand06/stage/assets/wardrobe/skin.bin",
+      "bytes": 211104,
+      "mode": 420,
+      "sha256": "eb6aac3f276a29785050ad8ad983a165e8a1b04131d20e19798c14e0ac25234f",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "skin.bin",
+          "offset": 0,
+          "raw": 211104,
+          "size": 211104,
+          "sha256": "eb6aac3f276a29785050ad8ad983a165e8a1b04131d20e19798c14e0ac25234f"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/wasteland_clouds_puresky_hdri_4k.hdr",
+      "bytes": 17626631,
+      "mode": 420,
+      "sha256": "f5076d12387720b253bb1cc9a826d10fcd1f5295041f39bfaa206475a4f8042a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "wasteland_clouds_puresky_hdri_4k.hdr",
+          "offset": 0,
+          "raw": 17626631,
+          "size": 17626631,
+          "sha256": "f5076d12387720b253bb1cc9a826d10fcd1f5295041f39bfaa206475a4f8042a"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/withered_grass_Diffuse_2k.jpg",
+      "bytes": 4632786,
+      "mode": 420,
+      "sha256": "0cf0fca68cbf4277199a2b9b7b3a8013357e4087247b1367f86d4a53b4fafa7e",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "withered_grass_Diffuse_2k.jpg",
+          "offset": 0,
+          "raw": 4632786,
+          "size": 4632786,
+          "sha256": "0cf0fca68cbf4277199a2b9b7b3a8013357e4087247b1367f86d4a53b4fafa7e"
+        }
+      ]
+    },
+    {
+      "path": "film/assets/withered_grass_nor_gl_2k.jpg",
+      "bytes": 6194953,
+      "mode": 420,
+      "sha256": "5fd42baf06224086cb9afcb2f7a3b9f26feddd719bf1f9aed65ec49c586e7ff9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "withered_grass_nor_gl_2k.jpg",
+          "offset": 0,
+          "raw": 6194953,
+          "size": 6194953,
+          "sha256": "5fd42baf06224086cb9afcb2f7a3b9f26feddd719bf1f9aed65ec49c586e7ff9"
+        }
+      ]
+    },
+    {
+      "path": "film/work/capidx.bin",
+      "bytes": 4881,
+      "mode": 420,
+      "sha256": "643a52fd800ab1e4216316f07e5d0a3ab1841d2e1c9086ed3b315e5e8d121f4c",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "capidx.bin",
+          "offset": 0,
+          "raw": 4881,
+          "size": 4881,
+          "sha256": "643a52fd800ab1e4216316f07e5d0a3ab1841d2e1c9086ed3b315e5e8d121f4c"
+        }
+      ]
+    },
+    {
+      "path": "film/work/captions.bin",
+      "bytes": 5767168,
+      "mode": 420,
+      "sha256": "65077964f28cdb4e7e3d3229d4892a2fa0589f2d360b06de8fed83546393a342",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "captions.bin",
+          "offset": 0,
+          "raw": 5767168,
+          "size": 5767168,
+          "sha256": "65077964f28cdb4e7e3d3229d4892a2fa0589f2d360b06de8fed83546393a342"
+        }
+      ]
+    },
+    {
+      "path": "film/work/flight05/stage/work/path.bin",
+      "bytes": 937152,
+      "mode": 420,
+      "sha256": "6bdd295900dfdaad8974c4a8b1941f782b77ef94fcb809d099e207a71bb2a820",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "path.bin",
+          "offset": 0,
+          "raw": 937152,
+          "size": 937152,
+          "sha256": "6bdd295900dfdaad8974c4a8b1941f782b77ef94fcb809d099e207a71bb2a820"
+        }
+      ]
+    },
+    {
+      "path": "film/work/ref/0.jpg",
+      "bytes": 196884,
+      "mode": 420,
+      "sha256": "5aa0e0d5eefa050985da84d67c53643b84080ef971c0db5451b1ad45c47e5731",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "0.jpg",
+          "offset": 0,
+          "raw": 196884,
+          "size": 196884,
+          "sha256": "5aa0e0d5eefa050985da84d67c53643b84080ef971c0db5451b1ad45c47e5731"
+        }
+      ]
+    },
+    {
+      "path": "film/work/ref/1070.jpg",
+      "bytes": 97379,
+      "mode": 420,
+      "sha256": "a5ff55e61c63aab9e38be15cadf196788dc4b001f7cb9ca63f478e1e6d3e900a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "1070.jpg",
+          "offset": 0,
+          "raw": 97379,
+          "size": 97379,
+          "sha256": "a5ff55e61c63aab9e38be15cadf196788dc4b001f7cb9ca63f478e1e6d3e900a"
+        }
+      ]
+    },
+    {
+      "path": "film/work/subtimes.json",
+      "bytes": 223,
+      "mode": 420,
+      "sha256": "b0d236155cdb8bd7f193bb166829447299fc13cea2252acab590c202451efeff",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "subtimes.json",
+          "offset": 0,
+          "raw": 223,
+          "size": 223,
+          "sha256": "b0d236155cdb8bd7f193bb166829447299fc13cea2252acab590c202451efeff"
+        }
+      ]
+    },
+    {
+      "path": "film/work/volume.bin",
+      "bytes": 16384000,
+      "mode": 420,
+      "sha256": "663c9f3f89d005e5ea9b1cd0d37ab4a6722794eb5518c05e5e93718c214958b9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "volume.bin",
+          "offset": 0,
+          "raw": 16384000,
+          "size": 16384000,
+          "sha256": "663c9f3f89d005e5ea9b1cd0d37ab4a6722794eb5518c05e5e93718c214958b9"
+        }
+      ]
+    },
+    {
+      "path": "film/work/hand06/load/work/fist.bin",
+      "bytes": 158328,
+      "mode": 420,
+      "sha256": "3c338b307db05703cbe42386c9849cc59c2f36474ab0113c43cbf3e116840c8d",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "fist.bin",
+          "offset": 0,
+          "raw": 158328,
+          "size": 158328,
+          "sha256": "3c338b307db05703cbe42386c9849cc59c2f36474ab0113c43cbf3e116840c8d"
+        }
+      ]
+    }
+  ]
+}

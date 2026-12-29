@@ -149,10 +149,16 @@ def transmit(tag,e,q):
             msg=attempt.stderr.decode(errors='ignore')
             log(name,'upload status',re.findall(r'HTTP [0-9]+|timed out|timeout|EOF|reset by peer|already exists|connection refused',msg)[:2])
     return remotes(tag).get(name)
+def placeholders(tag):
+    file=db/'placeholders.json'
+    return json.loads(file.read_text()) if file.exists() and tag=='flight-04' else {}
 def mirror(tag,items,op,jobs):
     base.mkdir(parents=True,exist_ok=True)
     private()
     assets=remotes(tag)
+    replaceable=placeholders(tag)
+    def placeholder(p):
+        return str(p) in replaceable and p.is_file() and sha(p)==replaceable[str(p)]
     def handle(pair):
         e,q=pair;nm=q['name']
         a=assets.get(nm)
@@ -168,7 +174,7 @@ def mirror(tag,items,op,jobs):
         if signed(tag,q,a) and op!='reread':return
         raw=decoded(e,q,a)
         path=checkpath(e['path'])
-        if path.is_file():
+        if path.is_file() and not placeholder(path):
             with path.open('rb')as z:z.seek(q['offset']);require(z.read(q['raw'])==raw,'Bytes differ '+nm)
         remember(tag,q,a);log('readback OK',nm,round(q['size']/M,2),'MiB')
     pairs=[(e,q)for e in items for q in e['parts']]
@@ -181,12 +187,11 @@ def mirror(tag,items,op,jobs):
     require(not err,err[:3])
     for e in items:
         path=checkpath(e['path'])
-        if path.is_file():require(sha(path)==e['sha256'],path)
+        if path.is_file() and not placeholder(path):require(sha(path)==e['sha256'],path)
     log(tag,op,'complete',len(pairs),'assets')
 def restore(tag,entries,target=ROOT):
     private();assets=remotes(tag)
-    file=db/'placeholders.json'
-    replaceable=json.loads(file.read_text()) if file.exists() and tag=='flight-04' else {}
+    replaceable=placeholders(tag)
     # Restore media first. A partially restored edition keeps its archive page.
     for e in sorted(entries,key=lambda e: (e['path']in replaceable, '00_初次飞行' in e['path'])):
         f=checkpath(e['path'])
