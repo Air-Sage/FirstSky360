@@ -97,7 +97,7 @@ def remap(original, names):
     title, _, text = body.partition("\n")
     intro = (
         "> **04 版已归档。** [返回 04 首页](" + HOME + ")　[查看 11 张轨迹图](" + HOME +
-        "#image=1)　[GitHub 私有归档](" + RELEASE + ")\n>\n"
+        "#image=1)　[GitHub 归档](" + RELEASE + ")\n>\n"
         "> 白模轨迹台和逐帧表可直接打开。下文中的成片、观影页和复制工具链接指向"
         "[恢复说明](" + HOME + "#restore)。恢复原版后，即可按文中说明播放和操作。\n"
     )
@@ -441,7 +441,7 @@ td:first-child{white-space:nowrap}
    <section id="restore" class="restore">
     <div class="line">
      <h2>恢复 04 完整版</h2>
-     <a href="@@RELEASE@@" id="release" rel="noopener noreferrer" target="_blank">GitHub 私有归档<svg aria-hidden="true"><use href="#out"/></svg></a>
+     <a href="@@RELEASE@@" id="release" rel="noopener noreferrer" target="_blank">GitHub 归档<svg aria-hidden="true"><use href="#out"/></svg></a>
     </div>
     <p>8K 成片、三屏联播和 PICO 复制工具已归档。用有权限的账号登录 GitHub CLI，在项目根目录运行此命令。</p>
     <div class="inbox">

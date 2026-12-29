@@ -92,7 +92,11 @@ def build(hz,seq):
         a,b=groups[k]; p=take(k,hz)
         if not p.exists():
             assert not p.with_suffix('.writing.mp4').exists()
-            assert shutil.disk_usage(cache).free>2350*1024**2
+            # Check one independently decodable segment at a time. The encoder
+            # also monitors disk space continuously as it receives frames.
+            forecast=(b-a)*1001/24000*(48 if hz==48 else 70)*125000
+            if shutil.disk_usage(cache).free<1850*1024**2+forecast:
+                raise OSError(f'Insufficient space before {k}. Finished takes are resumable.')
             log('start',k,a,b,hz,'fps')
             args=['--double','--bitrate','44','--peak','47'] if hz==48 else ['--bitrate','60','--peak','69']
             folder=pressure.load if weighted(k) else P.cwd()

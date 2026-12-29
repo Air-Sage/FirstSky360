@@ -1,6 +1,6 @@
 # 初次飞行的版本归档
 
-代码在主分支。大型影片、Blender 工程和独立观影页存放在这个私有仓库的 [Releases](https://github.com/Air-Sage/FirstSky360/releases) 中。仓库不包含下载的整部电影、设备凭据或登录会话。
+代码在主分支。大型影片、Blender 工程和独立观影页存放在本仓库的 [Releases](https://github.com/Air-Sage/FirstSky360/releases) 中。仓库不包含下载的整部电影、设备凭据或登录会话。
 
 每个版本的清单记录相对路径、文件大小与 SHA-256。恢复时请保持原目录结构。移动触雪跟拍工程时，需将同版的 `FirstFlight_06_Contact.blend` 与 `FirstFlight_06_SideCamera.blend` 放在一起。
 
@@ -12,11 +12,11 @@
 | `legacy-03` | 早期观影页、试飞节选、全景与穿山、人物跟拍、轨迹台和 PICO 校准片 |
 | `studies-01` | 早期三跳、穿山、二次起飞和翻身试片，白模中间文件 |
 
-涉及影片的资料仅用于个人项目的私有存档。完整原始素材与本地草稿请分开管理。
+影片节选用于个人学习和制作对照。原片与第三方素材的权利归各自的权利人所有。
 
 ## 恢复文件
 
-在 Mac 上双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或从项目根目录运行以下命令。需要 GitHub CLI 已经登录，并且当前账号有私有仓库的读取权限。使用其他电脑时，先克隆仓库以获得恢复脚本与清单。
+在 Mac 上双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或从项目根目录运行以下命令。公开文件可通过系统自带的 curl 下载，登录 GitHub CLI 后也可使用账号访问。使用其他电脑时，先克隆仓库以获得恢复脚本与清单。
 
 ```sh
 python3 tools/releases.py list hands-06
@@ -51,7 +51,7 @@ python3 tools/scene06.py frame --frame 3026 --width 3840
 ## 实际核验
 
 - [第 3026 帧全景参考](qa/isolated-3026.png) · [独立重建记录](qa/isolated-3026.json)。以 1536 × 768、每像素两次采样渲染。用 GitHub 读回的摘要核实 34 项本地输入后，将它们复制到独立工作区。重新生成地形、编译并渲染，这次生成的 PNG 与对照文件哈希相同。
-- [早期试片恢复记录](qa/restore-study.json)。清理本地文件后，重新从私有仓库恢复过一条三跳试片。
+- [早期试片恢复记录](qa/restore-study.json)。清理本地文件后，重新从 GitHub 恢复过一条三跳试片。
 - [手部拓扑](../film/work/hand06/stage/work/hand/close/qa.json) · [触雪姿态](../film/work/hand06/pivot/work/qa/contact_blend.json) · [侧面机位](../film/work/hand06/stage/work/qa/sidecamera.json) · [GLB 验证](../film/work/hand06/stage/work/qa/portable.json)。手部是依据电影画面拟合的模型，未使用演员扫描数据。
 
 ## 工程位置

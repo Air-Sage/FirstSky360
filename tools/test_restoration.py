@@ -15,7 +15,7 @@ class Recovery(unittest.TestCase):
         self.dest=Path(root).resolve()
         self.tag='flight-04'
         self.files={};self.payload={};self.known={}
-        stack.enter_context(patch.object(r,'private',lambda:None))
+        stack.enter_context(patch.object(r,'check_repository',lambda:None))
         stack.enter_context(patch.object(r,'remotes',lambda tag:self.files))
         stack.enter_context(patch.object(r,'download',lambda a,q:self.payload[q['name']]))
         stack.enter_context(patch.object(r,'placeholders',lambda tag:self.known))

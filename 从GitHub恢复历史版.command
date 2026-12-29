@@ -9,15 +9,11 @@ if [[ "${1:-}" == --check ]]; then
   print -r -- "已核对本地版本清单。"
   exit 0
 fi
-if ! command -v gh >/dev/null 2>&1 || ! gh auth status --active >/dev/null 2>&1; then
-  print -r -- "请先安装 GitHub CLI 并使用有私有仓库访问权的账号运行 gh auth login。"
-  exit 1
-fi
 if [[ $# -gt 0 ]];then
   exec /usr/bin/python3 -Bu tools/releases.py restore "$@"
 fi
 print -r -- "
-    初次飞行   /   从私有仓库恢复
+    初次飞行   /   从 GitHub 恢复
 
     1   04 远跃与太空
     2   早期动作试片与白模

@@ -2,7 +2,7 @@
 
 《钢铁之躯》试飞片段的第一人称全景重建。正片长 3 分 23.578 秒，英语原声、简体中文字幕。可以跟着原片的动作节奏，在座舱、冰原和云层间自由转头。
 
-[下载 20 秒手部对照](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Hand_Comparison_1080p.mp4)　·　[在 PICO 上试看 8K 全景](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Hand_20s_8K_48fps_360.mp4)　·　[所有版本](https://github.com/Air-Sage/FirstSky360/releases)
+[下载 20 秒手部对照](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Hand_Comparison_1080p.mp4)　·　[拳峰触雪慢放](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Contact_Slow_1080p.mp4)　·　[在 PICO 上试看 8K 全景](https://github.com/Air-Sage/FirstSky360/releases/download/hands-06/FirstFlight_06_Hand_20s_8K_48fps_360.mp4)　·　[所有版本](https://github.com/Air-Sage/FirstSky360/releases)
 
 ![第 1582 帧的右手特写、电影参考与头显视角](flight-06.jpg)
 
@@ -20,7 +20,7 @@
 
 ## 存档与恢复
 
-代码、说明和离线页面保存在主分支。影片及大文件按版本保存在 [私有 Releases](https://github.com/Air-Sage/FirstSky360/releases)。请从主分支克隆工程，使用有权限的 GitHub CLI 账号登录。双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或在项目根目录运行命令。
+代码、说明和离线页面保存在主分支。影片及大文件按版本保存在 [GitHub Releases](https://github.com/Air-Sage/FirstSky360/releases)。克隆主分支后即可恢复公开文件。双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或在项目根目录运行命令。
 
 ```sh
 python3 tools/releases.py restore hands-06 Hand.blend Hand.glb

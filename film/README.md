@@ -3,11 +3,11 @@
 <!-- 初次飞行06 BEGIN -->
 ## 06 手部重制
 
-[20 秒动作对照](delivery/06_手部重制/FirstFlight_06_Hand_Comparison_1080p.mp4)　[8K 全景试看](delivery/06_手部重制/FirstFlight_06_Hand_20s_8K_48fps_360.mp4)　[查看手模](delivery/06_手部重制/01_手部动作.html)　[同帧比较](delivery/06_手部重制/02_同帧对照.html)　[建模与调研记录](delivery/06_手部重制/03_手部建模记录.html)
+[20 秒动作对照](delivery/06_手部重制/FirstFlight_06_Hand_Comparison_1080p.mp4)　[8 秒触雪慢放](delivery/06_手部重制/FirstFlight_06_Contact_Slow_1080p.mp4)　[8K 全景试看](delivery/06_手部重制/FirstFlight_06_Hand_20s_8K_48fps_360.mp4)　[查看手模](delivery/06_手部重制/01_手部动作.html)　[同帧比较](delivery/06_手部重制/02_同帧对照.html)　[建模与调研记录](delivery/06_手部重制/03_手部建模记录.html)
 
 用 8K 试看在头显中环顾。桌面对照同时显示右手特写、原片和模拟头显。手模页支持拖动旋转，按 W 看白模，按 C 切换版本。
 
-[私有仓库与恢复说明](../archive/README.md)　[从 GitHub 恢复旧版](../从GitHub恢复历史版.command)　[制作流程与平台化评估](../docs/电影转第一人称VR视频_制作流程与平台化评估.docx)
+[GitHub 归档与恢复说明](../archive/README.md)　[从 GitHub 恢复旧版](../从GitHub恢复历史版.command)　[制作流程与平台化评估](../docs/电影转第一人称VR视频_制作流程与平台化评估.docx)
 
 <!-- 初次飞行06 END -->
 

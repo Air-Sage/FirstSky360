@@ -1,4 +1,4 @@
-"""Back up and restore hand-picked film project files from private GitHub Releases.
+"""Back up and restore hand-picked film project files from GitHub Releases.
 
 Use python3 tools/releases.py list TAG to list files, or
     python3 tools/releases.py restore TAG [path-fragment]
@@ -15,6 +15,7 @@ lock=threading.RLock()
 base=P('.git/transfer')
 if not (P('.git').is_dir()):base=P('.recovery')
 db=P('archive')
+public_read=False
 def log(*v):
     with lock:print(time.strftime('%m-%d %H:%M:%S'),*v,flush=True)
 def require(ok,msg):
@@ -38,15 +39,29 @@ def save(p,data):
     with tmp.open('w',encoding='utf8')as w:
         json.dump(data,w,ensure_ascii=False,indent=2);w.write('\n');w.flush();os.fsync(w.fileno())
     tmp.replace(p)
+def fetch(url,limit,timeout):
+    # Use only a GitHub asset URL or the repository metadata endpoint supplied
+    # by this tool. Never send credentials through the anonymous path.
+    return sp.run(['curl','-q','-fLsS','--proto','=https','--proto-redir','=https',
+        '--connect-timeout','18','--max-time',str(timeout),'--max-filesize',str(limit),
+        url],stdout=sp.PIPE,stderr=sp.PIPE,timeout=timeout+5)
 def api(s=''):
     for n in range(6):
-        r=sp.run(['gh','api','repos/'+repo+s],stdout=sp.PIPE,stderr=sp.PIPE)
+        try:
+            if public_read:r=fetch('https://api.github.com/repos/'+repo+s,12*M,60)
+            else:r=sp.run(['gh','api','repos/'+repo+s],stdout=sp.PIPE,stderr=sp.PIPE,timeout=90)
+        except sp.TimeoutExpired:
+            if n==5:raise RuntimeError('GitHub API timed out')
+            continue
         if r.returncode==0:return json.loads(r.stdout)
         if n==5:raise RuntimeError('GitHub API unavailable for '+s.split('?')[0]+'. Check gh auth status.')
         time.sleep(1+n*3)
-def private():
+def check_repository(write=False):
     r=api()
-    require(r.get('private') and r.get('full_name')==repo, 'A private project repository is required')
+    require(r.get('full_name')==repo and r.get('visibility') in ('public','private'), 'Unexpected GitHub repository')
+    if write:
+        require(r.get('permissions',{}).get('push') and not r.get('archived'), 'No write access to '+repo)
+    return r
 def tags(tag):
     require(re.fullmatch(r'[A-Za-z0-9_.-]+',tag) and not tag.startswith('.'),tag)
     return db/(tag+'.json')
@@ -111,7 +126,12 @@ def check(q,a):
 def download(a,q):
     for n in range(5):
         try:
-            x=sp.run(['gh','api','repos/'+repo+'/releases/assets/'+str(a['id']),'-H','Accept: application/octet-stream'],stdout=sp.PIPE,stderr=sp.PIPE,timeout=900)
+            if public_read:
+                url=a['browser_download_url']
+                require(re.fullmatch('https://github[.]com/'+re.escape(repo)+'/releases/download/[A-Za-z0-9_.-]+/'+re.escape(q['name']),url),'Unexpected asset host or filename')
+                x=fetch(url,q['size'],900)
+            else:
+                x=sp.run(['gh','api','repos/'+repo+'/releases/assets/'+str(a['id']),'-H','Accept: application/octet-stream'],stdout=sp.PIPE,stderr=sp.PIPE,timeout=900)
         except sp.TimeoutExpired:continue
         if x.returncode==0 and len(x.stdout)==q['size'] and dig(x.stdout)==q['sha256']:return x.stdout
         if n<4:time.sleep(3+7*n)
@@ -154,7 +174,7 @@ def placeholders(tag):
     return json.loads(file.read_text()) if file.exists() and tag=='flight-04' else {}
 def mirror(tag,items,op,jobs):
     base.mkdir(parents=True,exist_ok=True)
-    private()
+    check_repository(write=op=='upload')
     assets=remotes(tag)
     replaceable=placeholders(tag)
     def placeholder(p):
@@ -219,7 +239,7 @@ def plan(tag,entries,target=ROOT):
 def restore(tag,entries,target=ROOT):
     incoming,free=plan(tag,entries,target)
     if incoming:require(free>incoming+256*M,'空间不足，可在版本标签后加文件名，仅恢复选中的文件。')
-    private();assets=remotes(tag)
+    check_repository();assets=remotes(tag)
     for e in entries:
         for q in e['parts']:
             a=assets.get(q['name'])
@@ -271,7 +291,12 @@ if __name__=='__main__':
     p.add_argument('-j','--jobs',type=int,default=2)
     p.add_argument('--block',type=int,default=48)
     p.add_argument('--single',action='store_true')
+    p.add_argument('--anonymous',action='store_true',help='Restore public assets using curl without a GitHub login')
     a=p.parse_args()
+    if a.anonymous and a.action!='restore':p.error('--anonymous applies to restore only')
+    if a.action=='restore':
+        public_read=(a.anonymous or not shutil.which('gh') or
+            sp.run(['gh','auth','status','--active'],stdout=sp.DEVNULL,stderr=sp.DEVNULL).returncode!=0)
     require(1<=a.jobs<=6 and 1<=a.block<=256,'Invalid transfer settings')
     if a.action=='index':invent(a.tag,a.files,a.block*M,a.single)
     else:
