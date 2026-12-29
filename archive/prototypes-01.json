@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "repository": "Air-Sage/FirstSky360",
+  "release": "prototypes-01",
+  "files": [
+    {
+      "path": "archive/prototypes/FirstSky-01-camera.zip",
+      "bytes": 1210617,
+      "mode": 420,
+      "sha256": "ef1340ab0cc5a33f2e941987036b9db8af9c448c87085035f20fbb840dac15c2",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstSky-01-camera.zip",
+          "offset": 0,
+          "raw": 1210617,
+          "size": 1210617,
+          "sha256": "ef1340ab0cc5a33f2e941987036b9db8af9c448c87085035f20fbb840dac15c2"
+        }
+      ]
+    },
+    {
+      "path": "archive/prototypes/FirstSky-02-motion.zip",
+      "bytes": 7528790,
+      "mode": 420,
+      "sha256": "edaf7c329acc49e1b712222b475b69cf5bdc061573ace7b9c3e42087eb1006fe",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstSky-02-motion.zip",
+          "offset": 0,
+          "raw": 7528790,
+          "size": 7528790,
+          "sha256": "edaf7c329acc49e1b712222b475b69cf5bdc061573ace7b9c3e42087eb1006fe"
+        }
+      ]
+    },
+    {
+      "path": "archive/prototypes/FirstSky-03-environment.zip",
+      "bytes": 419278,
+      "mode": 420,
+      "sha256": "65adafc438514d8ed05e19ccb97f5bc8a481f04058de67ce91d3ad5b607041f9",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstSky-03-environment.zip",
+          "offset": 0,
+          "raw": 419278,
+          "size": 419278,
+          "sha256": "65adafc438514d8ed05e19ccb97f5bc8a481f04058de67ce91d3ad5b607041f9"
+        }
+      ]
+    },
+    {
+      "path": "archive/prototypes/FirstSky-04-costume.zip",
+      "bytes": 3134356,
+      "mode": 420,
+      "sha256": "908db0f6342562636cb10aaab99005fb4f31610cf372d8dac08fca7fc83fdf80",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstSky-04-costume.zip",
+          "offset": 0,
+          "raw": 3134356,
+          "size": 3134356,
+          "sha256": "908db0f6342562636cb10aaab99005fb4f31610cf372d8dac08fca7fc83fdf80"
+        }
+      ]
+    }
+  ]
+}
