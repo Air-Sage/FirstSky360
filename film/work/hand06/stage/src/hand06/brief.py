@@ -21,7 +21,7 @@ for k,first in [(1,2107),(0,2233)]:
     checks=reach[(reach[:,1]==k)&(reach[:,0]>=first)&(reach[:,0]<=2257),3:8]
     assert len(checks)==(2257-first)*2+1 and (np.abs(checks)<1).all()
 fs=[3013,3026,3036,3050]
-texts=['四指开始收拢','拳峰触雪','拇指弯下','握紧蓄力']
+texts=['四指开始收拢','拳峰触雪','拇指内收','握紧蓄力']
 desc=['手背与甲床','半握时的指缝','握紧时高低不同的拳峰','收拢后的虎口','展开的掌纹和指腹','拳峰正面']
 studio=[]
 for i,(_key,key)in enumerate(poses):
@@ -43,8 +43,8 @@ slow='FirstFlight_06_Contact_Slow_1080p.mp4'
 if (dest/slow).is_file():
     spec=json.loads(P('work/contact/motion.json').read_text())
     assert spec['approved'] and digest(dest/slow)==spec['sha256'] and spec['scene']==digest(dest/'FirstFlight_06_Contact.blend')
-    parts=''.join(f'<button type="button" data-land="{f}">{txt} <span>F{f}</span></button>' for f,txt in zip([3013,3026,3036,3043],['收指','触雪','压实','扣合']))
-    side=f'''<section class="section" id="contact"><div><div class="kicker">侧面对照</div><h2>拳峰如何承重</h2><p>左边截取电影画面，右边用第一视角影片里的手和护腕，从侧面补拍。两边都放慢到原速的一半。</p><p class="aside">左边每个原片画面保持两帧。右边按高帧率重算每半帧的手势，摄影机、灯光、雪粒和碎石为对照单独布置。</p><div class="marks">{parts}</div></div><figure class="land"><video preload="metadata" muted controls playsinline loop poster="{poster(dest/slow,3.68)}" src="{slow}" aria-label="右拳触雪半速回放" id="side"></video><figcaption><button class="rate" aria-pressed="true" data-speed="1">半速</button><button class="rate" aria-pressed="false" data-speed="2">原速</button><a href="{slow}">单独播放 ↗</a></figcaption></figure></section>'''
+    parts=''.join(f'<button type="button" data-land="{f}">{txt} <span>F{f}</span></button>' for f,txt in zip([3013,3026,3036,3043],['收指','触雪','拇指内收','扣合']))
+    side=f'''<section class="section" id="contact"><div><div class="kicker">侧面对照</div><h2>拳峰如何承重</h2><p>左边截取电影画面，右边用第一视角影片里的手和护腕，从侧面补拍。可用下方按钮切换半速和原速。</p><p class="aside">左边每个原片画面保持两帧。右边按高帧率重算每半帧的手势，摄影机、灯光、雪粒和碎石为对照单独布置。</p><div class="marks">{parts}</div></div><figure class="land"><video preload="metadata" muted controls playsinline loop poster="{poster(dest/slow,3.68)}" src="{slow}" aria-label="右拳触雪半速回放" id="side"></video><figcaption><button class="rate" aria-pressed="true" data-speed="1">半速</button><button class="rate" aria-pressed="false" data-speed="2">原速</button><a href="{slow}">单独播放 ↗</a></figcaption><p class="aside" aria-live="polite" id="actualSpeed"></p></figure></section>'''
     s=s.replace('%%SIDE%%',side)
 else:
     s=s.replace('%%SIDE%%','')

@@ -60,7 +60,12 @@ const side=document.getElementById('side');
 if(side){
  const speedButtons=[...document.querySelectorAll('[data-speed]')];
  speedButtons.forEach(b=>b.onclick=()=>{side.playbackRate=Number(b.dataset.speed);side.play().catch(()=>{})});
- side.onratechange=()=>speedButtons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.speed)===side.playbackRate)));
+ const speedHint=document.getElementById('actualSpeed');
+ side.onratechange=()=>{
+  speedButtons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.speed)===side.playbackRate)));
+  speedHint.textContent='当前为原片的 '+(side.playbackRate/2).toFixed(2)+'× 速度。画面中的 0.50× 表示默认慢放速度。';
+ };
+ side.onratechange();
  for(const b of document.querySelectorAll('[data-land]'))b.onclick=()=>{side.pause();side.currentTime=((+b.dataset.land-2982)*2+.08)*1001/24000};
 }
 </script></body></html>

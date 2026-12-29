@@ -8,7 +8,7 @@ const plans={
  pov:{src:'FirstFlight_06_PICO_Preview_1080p.mp4',rate:fps,count:4881,step:1,chapters:all},
  quad:{src:'FirstFlight_06_Quad_4K.mp4',rate:fps,count:4881,step:1,chapters:all},
  reel:{src:'FirstFlight_06_Hand_Comparison_1080p.mp4',rate:fps*2,count:960,step:2,chapters:[[0,'张掌与握拳'],[144,'双拳向前'],[336,'手掌撑冰'],[528,'右拳触雪'],[720,'高空松手'],[816,'翻身掠地']],title:'手部动作'},
- contact:{src:'FirstFlight_06_Contact_Slow_1080p.mp4',rate:fps,count:192,step:2,chapters:[[0,'右手下落'],[62,'四指收拢'],[88,'拳峰触雪'],[108,'手腕转动'],[122,'拇指扣合'],[136,'握紧蓄力']],title:'侧面慢放'},
+ contact:{src:'FirstFlight_06_Contact_Slow_1080p.mp4',rate:fps,count:192,step:2,chapters:[[0,'右手下落'],[62,'四指收拢'],[88,'拳峰触雪'],[108,'拇指内收'],[122,'拇指扣合'],[136,'握紧蓄力']],title:'侧面慢放'},
  studio:{src:'FirstFlight_06_Hand_Studio.mp4',rate:24,count:288,step:1,chapters:[[0,'手背'],[56,'四指弯曲'],[103,'握紧'],[145,'虎口与指甲'],[194,'舒展'],[243,'掌心']],title:'摄影棚环拍'}
 };
 const cut=data.cut, clamp=(x,a,b)=>Math.min(b,Math.max(a,x)), sl=(v,max)=>Math.floor(clamp(v,0,max)),where=(a,x)=>a.reduce((p,[k],j)=>x>=k?j:p,0);

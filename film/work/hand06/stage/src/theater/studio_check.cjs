@@ -164,8 +164,8 @@ const errors=[];
   await verify(2252);
   await p.click('#keys');
   const actor=new URL(await p.locator('#seeActor').evaluate(a=>a.href));
-  assert(actor.pathname.endsWith('FirstFlight_04_vs_05_Roll.mp4')&&!actor.hash);
-  assert((await p.locator('#seeGuide').evaluate(a=>a.href)).endsWith('FirstFlight_05_8K_360.mp4'));
+  assert(actor.pathname.endsWith('FirstFlight_06_Hand_Comparison_1080p.mp4')&&!actor.hash);
+  assert((await p.locator('#seeGuide').evaluate(a=>a.href)).endsWith('FirstFlight_06_8K_360.mp4'));
   await p.click('#closeHelp');
   for(const [f,view] of [[1976,''],[1977,'climb&'],[2364,'climb&'],[2365,''],[2975,'fist&'],[3040,'fist&'],[3233,'fist&'],[3234,'']]){
    await p.evaluate(n=>location.hash='frame=F'+n,f);

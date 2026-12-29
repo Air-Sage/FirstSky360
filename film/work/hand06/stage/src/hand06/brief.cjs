@@ -24,9 +24,11 @@ const file=path.resolve('../../../delivery/06_手部重制/03_手部建模记录
     const btn=p.locator('[data-speed="'+value+'"]');
     await btn.click();
     await p.waitForFunction(v=>{const film=document.getElementById('side');return film.playbackRate===v&&!film.paused&&document.querySelector('[data-speed="'+v+'"]').getAttribute('aria-pressed')==='true'},value);
+    assert((await p.locator('#actualSpeed').innerText()).includes((value/2).toFixed(2)+'×'));
     checks.push('rate '+value);
    }
    for(const t of [3013,3026,3036,3043]){
+    if(t===3036)assert((await p.locator('[data-land="3036"]').innerText()).includes('拇指内收'));
     await p.locator('[data-land="'+t+'"]').click();
     await p.waitForFunction(t=>{const v=document.getElementById('side');return v.paused&&!v.seeking&&Math.floor(v.currentTime*24000/1001)===(t-2982)*2},t);
     if(t===3026)await p.screenshot({path:'work/qa/note_side.jpg',quality:91});
