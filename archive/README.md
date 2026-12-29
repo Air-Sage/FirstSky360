@@ -43,6 +43,29 @@ python3 tools/releases.py restore flight-04 FirstFlight_04_Trajectory.html First
 
 工具按清单从 GitHub 下载，校验每一段，必要时解压并拼接，最后核对完整文件的 SHA-256。若本地文件已被修改，恢复程序会保留本地内容并停止。仓库中的分段文件请通过工具恢复。文件名完整的单个 MP4、GLB 和 Blender 文件也可以从 Releases 直接下载。
 
+### 06 观影和对照
+
+克隆主分支后，Mac 用户可在恢复菜单选择 **9**，或执行 `./从GitHub恢复历史版.command --viewer`。它会下载 06 文件、同帧对照用的电影节选以及 05 的轨迹和云层对照。也可分别执行以下三条命令。以 05 轨迹页为起点查看旧版三屏联播时，需另外恢复完整的 `flight-05`。
+
+```sh
+python3 tools/releases.py restore legacy-03 FirstFlight_1080p_EN_ZH.mp4
+python3 tools/releases.py restore flight-05 FirstFlight_05_Trajectory.html FirstFlight_05_Frames.csv 05_云层修复对照.html
+python3 tools/releases.py restore hands-06
+```
+
+### 历史剪辑工程
+
+只看成片可跳过本步。要接着编辑 04、05 初版或重跑 06 的帧率校验，先恢复相应版本，再按 [工作路径清单](links.json)补回原有的硬链接。04 有 3 条，05 初版有 5 条，其中两条供 06 用作原始时轴参照。可在标签后指定单个影片名。
+
+```sh
+python3 tools/releases.py restore flight-04
+python3 tools/releases.py links flight-04
+python3 tools/releases.py restore flight-05-original
+python3 tools/releases.py links flight-05-original
+```
+
+工作路径与已恢复的影片共享磁盘内容，修改前请另存副本。工具只在同一文件系统中创建缺失的硬链接，开始前先检查所有源文件和目的地。已有文件会保留，遇到内容不符或符号链接时会停止。
+
 ## 从手部网格重新制作 Blender 与 GLB
 
 仓库内含一份 [CC0 手部网格](../film/work/hand06/stage/work/model/hand1.npz)和[护腕几何](../film/work/hand06/stage/work/studio/sleeve.bin)。原始网格取自 [Blender Studio 的 Human Base Meshes](https://www.blender.org/download/demo-files/) 中 Dan Ulrich 制作的 Hand - Realistic。保留了[素材包说明](../film/work/hand06/stage/work/model/Bundle.txt)。[提取脚本](../film/work/hand06/stage/src/hand06/cc0.py)记录了原始面组和 UV 的来源。

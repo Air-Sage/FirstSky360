@@ -4,7 +4,7 @@ Run with python3 -B tools/test_restoration.py. The project is never modified.
 from pathlib import Path
 from unittest.mock import patch
 from contextlib import ExitStack
-import os,sys,unittest,tempfile,zlib
+import json,os,sys,unittest,tempfile,zlib
 import releases as r
 
 class Recovery(unittest.TestCase):
@@ -109,6 +109,55 @@ class Recovery(unittest.TestCase):
         self.assertEqual(r.asset_url(dict(browser_download_url=url),q),url)
         for bad in [url+'x',url.replace('github.com','example.com'),url.replace('https:', 'http:')]:
             with self.assertRaises(ValueError):r.asset_url(dict(browser_download_url=bad),q)
+    def link_map(self,mapping):
+        original=Path.read_text
+        def read(path,*a,**kw):
+            if path==r.db/'links.json':return json.dumps({self.tag:mapping})
+            return original(path,*a,**kw)
+        self.enterContextCompat(patch.object(Path,'read_text',read))
+    def test_work_links_are_optional_and_repeatable(self):
+        p,e=self.case('old.mp4',b'old')
+        dest='film/work/test/old.mp4'
+        self.link_map({e['path']:[dest]})
+        r.restore(self.tag,[e],self.dest)
+        other=self.dest/dest
+        self.assertFalse(other.exists())
+        self.assertEqual(r.link_work(self.tag,[e],self.dest),1)
+        self.assertTrue(other.samefile(p))
+        self.assertEqual(r.link_work(self.tag,[e],self.dest),0)
+        other.unlink()
+        other.write_bytes(b'old')
+        self.assertEqual(r.link_work(self.tag,[e],self.dest),0)
+        self.assertFalse(other.samefile(p))
+    def test_link_preflight_keeps_changes(self):
+        p,x=self.case('one.mp4',b'first')
+        q,y=self.case('two.mp4',b'second')
+        a='film/work/test/one.mp4';b='film/work/test/two.mp4'
+        self.link_map({x['path']:[a],y['path']:[b]})
+        r.restore(self.tag,[x,y],self.dest)
+        other=self.dest/b
+        other.parent.mkdir(parents=True);other.write_bytes(b'changes')
+        with self.assertRaises(ValueError):r.link_work(self.tag,[x,y],self.dest)
+        self.assertEqual(other.read_bytes(),b'changes')
+        self.assertFalse((self.dest/a).exists())
+        other.unlink()
+        q.write_bytes(b'edited')
+        with self.assertRaises(ValueError):r.link_work(self.tag,[x,y],self.dest)
+        self.assertFalse((self.dest/a).exists() or other.exists())
+    def test_link_refuses_traversal_and_symlink_parent(self):
+        p,e=self.case('one.mp4',b'film')
+        dst='film/work/test/one.mp4'
+        mapping={e['path']:[dst]}
+        self.link_map(mapping)
+        r.restore(self.tag,[e],self.dest)
+        parent=(self.dest/dst).parent
+        parent.parent.mkdir(parents=True)
+        parent.symlink_to(self.dest,target_is_directory=True)
+        with self.assertRaises(ValueError):r.link_work(self.tag,[e],self.dest)
+        self.assertFalse((self.dest/'one.mp4').exists())
+        for path in ['film/work/../one.mp4','film/delivery/one.mp4','film/work/renamed.mp4']:
+            mapping[e['path']]=[path]
+            with self.assertRaises(ValueError):r.link_work(self.tag,[e],self.dest)
     def test_no_aliases_or_traversal(self):
         p,e=self.case('1.mp4',b'first')
         outside=self.dest/'existing.html'

@@ -2,10 +2,23 @@
 set -eu
 cd -- "${0:A:h}"
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+restore_viewer06() {
+  /usr/bin/python3 -Bu tools/releases.py restore legacy-03 FirstFlight_1080p_EN_ZH.mp4 &&
+  /usr/bin/python3 -Bu tools/releases.py restore flight-05 FirstFlight_05_Trajectory.html FirstFlight_05_Frames.csv 05_云层修复对照.html &&
+  /usr/bin/python3 -Bu tools/releases.py restore hands-06
+}
+if [[ "${1:-}" == --viewer ]]; then
+  restore_viewer06
+  exit $?
+fi
 if [[ "${1:-}" == --check ]]; then
   for tag in flight-04 studies-01 hands-06 render-06 legacy-03 production-06 flight-05 flight-05-original; do
     /usr/bin/python3 -B tools/releases.py list "$tag" > /dev/null
   done
+  for name in FirstFlight_05_Trajectory.html FirstFlight_05_Frames.csv 05_云层修复对照.html; do
+    /usr/bin/python3 -B tools/releases.py list flight-05 "$name" > /dev/null
+  done
+  /usr/bin/python3 -B tools/releases.py list legacy-03 FirstFlight_1080p_EN_ZH.mp4 > /dev/null
   print -r -- "已核对本地版本清单。"
   exit 0
 fi
@@ -23,6 +36,7 @@ print -r -- "
     6   06 剪辑与配套素材，含白模和分镜参照
     7   05 翻身掠地，云层已修复
     8   05 云层修复前，恢复到独立目录
+    9   06 观影文件，连同原片节选和白模轨迹
     0   退出
 "
 printf '%s' '选择要恢复的版本　'
@@ -36,10 +50,18 @@ case "$answer" in
   6) tag=production-06 ;;
   7) tag=flight-05 ;;
   8) tag=flight-05-original ;;
+  9) tag=viewer-06 ;;
   *) exit 0 ;;
 esac
 print -r -- "已保存的文件会先核对 SHA-256。遇到本地修改会保留原文件并退出。"
-if /usr/bin/python3 -Bu tools/releases.py restore "$tag"; then
+restore_selected() {
+  if [[ "$tag" == viewer-06 ]]; then
+    restore_viewer06
+  else
+    /usr/bin/python3 -Bu tools/releases.py restore "$tag"
+  fi
+}
+if restore_selected; then
   print -r -- "恢复完成，所有文件均已核验。"
 else
   print -r -- "本次恢复未完成。已下载的完整分段会保留，再次打开可继续。"

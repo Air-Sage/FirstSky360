@@ -1,0 +1,30 @@
+{
+  "flight-04": {
+    "film/delivery/04_远跃与太空/39秒动作试看/FirstFlight_04_Highlights_48fps_1080p.mp4": [
+      "film/work/flight04/stage/work/highlights04/FirstFlight_04_Highlights_48fps_1080p.mp4"
+    ],
+    "film/delivery/04_远跃与太空/39秒动作试看/FirstFlight_04_Highlights_8K_48fps_360.mp4": [
+      "film/work/flight04/stage/work/highlights04/FirstFlight_04_Highlights_8K_48fps_360.mp4"
+    ],
+    "film/delivery/04_远跃与太空/FirstFlight_04_Quad_4K.mp4": [
+      "film/work/flight04/stage/work/quad04/publish/FirstFlight_04_Quad_4K.mp4"
+    ]
+  },
+  "flight-05-original": {
+    "film/work/05_云层修复前/39秒动作试看/FirstFlight_05_Highlights_48fps_1080p.mp4": [
+      "film/work/flight05/stage/work/highlights05/FirstFlight_05_Highlights_48fps_1080p.mp4"
+    ],
+    "film/work/05_云层修复前/39秒动作试看/FirstFlight_05_Highlights_8K_48fps_360.mp4": [
+      "film/work/flight05/stage/work/highlights05/FirstFlight_05_Highlights_8K_48fps_360.mp4"
+    ],
+    "film/work/05_云层修复前/FirstFlight_05_8K_360.mp4": [
+      "film/work/hand06/stage/work/locked/FirstFlight_05_8K_360.mp4"
+    ],
+    "film/work/05_云层修复前/FirstFlight_05_8K_48fps_360.mp4": [
+      "film/work/hand06/stage/work/locked/FirstFlight_05_8K_48fps_360.mp4"
+    ],
+    "film/work/05_云层修复前/FirstFlight_05_Quad_4K.mp4": [
+      "film/work/flight05/stage/work/quad04/publish/FirstFlight_05_Quad_4K.mp4"
+    ]
+  }
+}

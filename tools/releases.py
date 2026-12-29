@@ -2,6 +2,7 @@
 
 Use python3 tools/releases.py list TAG to list files, or
     python3 tools/releases.py restore TAG [path-fragment]
+    python3 tools/releases.py links TAG [path-fragment]  (optional editing paths)
 The release index stores the original paths. The downloader validates each part
 and the assembled file before making it visible. Never replace an unrelated file.
 """
@@ -348,10 +349,46 @@ def restore(tag,entries,target=ROOT):
         else:
             os.link(temp,p);temp.unlink()
         log('restored',f)
+def link_work(tag,entries,target=ROOT):
+    """Rebuild selected editing paths after restore. Never relink an existing file."""
+    mapping=json.loads(checkpath(db/'links.json').read_text()).get(tag,{})
+    planned=[];seen=set()
+    def project_file(raw):
+        rel=checkpath(raw)
+        p=target/rel
+        require(not any(v.is_symlink() for v in [p,*p.parents]),rel)
+        require(target.resolve() in p.resolve().parents,rel)
+        return p
+    def verified(p,e):
+        return p.is_file() and p.stat().st_size==e['bytes'] and sha(p)==e['sha256']
+    # Check all source digests and destinations before creating any directories.
+    for e in entries:
+        if e['path'] not in mapping:continue
+        src=project_file(e['path'])
+        require(src.suffix=='.mp4' and verified(src,e),'请先恢复未经修改的影片 '+e['path'])
+        for out in mapping[e['path']]:
+            dst=project_file(out)
+            require(out.startswith('film/work/') and dst.name==src.name and dst!=src and dst not in seen,out)
+            seen.add(dst)
+            if dst.exists():
+                require(dst.is_file() and (dst.samefile(src) or verified(dst,e)),'保留已有的工程文件 '+out)
+                continue
+            planned.append((e,out))
+    require(seen,'所选文件没有需要还原的工作路径。')
+    for e,out in planned:
+        dst=project_file(out)
+        dst.parent.mkdir(exist_ok=True,parents=True)
+        src=project_file(e['path'])
+        require(verified(src,e),src)
+        os.link(src,project_file(out),follow_symlinks=False)
+        require(dst.samefile(src),dst)
+        log('linked',out)
+    log(tag,'工作路径',len(seen),'个，新增',len(planned),'个硬链接。')
+    return len(planned)
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('action',choices=['index','list','plan','status','upload','verify','reread','restore'])
+    p.add_argument('action',choices=['index','list','plan','status','upload','verify','reread','restore','links'])
     p.add_argument('tag')
     p.add_argument('files',nargs='*')
     p.add_argument('-j','--jobs',type=int,default=2)
@@ -370,7 +407,7 @@ if __name__=='__main__':
         if a.action=='list':
             for e in entries:print(e['path'],e['bytes'],e['sha256'])
         elif a.action=='plan':plan(a.tag,entries)
-        elif a.action=='restore':
-            try:restore(a.tag,entries)
+        elif a.action in ('restore','links'):
+            try:(restore if a.action=='restore' else link_work)(a.tag,entries)
             except (OSError,RuntimeError,ValueError) as exc:sys.exit(str(exc))
         else:mirror(a.tag,entries,a.action,a.jobs)
