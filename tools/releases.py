@@ -189,8 +189,42 @@ def mirror(tag,items,op,jobs):
         path=checkpath(e['path'])
         if path.is_file() and not placeholder(path):require(sha(path)==e['sha256'],path)
     log(tag,op,'complete',len(pairs),'assets')
+def plan(tag,entries,target=ROOT):
+    """Check every destination before starting a multi-file transfer."""
+    replaceable=placeholders(tag)
+    pending=0; kept=0; incoming=0
+    for e in entries:
+        f=checkpath(e['path'])
+        p=target/f
+        require(not any(v.is_symlink()for v in [p,*p.parents]),p)
+        if p.exists():
+            require(p.is_file(),p)
+            digest=sha(p)
+            if digest==e['sha256']:
+                kept+=1
+                continue
+            require(digest==replaceable.get(str(f)),'本地文件与归档版本不同，已保留 '+str(f))
+        tmp=p.with_suffix(p.suffix+'.recovering')
+        require(not tmp.is_symlink(),tmp)
+        size=0
+        if tmp.exists():
+            require(tmp.is_file()and tmp.stat().st_nlink==1,tmp)
+            size=tmp.stat().st_size
+            require(size in [q['offset'] for q in e['parts']]+[e['bytes']],'有不完整的临时文件，请先保留并移走 '+str(tmp))
+        pending+=1
+        incoming+=e['bytes']-size
+    free=shutil.disk_usage(target).free
+    log(f'{tag} · 已有 {kept} 个文件，待恢复 {pending} 个，另需 {incoming/M:.1f} MiB，磁盘可用 {free/M:.1f} MiB。')
+    return incoming,free
 def restore(tag,entries,target=ROOT):
+    incoming,free=plan(tag,entries,target)
+    if incoming:require(free>incoming+256*M,'空间不足，可在版本标签后加文件名，仅恢复选中的文件。')
     private();assets=remotes(tag)
+    for e in entries:
+        for q in e['parts']:
+            a=assets.get(q['name'])
+            require(a and a['state']=='uploaded','归档分段尚未就绪，请稍后再试。'+q['name'])
+            check(q,a)
     replaceable=placeholders(tag)
     # Restore media first. A partially restored edition keeps its archive page.
     for e in sorted(entries,key=lambda e: (e['path']in replaceable, '00_初次飞行' in e['path'])):
@@ -231,7 +265,7 @@ def restore(tag,entries,target=ROOT):
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('action',choices=['index','list','status','upload','verify','reread','restore'])
+    p.add_argument('action',choices=['index','list','plan','status','upload','verify','reread','restore'])
     p.add_argument('tag')
     p.add_argument('files',nargs='*')
     p.add_argument('-j','--jobs',type=int,default=2)
@@ -244,5 +278,8 @@ if __name__=='__main__':
         entries=matches(a.tag,a.files)
         if a.action=='list':
             for e in entries:print(e['path'],e['bytes'],e['sha256'])
-        elif a.action=='restore':restore(a.tag,entries)
+        elif a.action=='plan':plan(a.tag,entries)
+        elif a.action=='restore':
+            try:restore(a.tag,entries)
+            except (OSError,RuntimeError,ValueError) as exc:sys.exit(str(exc))
         else:mirror(a.tag,entries,a.action,a.jobs)

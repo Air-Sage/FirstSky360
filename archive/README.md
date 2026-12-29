@@ -20,12 +20,13 @@
 
 ```sh
 python3 tools/releases.py list hands-06
+python3 tools/releases.py plan flight-04
 python3 tools/releases.py restore hands-06
 python3 tools/releases.py restore flight-04
 python3 tools/releases.py restore studies-01
 ```
 
-只需要部分文件时，在标签后面给出文件名的一部分。例如下面的命令只恢复触雪工程和引用它的侧面机位。
+`plan` 可离线查看需要多少磁盘空间。只需要部分文件时，在标签后面给出文件名的一部分。例如下面的命令只恢复触雪工程和引用它的侧面机位。
 
 ```sh
 python3 tools/releases.py restore hands-06 Contact.blend SideCamera.blend
