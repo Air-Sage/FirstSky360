@@ -3,9 +3,24 @@
 <!-- 初次飞行06 BEGIN -->
 ## 06 手部重制
 
+[打开本地观影页](delivery/06_手部重制/00_初次飞行_06.html)　[8K 高帧率](delivery/06_手部重制/FirstFlight_06_8K_48fps_360.mp4)　[8K 原帧率](delivery/06_手部重制/FirstFlight_06_8K_360.mp4)　[复制到 PICO](delivery/06_手部重制/复制06高帧率版到PICO.command)
+
+两版均为 7680 × 3840，片长 03:23.578，英语原声、内嵌中文字幕。头显请选择 **360° 单目 2D**。原帧率版按 23.976 fps 渲染 4,881 帧，高帧率版在每两个原片时刻之间再渲染一次，共 9,762 帧。转头可以环顾四周，飞行路线和节奏固定。
+
+[模拟头显](delivery/06_手部重制/FirstFlight_06_PICO_Preview_48fps_1080p.mp4)　[三屏联播](delivery/06_手部重制/FirstFlight_06_Review.html#frame=0&native=1&view=triple)　[白模轨迹](delivery/06_手部重制/FirstFlight_06_Trajectory.html)　[4K 四宫格](delivery/06_手部重制/FirstFlight_06_Quad_4K.mp4)
+
+在观影页用左右方向键逐帧检查，点击「环顾四周」可从当前位置拖动视角。四宫格上排为原片和白模，下排为模拟头显和完整全景。手部按镜头参考重新建模，飞行距离和高度来自白模估算。
+
+| 片内时间 | 可以复看的动作 |
+| --- | --- |
+| [00:52.928](delivery/06_手部重制/00_初次飞行_06.html#frame=1269&view=smooth) | 三次起跳，水平位移约 200、360、801 米。 |
+| [01:05.983](delivery/06_手部重制/02_同帧对照.html#frame=1582&view=head) | 拖动分割线，比较云底横纹和两手轮廓。 |
+| [02:06.209](delivery/06_手部重制/00_初次飞行_06.html#frame=3026&view=contact) | 右拳触雪后，拇指逐渐合拢。侧面慢放按半速播放。 |
+| [03:15.445](delivery/06_手部重制/00_初次飞行_06.html#frame=4686&view=smooth) | 从云顶开始翻身。地球移到右侧，最后到达头顶。 |
+
 [20 秒动作对照](delivery/06_手部重制/FirstFlight_06_Hand_Comparison_1080p.mp4)　[8 秒触雪慢放](delivery/06_手部重制/FirstFlight_06_Contact_Slow_1080p.mp4)　[8K 全景试看](delivery/06_手部重制/FirstFlight_06_Hand_20s_8K_48fps_360.mp4)　[查看手模](delivery/06_手部重制/01_手部动作.html)　[同帧比较](delivery/06_手部重制/02_同帧对照.html)　[建模与调研记录](delivery/06_手部重制/03_手部建模记录.html)
 
-用 8K 试看在头显中环顾。桌面对照同时显示右手特写、原片和模拟头显。手模页支持拖动旋转，按 W 看白模，按 C 切换版本。
+手模页支持拖动旋转，按 W 看白模，按 C 切换版本。06 全片和配套视频保存在本机，旧版恢复清单只涵盖其中已归档的素材。
 
 [GitHub 归档与恢复说明](../archive/README.md)　[从 GitHub 恢复旧版](../从GitHub恢复历史版.command)　[制作流程与平台化评估](../docs/电影转第一人称VR视频_制作流程与平台化评估.docx)
 

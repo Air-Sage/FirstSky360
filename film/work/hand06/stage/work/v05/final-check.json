@@ -1,0 +1,475 @@
+{
+  "hands": {
+    "poses": 19524,
+    "self_intersections": 0,
+    "contact_frame": 3026,
+    "contact_distance_mm": 0.087,
+    "morphs": 24
+  },
+  "trajectory": {
+    "jump_m": [
+      200.006,
+      360.061,
+      800.68
+    ],
+    "turn_deg": [
+      23.197,
+      89.816,
+      145.014,
+      180.0
+    ],
+    "frames": 4881,
+    "seconds": 203.578375
+  },
+  "media": {
+    "smooth": {
+      "file": "FirstFlight_06_8K_48fps_360.mp4",
+      "sha256": "c8170d287493b2c903232c7bdcd572d1a645d05dedbcb73c3a4d4646921c2da7",
+      "video": {
+        "frames": 9762,
+        "fps": "48000/1001",
+        "native": 4881,
+        "seconds": 203.578375,
+        "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+      },
+      "cloud_reduction_pct": 70.633,
+      "caption_count": 15,
+      "earth": {
+        "4719.0": 21.897,
+        "4789.0": 89.168,
+        "4847.0": 144.548,
+        "4880.0": 179.689,
+        "4880.5": 179.69
+      }
+    },
+    "flat48": {
+      "file": "FirstFlight_06_PICO_Preview_48fps_1080p.mp4",
+      "sha256": "ed01f7be1e7bf6f18ac8c3d00f3e8b26b4ccd92901ca65bbe35d96de1019ea5a",
+      "video": {
+        "frames": 9762,
+        "fps": "48000/1001",
+        "native": 4881,
+        "seconds": 203.578375,
+        "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+      },
+      "cloud_reduction_pct": 68.43,
+      "caption_count": 15
+    },
+    "standard": {
+      "file": "FirstFlight_06_8K_360.mp4",
+      "sha256": "f065adcaad15292e00e79fb200e04f293c92dc1a24a66263b72f5d5e11629d85",
+      "video": {
+        "frames": 4881,
+        "fps": "24000/1001",
+        "native": 4881,
+        "seconds": 203.578375,
+        "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+      },
+      "cloud_reduction_pct": 73.305,
+      "caption_count": 15,
+      "earth": {
+        "4719.0": 21.911,
+        "4789.0": 89.164,
+        "4847.0": 144.549,
+        "4880.0": 179.69
+      }
+    },
+    "flat": {
+      "file": "FirstFlight_06_PICO_Preview_1080p.mp4",
+      "sha256": "f714c71b60ea055553de1aae64bb4295c043be26cabe33a176ef150313c9fc49",
+      "video": {
+        "frames": 4881,
+        "fps": "24000/1001",
+        "native": 4881,
+        "seconds": 203.578375,
+        "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+      },
+      "cloud_reduction_pct": 71.132,
+      "caption_count": 15
+    },
+    "quad": {
+      "frames": 4881,
+      "fps": "24000/1001",
+      "native": 4881,
+      "seconds": 203.578375,
+      "audio": "fbb505cfdf124721fa0cc0557b41af347627223f4294bdc9bb48a96fc7f40521"
+    }
+  },
+  "ui": {
+    "viewer_checks": 51,
+    "wipe": 22,
+    "brief": 25,
+    "map_links": 8
+  },
+  "timing": {
+    "start": 0,
+    "samples": 4881,
+    "luma_matches": [
+      0.1829,
+      0.5396,
+      1.3656,
+      1.7164,
+      3.2191
+    ],
+    "step_luma": [
+      0.0855,
+      3.1389,
+      10.8897,
+      15.4315,
+      55.6178
+    ],
+    "frame_delta": [
+      0.1519,
+      5.0282,
+      14.126,
+      18.712,
+      55.5492
+    ],
+    "seam_ratio": [
+      0.5004,
+      1.1052,
+      1.4441,
+      1.5984,
+      2.3933
+    ],
+    "nonzero": 9761,
+    "timing_exceptions": 0,
+    "top": [
+      [
+        1957,
+        3.2191
+      ],
+      [
+        1956,
+        2.6336
+      ],
+      [
+        1954,
+        2.5152
+      ],
+      [
+        1955,
+        2.3981
+      ],
+      [
+        1977,
+        2.3643
+      ],
+      [
+        1953,
+        2.2929
+      ],
+      [
+        1978,
+        2.0612
+      ],
+      [
+        1959,
+        2.0371
+      ],
+      [
+        1958,
+        2.0317
+      ],
+      [
+        4134,
+        1.9813
+      ],
+      [
+        4131,
+        1.964
+      ],
+      [
+        1976,
+        1.9185
+      ]
+    ],
+    "timing_outliers": [],
+    "half_step_ratio": [
+      0.3931,
+      0.9962,
+      1.0898,
+      1.2105,
+      1.7722
+    ],
+    "edits": [
+      [
+        576,
+        2.7237,
+        1.049,
+        false
+      ],
+      [
+        1248,
+        1.12,
+        1.269,
+        false
+      ],
+      [
+        1321,
+        22.2508,
+        1.4,
+        false
+      ],
+      [
+        1378,
+        19.5275,
+        1.178,
+        false
+      ],
+      [
+        1462,
+        14.464,
+        1.123,
+        false
+      ],
+      [
+        1632,
+        2.5044,
+        1.222,
+        false
+      ],
+      [
+        1728,
+        1.117,
+        1.101,
+        false
+      ],
+      [
+        1952,
+        17.3198,
+        1.048,
+        false
+      ],
+      [
+        1958,
+        34.419,
+        1.451,
+        false
+      ],
+      [
+        1977,
+        19.3394,
+        1.679,
+        false
+      ],
+      [
+        2070,
+        2.2816,
+        1.033,
+        false
+      ],
+      [
+        2358,
+        5.3936,
+        0.999,
+        false
+      ],
+      [
+        2934,
+        5.6638,
+        1.016,
+        false
+      ],
+      [
+        3225,
+        6.6868,
+        1.115,
+        false
+      ],
+      [
+        3264,
+        4.18,
+        0.992,
+        false
+      ],
+      [
+        3343,
+        5.2541,
+        0.946,
+        false
+      ],
+      [
+        3542,
+        6.6686,
+        1.035,
+        true
+      ],
+      [
+        3793,
+        53.1052,
+        11.361,
+        true
+      ],
+      [
+        4050,
+        55.6178,
+        6.24,
+        true
+      ],
+      [
+        4590,
+        10.2239,
+        1.267,
+        true
+      ],
+      [
+        4638,
+        0.6412,
+        2.534,
+        false
+      ],
+      [
+        4688,
+        4.7373,
+        1.004,
+        false
+      ],
+      [
+        4719,
+        2.6305,
+        1.14,
+        false
+      ],
+      [
+        4852,
+        5.9452,
+        1.004,
+        false
+      ]
+    ],
+    "active_samples": 1960,
+    "same_pose_to_half_frame": [
+      0.0251,
+      0.1261,
+      0.1943,
+      0.2177,
+      0.2736
+    ],
+    "motion": {
+      "leap": {
+        "starts": 47,
+        "matched": 18068,
+        "median_px_standard": 5.776,
+        "median_px_hfr": 2.889,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.066
+      },
+      "long": {
+        "starts": 47,
+        "matched": 19285,
+        "median_px_standard": 5.82,
+        "median_px_hfr": 2.912,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.066
+      },
+      "fall": {
+        "starts": 46,
+        "matched": 10529,
+        "median_px_standard": 9.447,
+        "median_px_hfr": 4.725,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.123
+      },
+      "launch": {
+        "starts": 47,
+        "matched": 8316,
+        "median_px_standard": 4.5,
+        "median_px_hfr": 2.252,
+        "ratio_median": 0.499,
+        "end_error_median_px": 0.249
+      },
+      "spray": {
+        "starts": 47,
+        "matched": 4617,
+        "median_px_standard": 3.096,
+        "median_px_hfr": 1.583,
+        "ratio_median": 0.505,
+        "end_error_median_px": 0.134
+      },
+      "walls": {
+        "starts": 47,
+        "matched": 6666,
+        "median_px_standard": 8.53,
+        "median_px_hfr": 4.268,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.194
+      },
+      "turn": {
+        "starts": 47,
+        "matched": 9195,
+        "median_px_standard": 12.645,
+        "median_px_hfr": 6.341,
+        "ratio_median": 0.501,
+        "end_error_median_px": 0.152
+      },
+      "arch": {
+        "starts": 44,
+        "matched": 8869,
+        "median_px_standard": 9.664,
+        "median_px_hfr": 4.778,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.158
+      },
+      "orbit": {
+        "starts": 47,
+        "matched": 8047,
+        "median_px_standard": 4.899,
+        "median_px_hfr": 2.439,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.102
+      },
+      "bank": {
+        "starts": 47,
+        "matched": 17279,
+        "median_px_standard": 10.939,
+        "median_px_hfr": 5.473,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.04
+      },
+      "thrust": {
+        "starts": 47,
+        "matched": 18215,
+        "median_px_standard": 9.573,
+        "median_px_hfr": 4.795,
+        "ratio_median": 0.5,
+        "end_error_median_px": 0.065
+      }
+    },
+    "source_sha256": [
+      "f065adcaad15292e00e79fb200e04f293c92dc1a24a66263b72f5d5e11629d85",
+      "c8170d287493b2c903232c7bdcd572d1a645d05dedbcb73c3a4d4646921c2da7"
+    ]
+  },
+  "passed": true,
+  "checksums": {
+    "00_初次飞行_06.html": "9f4ba35cd5caf09e9f329ff43e03a5e240751f634765a2a9cbc40a0d5ab9f0a6",
+    "01_手部动作.html": "d6b7ff34bdaffd51964d44ee56203b245ff0785ade8adaf48377f95b0513f086",
+    "02_同帧对照.html": "8bad6866afd4dd916ab8325cd60302408ab01d30f00a192c3f3868f672fab670",
+    "03_手部建模记录.html": "27e4f2b9e815eec5ddb79868228858127974f67ef53aa6640a503f410f063023",
+    "FirstFlight_06_8K_360.mp4": "f065adcaad15292e00e79fb200e04f293c92dc1a24a66263b72f5d5e11629d85",
+    "FirstFlight_06_8K_48fps_360.mp4": "c8170d287493b2c903232c7bdcd572d1a645d05dedbcb73c3a4d4646921c2da7",
+    "FirstFlight_06_Contact.blend": "541376bcc3479087d5a88a4032ad5977d4549dec2c7a3c163d4f9e9a6f77bc99",
+    "FirstFlight_06_Contact_Slow_1080p.mp4": "cd49fb261121948c6a528094d6a5166464628fd4e0a3fc98d62d8ead658bbccc",
+    "FirstFlight_06_Hand.blend": "7cd3d2582845ef4adbfb58b48c47780d72c1e0f2c07d9bd7db519099e371098b",
+    "FirstFlight_06_Hand.glb": "9bb71fe67dedf1c74bc3d5204f41d88670e75d9e668ed55503dab3c37fcf8100",
+    "FirstFlight_06_Hand_20s_8K_48fps_360.mp4": "fefa77359188c7230e1a27a8b365faccbab70c03d152b1b5a6cfb6e4c16edcea",
+    "FirstFlight_06_Hand_Comparison_1080p.mp4": "df1c989de41c58289cdcd3afce73738b0a12786f448b18ae02995776391bfe65",
+    "FirstFlight_06_Hand_Studio.mp4": "5a144ac2ea3a8724d8cff63bda3e527ed752aa22bddfe1216f83bb0a3101b1da",
+    "FirstFlight_06_PICO_Preview_1080p.mp4": "f714c71b60ea055553de1aae64bb4295c043be26cabe33a176ef150313c9fc49",
+    "FirstFlight_06_PICO_Preview_48fps_1080p.mp4": "ed01f7be1e7bf6f18ac8c3d00f3e8b26b4ccd92901ca65bbe35d96de1019ea5a",
+    "FirstFlight_06_Quad_4K.mp4": "a4cf710be255e754300d7f4d3c7023339833c7e5c408b5cc17fa512f0e1594c2",
+    "FirstFlight_06_Review.html": "f2b6d357ad8cdd8740f850a6f07a38848b98588f12c42e8aa163025ea72df823",
+    "FirstFlight_06_SideCamera.blend": "c331650118a31fad447d0ab92baf12088f7def2a40d5f51cd4e8dd1866ba08b2",
+    "FirstFlight_06_Trajectory.html": "addc1d263579984e15f212427e58dc8bfc68a2c7531d0715e18d03769fe596d2",
+    "复制06原帧率版到PICO.command": "bfa30df0c6055957a9ac83732c34b5a7035247eb7256b433cba58e0d2684c5e3",
+    "复制06高帧率版到PICO.command": "2a0899acb0e0935276f103b4cbccfb69dc8950dd760b042be4d2f64d2f462390",
+    "复制20秒手部试看到PICO.command": "057a26df9890b578c7b74c4e8a0d81c9323453eafdb8ae4cbff3578b0e85ba8c",
+    "手模参考/01_手背.png": "3d00d768efa48c19a379c6745a09e75f81d93299f4ebf0cf740cc59b65d64715",
+    "手模参考/02_半握.png": "9da98a7ed1f60ccd6e7a4e32e75030a0d7050e9303ec8d6626c1cc0fca476266",
+    "手模参考/03_拳峰.png": "36b29ce8438964f02712f1e1fc2db22df3a5fa7dcdb193f5aa3fe9c0aea2ac56",
+    "手模参考/04_虎口.png": "d2b0e2578c11359a535448ac2a7e1cbd4bc095bf104e5252dd93f56c37db3c32",
+    "手模参考/05_掌心.png": "c14c7c92764399b2403d45ed2a1d03f8beea7aa9b37ee086d591c8155f305568",
+    "手模参考/06_握拳.png": "6bc9fdbe9cb70a8a4f574b910d8e4ea35c8800418c740d4765a20cf491b192e3"
+  }
+}
