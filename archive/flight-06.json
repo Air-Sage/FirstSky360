@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "repository": "Air-Sage/FirstSky360",
+  "release": "flight-06",
+  "files": [
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_8K_48fps_360.mp4",
+      "bytes": 831772601,
+      "mode": 420,
+      "sha256": "c8170d287493b2c903232c7bdcd572d1a645d05dedbcb73c3a4d4646921c2da7",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_8K_48fps_360.mp4",
+          "offset": 0,
+          "raw": 831772601,
+          "size": 831772601,
+          "sha256": "c8170d287493b2c903232c7bdcd572d1a645d05dedbcb73c3a4d4646921c2da7"
+        }
+      ]
+    },
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_8K_360.mp4",
+      "bytes": 1180330400,
+      "mode": 420,
+      "sha256": "f065adcaad15292e00e79fb200e04f293c92dc1a24a66263b72f5d5e11629d85",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_8K_360.mp4",
+          "offset": 0,
+          "raw": 1180330400,
+          "size": 1180330400,
+          "sha256": "f065adcaad15292e00e79fb200e04f293c92dc1a24a66263b72f5d5e11629d85"
+        }
+      ]
+    },
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_PICO_Preview_48fps_1080p.mp4",
+      "bytes": 302172707,
+      "mode": 420,
+      "sha256": "ed01f7be1e7bf6f18ac8c3d00f3e8b26b4ccd92901ca65bbe35d96de1019ea5a",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_PICO_Preview_48fps_1080p.mp4",
+          "offset": 0,
+          "raw": 302172707,
+          "size": 302172707,
+          "sha256": "ed01f7be1e7bf6f18ac8c3d00f3e8b26b4ccd92901ca65bbe35d96de1019ea5a"
+        }
+      ]
+    },
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_PICO_Preview_1080p.mp4",
+      "bytes": 258438176,
+      "mode": 420,
+      "sha256": "f714c71b60ea055553de1aae64bb4295c043be26cabe33a176ef150313c9fc49",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_PICO_Preview_1080p.mp4",
+          "offset": 0,
+          "raw": 258438176,
+          "size": 258438176,
+          "sha256": "f714c71b60ea055553de1aae64bb4295c043be26cabe33a176ef150313c9fc49"
+        }
+      ]
+    },
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_Quad_4K.mp4",
+      "bytes": 399471961,
+      "mode": 420,
+      "sha256": "a4cf710be255e754300d7f4d3c7023339833c7e5c408b5cc17fa512f0e1594c2",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_Quad_4K.mp4",
+          "offset": 0,
+          "raw": 399471961,
+          "size": 399471961,
+          "sha256": "a4cf710be255e754300d7f4d3c7023339833c7e5c408b5cc17fa512f0e1594c2"
+        }
+      ]
+    },
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_Review.html",
+      "bytes": 677237843,
+      "mode": 420,
+      "sha256": "f2b6d357ad8cdd8740f850a6f07a38848b98588f12c42e8aa163025ea72df823",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_Review.html",
+          "offset": 0,
+          "raw": 677237843,
+          "size": 677237843,
+          "sha256": "f2b6d357ad8cdd8740f850a6f07a38848b98588f12c42e8aa163025ea72df823"
+        }
+      ]
+    },
+    {
+      "path": "film/delivery/06_手部重制/FirstFlight_06_Trajectory.html",
+      "bytes": 126522019,
+      "mode": 420,
+      "sha256": "addc1d263579984e15f212427e58dc8bfc68a2c7531d0715e18d03769fe596d2",
+      "encoding": "raw",
+      "parts": [
+        {
+          "name": "FirstFlight_06_Trajectory.html",
+          "offset": 0,
+          "raw": 126522019,
+          "size": 126522019,
+          "sha256": "addc1d263579984e15f212427e58dc8bfc68a2c7531d0715e18d03769fe596d2"
+        }
+      ]
+    }
+  ]
+}
