@@ -6,6 +6,7 @@
 
 | 标签 | 收录内容 |
 | --- | --- |
+| [`flight-06`](https://github.com/Air-Sage/FirstSky360/releases/tag/flight-06) | 手部重制版的两部 8K 全景、两部模拟头显视频、4K 四宫格、三屏联播和白模轨迹 |
 | `hands-06` | 可编辑的手模、手部动作、对照与 8K 试看 |
 | `render-06` | 06 版全景单帧渲染需要的 34 项场景资产，不含声音 |
 | `production-06` | 分镜参考、英语音轨、白模、贴图、逐帧触雪形变和旧版路径数据 |
@@ -26,7 +27,9 @@
 在 Mac 上双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或从项目根目录运行以下命令。公开文件可通过系统自带的 curl 下载，登录 GitHub CLI 后也可使用账号访问。使用其他电脑时，先克隆仓库以获得恢复脚本与清单。
 
 ```sh
-python3 tools/releases.py list hands-06
+python3 tools/releases.py list flight-06
+python3 tools/releases.py plan flight-06
+python3 tools/releases.py restore flight-06
 python3 tools/releases.py plan flight-04
 python3 tools/releases.py restore hands-06
 python3 tools/releases.py restore production-06
@@ -47,12 +50,15 @@ python3 tools/releases.py restore flight-04 FirstFlight_04_Trajectory.html First
 
 ### 06 观影和对照
 
-克隆主分支后，Mac 用户可在恢复菜单选择 **9**，或执行 `./从GitHub恢复历史版.command --viewer`。它会下载 06 文件、同帧对照用的电影节选以及 05 的轨迹和云层对照。也可分别执行以下三条命令。以 05 轨迹页为起点查看旧版三屏联播时，需另外恢复完整的 `flight-05`。
+只在头显上看可直接下载 [8K 高帧率](https://github.com/Air-Sage/FirstSky360/releases/download/flight-06/FirstFlight_06_8K_48fps_360.mp4) 或 [8K 原帧率](https://github.com/Air-Sage/FirstSky360/releases/download/flight-06/FirstFlight_06_8K_360.mp4)，将 MP4 复制到 PICO 的 `Movies` 目录，选择 **360° 单目 2D**。在电脑上可看 [4K 四宫格](https://github.com/Air-Sage/FirstSky360/releases/download/flight-06/FirstFlight_06_Quad_4K.mp4)。[七项文件的校验清单](flight-06.json)
+
+克隆主分支后，在 Mac 的恢复菜单选 **12** 可取回本版七个文件。选 **9** 或执行 `./从GitHub恢复历史版.command --viewer` 可恢复完整观影包，包含手模、原片节选和云层对照。初次下载约 4.42 GB，已通过校验的本地文件会跳过。恢复后用浏览器打开 [06 观影页](../film/delivery/06_手部重制/00_初次飞行_06.html)。也可以分别运行以下命令。
 
 ```sh
-python3 tools/releases.py restore legacy-03 FirstFlight_1080p_EN_ZH.mp4
-python3 tools/releases.py restore flight-05 FirstFlight_05_Trajectory.html FirstFlight_05_Frames.csv 05_云层修复对照.html
+python3 tools/releases.py restore flight-06
 python3 tools/releases.py restore hands-06
+python3 tools/releases.py restore legacy-03 FirstFlight_1080p_EN_ZH.mp4
+python3 tools/releases.py restore flight-05 05_云层修复对照.html
 ```
 
 ### 历史剪辑工程

@@ -20,9 +20,9 @@
 
 [20 秒动作对照](delivery/06_手部重制/FirstFlight_06_Hand_Comparison_1080p.mp4)　[8 秒触雪慢放](delivery/06_手部重制/FirstFlight_06_Contact_Slow_1080p.mp4)　[8K 全景试看](delivery/06_手部重制/FirstFlight_06_Hand_20s_8K_48fps_360.mp4)　[查看手模](delivery/06_手部重制/01_手部动作.html)　[同帧比较](delivery/06_手部重制/02_同帧对照.html)　[建模与调研记录](delivery/06_手部重制/03_手部建模记录.html)
 
-手模页支持拖动旋转，按 W 看白模，按 C 切换版本。06 全片和配套视频保存在本机，旧版恢复清单只涵盖其中已归档的素材。
+手模页支持拖动旋转，按 W 看白模，按 C 切换版本。在新电脑上，可按[下载说明](../archive/README.md#06-观影和对照)单独取回 8K 全景，或在仓库根目录运行 `./从GitHub恢复历史版.command --viewer` 恢复完整观影包。
 
-[GitHub 归档与恢复说明](../archive/README.md)　[从 GitHub 恢复旧版](../从GitHub恢复历史版.command)　[制作流程与平台化评估](../docs/电影转第一人称VR视频_制作流程与平台化评估.docx)
+[GitHub 归档与恢复说明](../archive/README.md)　[恢复影片与工程](../从GitHub恢复历史版.command)　[制作流程与平台化评估](../docs/电影转第一人称VR视频_制作流程与平台化评估.docx)
 
 <!-- 初次飞行06 END -->
 
