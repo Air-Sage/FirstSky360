@@ -15,6 +15,7 @@ class Recovery(unittest.TestCase):
         self.dest=Path(root).resolve()
         self.tag='flight-04'
         self.files={};self.payload={};self.known={}
+        self.real_download=r.download
         stack.enter_context(patch.object(r,'check_repository',lambda:None))
         stack.enter_context(patch.object(r,'remotes',lambda tag:self.files))
         stack.enter_context(patch.object(r,'download',lambda a,q:self.payload[q['name']]))
@@ -79,7 +80,10 @@ class Recovery(unittest.TestCase):
         run=r.sp.Popen
         responses=iter(result)
         def child(command,**options):
-            self.assertEqual(command[:2],['gh','api'])
+            if r.public_read:
+                self.assertEqual(command[:2],['curl','-q'])
+                self.assertEqual(command[-1],'https://github.com/'+r.repo+'/releases/download/flight-04/asset0')
+            else:self.assertEqual(command[:2],['gh','api'])
             data=next(responses)
             return run([sys.executable,'-c','import sys;sys.stdout.buffer.write('+repr(data)+')'],**options)
         self.enterContextCompat(patch.object(r,'M',1))
@@ -109,6 +113,47 @@ class Recovery(unittest.TestCase):
         self.assertEqual(r.asset_url(dict(browser_download_url=url),q),url)
         for bad in [url+'x',url.replace('github.com','example.com'),url.replace('https:', 'http:')]:
             with self.assertRaises(ValueError):r.asset_url(dict(browser_download_url=bad),q)
+    def anonymous(self):
+        self.enterContextCompat(patch.object(r,'public_read',True))
+        self.enterContextCompat(patch.object(r,'check_repository',side_effect=AssertionError('API request')))
+        self.enterContextCompat(patch.object(r,'remotes',side_effect=AssertionError('API request')))
+        self.enterContextCompat(patch.object(r,'download',self.real_download))
+        self.enterContextCompat(patch.object(r.time,'sleep',lambda _:None))
+    def test_public_restore_is_independent_of_api_quota(self):
+        self.anonymous()
+        data=b'public release with compressed parts'
+        p,e=self.case('movies.html',data,packing=True)
+        def fetch(url,limit,timeout):
+            key=url.rsplit('/',1)[-1]
+            self.assertEqual(url,'https://github.com/'+r.repo+'/releases/download/'+self.tag+'/'+key)
+            self.assertEqual(limit,len(self.payload[key]))
+            return r.sp.CompletedProcess([],0,stdout=self.payload[key])
+        with patch.object(r,'fetch',side_effect=fetch)as get:
+            r.restore(self.tag,[e],self.dest)
+            r.restore(self.tag,[e],self.dest)
+            self.assertEqual(get.call_count,len(e['parts']))
+        self.assertEqual(p.read_bytes(),data)
+    def test_anonymous_bad_part_never_replaces_file(self):
+        self.anonymous()
+        p,e=self.case('sample.mp4',b'abc')
+        with patch.object(r,'fetch',return_value=r.sp.CompletedProcess([],0,stdout=b'bad')):
+            with self.assertRaises(RuntimeError):r.restore(self.tag,[e],self.dest)
+        self.assertFalse(p.exists())
+        self.assertEqual(p.with_suffix('.mp4.recovering').stat().st_size,0)
+    def test_anonymous_full_movie_retries_corruption(self):
+        self.anonymous()
+        data=bytes(range(96))
+        p,e=self.case('full.mp4',data,chunk=96)
+        self.stream([data[::-1],data])
+        r.restore(self.tag,[e],self.dest)
+        self.assertEqual(p.read_bytes(),data)
+    def test_invalid_direct_targets(self):
+        for tag,name in [('..','part'),('flight-06','../file'),('flight-06','..'),('a/b','clip'),('ok','x?query')]:
+            with self.assertRaises(ValueError):r.PublicAsset(tag,name)
+        q=dict(name='a.mp4')
+        with self.assertRaises(ValueError):r.check_source(q,r.PublicAsset(self.tag,'a.mp4'))
+        self.anonymous()
+        with self.assertRaises(ValueError):r.check_source(q,r.PublicAsset(self.tag,'b.mp4'))
     def link_map(self,mapping):
         original=Path.read_text
         def read(path,*a,**kw):

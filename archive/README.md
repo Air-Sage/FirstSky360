@@ -24,7 +24,7 @@
 
 ## 恢复文件
 
-在 Mac 上双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或从项目根目录运行以下命令。公开文件可通过系统自带的 curl 下载，登录 GitHub CLI 后也可使用账号访问。使用其他电脑时，先克隆仓库以获得恢复脚本与清单。
+在 Mac 上双击 [从 GitHub 恢复历史版](../从GitHub恢复历史版.command)，或从项目根目录运行以下命令。使用其他电脑时，先克隆仓库以获得恢复脚本与清单。未登录 GitHub CLI 时，工具会通过 curl 直接下载公开文件，按清单核对文件大小和 SHA-256，无需调用匿名 API。已登录时也可加 `--anonymous` 使用公开直链。
 
 ```sh
 python3 tools/releases.py list flight-06

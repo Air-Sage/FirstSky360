@@ -133,16 +133,27 @@ def remotes(tag):
         i+=1
 def check(q,a):
     require(a and a['state']=='uploaded' and a['name']==q['name'] and a['size']==q['size'] and a.get('digest')=='sha256:'+q['sha256'],'Remote record mismatch '+q['name'])
+class PublicAsset:
+    """A direct download target from the Git manifest, never a GitHub API receipt."""
+    def __init__(self,tag,name):
+        tags(tag)
+        require(re.fullmatch('[A-Za-z0-9_-][A-Za-z0-9_.-]*',name),'Invalid asset name')
+        self.url='https://github.com/'+repo+'/releases/download/'+tag+'/'+name
 def asset_url(a,q):
-    url=a['browser_download_url']
+    url=a.url if isinstance(a,PublicAsset) else a['browser_download_url']
     require(re.fullmatch('https://github[.]com/'+re.escape(repo)+'/releases/download/[A-Za-z0-9_.-]+/'+re.escape(q['name']),url),'Unexpected asset host or filename')
     return url
+def check_source(q,a):
+    if isinstance(a,PublicAsset):
+        require(public_read,'Direct downloads are for public restores only')
+        asset_url(a,q)
+    else:check(q,a)
 def large_raw(e,q):
     return (e['encoding']=='raw' and q['offset']==0 and e['bytes']==q['raw']==q['size']
             and q['size']>=64*M and e['sha256']==q['sha256'])
 def stream_asset(e,q,a,output=None):
     """Read a single large movie in bounded memory. Reject truncated or altered content."""
-    check(q,a)
+    check_source(q,a)
     require(large_raw(e,q),'Streaming applies to whole, uncompressed assets')
     if output is not None:require(output.tell()==0,'Nonempty stream destination')
     if public_read:
@@ -192,7 +203,7 @@ def download(a,q):
         if n<4:time.sleep(3+7*n)
     raise RuntimeError('Readback failed '+q['name'])
 def decoded(e,q,a):
-    check(q,a)
+    check_source(q,a)
     b=download(a,q);raw=zlib.decompress(b)if e['encoding']=='zlib'else b
     require(len(raw)==q['raw'],q['name'])
     return raw
@@ -302,12 +313,18 @@ def plan(tag,entries,target=ROOT):
 def restore(tag,entries,target=ROOT):
     incoming,free=plan(tag,entries,target)
     if incoming:require(free>incoming+256*M,'空间不足，可在版本标签后加文件名，仅恢复选中的文件。')
-    check_repository();assets=remotes(tag)
+    # Public download links are deterministic. A shared anonymous API quota
+    # must not be required to fetch data verified against the Git manifest.
+    if public_read:
+        assets={q['name']:PublicAsset(tag,q['name']) for e in entries for q in e['parts']}
+    else:
+        check_repository();assets=remotes(tag)
     for e in entries:
         for q in e['parts']:
             a=assets.get(q['name'])
-            require(a and a['state']=='uploaded','归档分段尚未就绪，请稍后再试。'+q['name'])
-            check(q,a)
+            if not public_read:
+                require(a and a['state']=='uploaded','归档分段尚未就绪，请稍后再试。'+q['name'])
+            check_source(q,a)
     replaceable=placeholders(tag)
     # Restore media first. A partially restored edition keeps its archive page.
     for e in sorted(entries,key=lambda e: (e['path']in replaceable, '00_初次飞行' in e['path'])):
